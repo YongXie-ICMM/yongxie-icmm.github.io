@@ -7,6 +7,13 @@ author_profile: true
 
 ## 2026
 
+- [2026.11.23] Our review, **Integration toward End-to-End Autonomous Development of 2D Devices**, has been accepted by *Nano Letters*. Its artwork was also selected as a **Supplementary Cover**. Congratulations to all co-authors!
+
+![Artwork selected for the Nano Letters supplementary cover of our review on autonomous 2D-device development](/images/2026-nano-letters-supplementary-cover.webp){: .align-center .group-news-image }
+
+*Supplementary Cover artwork for our forthcoming* Nano Letters *review.*
+{: .text-center }
+
 - [2026.10] Our paper, [Submicron microdevice patterning with plasma-thinned nail-polish microfiber shadow masks](https://doi.org/10.1039/D6NA00537C), was featured on the **back cover** of *Nanoscale Advances*, Volume 8, Issue 21 (27 October 2026). The cover illustrates our low-cost approach to patterning submicron microdevices with nail-polish microfiber shadow masks. [View the back cover](https://pubs.rsc.org/na/article/8/21/6455/1374613/Back-cover).
 
 ![Nanoscale Advances back cover featuring our nail-polish microfiber shadow mask research](/images/2026-nanoscale-advances-back-cover.png){: .align-center .group-news-image }
