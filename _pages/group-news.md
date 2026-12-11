@@ -7,11 +7,13 @@ author_profile: true
 
 ## 2026
 
+- [2026.12.10] Our mini-review, [Integration toward End-to-End Autonomous Development of 2D Devices](https://doi.org/10.1021/acs.nanolett.6c03964), was published online in *Nano Letters*. We examine how automated material identification, device design, fabrication, and characterization can be connected in closed-loop workflows for 2D devices.
+
 - [2026.11.23] Our review, **Integration toward End-to-End Autonomous Development of 2D Devices**, has been accepted by *Nano Letters*. Its artwork was also selected as a **Supplementary Cover**. Congratulations to all co-authors!
 
 ![Artwork selected for the Nano Letters supplementary cover of our review on autonomous 2D-device development](/images/2026-nano-letters-supplementary-cover.webp){: .align-center .group-news-image }
 
-*Supplementary Cover artwork for our forthcoming* Nano Letters *review.*
+*Supplementary cover artwork for our Nano Letters review.*
 {: .text-center }
 
 - [2026.11] Our collaborative paper, [Strain Control of the Exciton Dynamics in WS₂ Monolayers](https://doi.org/10.1021/acs.jpclett.6c02377), was published in *The Journal of Physical Chemistry Letters*, **17(46), 13276–13283**. Together with our collaborators, we show that tensile strain can accelerate ultrafast exciton recombination in monolayer WS₂.
