@@ -31,7 +31,7 @@ With 17+ years of research experience across academia and industry, I work at th
 ## Latest Highlights
 
 - 🏆 **AgentX-AgentBeats 2026 (UC Berkeley):** our team *MateFin* won **1st place (tie)** in the Web Agent track. [Read more](/group-news/)
-- 🧪 **Recent publications (2026)** cover autonomous 2D device development in *Nano Letters*, sliding ferroelectricity in *Nature Nanotechnology*, submicron device patterning in *Nanoscale Advances*, and LED-based reconstructive spectroscopy in *Applied Physics Letters*. [Publications](/publications/)
+- 🧪 **Recent publications (2026)** include a [mini-review on autonomous 2D device development](/publication/2026-12-10-autonomous-development-of-2d-devices) in *Nano Letters*, a News & Views article on sliding ferroelectricity in *Nature Nanotechnology*, and studies of submicron patterning in *Nanoscale Advances* and LED-based reconstructive spectroscopy in *Applied Physics Letters*. [Publications](/publications/)
 - 🎓 **Student & group updates:** invited talks, thesis defenses, and academic activities. [Group News](/group-news/)
 
 ## Selected Publications
