@@ -25,7 +25,7 @@ Work Experience
   * Materials Science Institute of Madrid, CSIC, Spain
   * Research focus: 2D Semiconducting Materials & Sensors, Internet of Things (IOT), Machine Learning, AI for Materials
 
-* 2020 - Present: Associate Professor
+* July 2020 – December 2026: Associate Professor
   * Xidian University, China
   * Teaching and research: 2D Semiconducting Materials & Sensors, Internet of Things (IOT), Machine Learning, AI for Materials
 
