@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-Welcome! I am **Yong Xie**, Visiting Professor at **ICMM-CSIC (Madrid, Spain)** and Associate Professor at **Xidian University (China)**.
+Welcome! I am **Yong Xie**, a Visiting Professor at **ICMM-CSIC (Madrid, Spain)**. I served as an Associate Professor at **Xidian University (China)** from July 2020 through December 2026.
 
 My research focuses on the **synthesis, characterization, and device applications of low-dimensional materials**, with emphasis on the optical, mechanical, and electronic properties of **2D semiconductors** and their use in **optoelectronic devices, sensing, and AI-enabled scientific instrumentation**.
 
