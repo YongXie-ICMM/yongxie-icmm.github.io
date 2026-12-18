@@ -30,6 +30,7 @@ With 17+ years of research experience across academia and industry, I work at th
 
 ## Latest Highlights
 
+- 📣 On Monday, 14 December 2026, I passed the oral defense for a **Tenured Scientist** position at **ICMM-CSIC**. I’ll officially join the institute soon. [CSIC *oposición* results (PDF)](https://sede.csic.gob.es/tramites/convocatorias-de-personal/convocatoria/url-externa?url=https://bambu.csic.es/alfresco/webdav/aplicaciones/Convocatorias/rrhh/2024/12/38140/75889/2024_12_38140_75889_CL24_5_PUB_APROB_SEGUNDA%20fase_Sintesis%20y%20Aplicacion%20de%20Materiales%20Bidimensionales.pdf)
 - 🏆 **AgentX-AgentBeats 2026 (UC Berkeley):** our team *MateFin* won **1st place (tie)** in the Web Agent track. [Read more](/group-news/)
 - 🧪 **Recent publications (2026)** include a [mini-review on autonomous 2D device development](/publication/2026-12-10-autonomous-development-of-2d-devices) in *Nano Letters*, a News & Views article on sliding ferroelectricity in *Nature Nanotechnology*, and studies of submicron patterning in *Nanoscale Advances* and LED-based reconstructive spectroscopy in *Applied Physics Letters*. [Publications](/publications/)
 - 🎓 **Student & group updates:** invited talks, thesis defenses, and academic activities. [Group News](/group-news/)
