@@ -26,7 +26,7 @@ Education
 
 Work Experience
 ======
-* **Visiting Professor** · July 2021 – Present
+* **Visiting Professor** · August 2021 – Present
   * Materials Science Institute of Madrid (ICMM-CSIC), Madrid, Spain
   * At ICMM-CSIC, I study strain in 2D semiconductors and develop optoelectronic devices and automated experiments.
 
