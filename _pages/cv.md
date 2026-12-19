@@ -37,9 +37,9 @@ Work Experience
   * Xidian University, China
   * Teaching and research: Wide Bandgap Semiconductors (III-N & Oxide) Materials and Devices, 2D Materials & Sensors, Machine Learning
 
-* 2013 - 2014: MEMS Engineer
-  * Xi'an Flight Automatic Control Research Institute
-  * Worked on microelectromechanical systems (MEMS) for sensor applications
+* April 2013 – June 2014: MEMS Engineer / Project Manager
+  * FACRI, Xi’an, China
+  * Coordinated a joint project with Fraunhofer ENAS in Germany that brought MEMS gyroscopes into mass production.
 
 Skills
 ======
