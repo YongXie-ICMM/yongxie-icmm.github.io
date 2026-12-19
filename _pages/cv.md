@@ -14,32 +14,37 @@ Full CV
 
 - 📄 [Full CV (PDF)](/files/CV_XieYong202602.pdf)
 
+**Incoming Tenured Scientist at ICMM-CSIC**
+
+On 14 December 2026, I passed the oral defense in the CSIC *oposición* for a Tenured Scientist (*Científico Titular*) position. My formal appointment is pending. [Official CSIC results (PDF)](https://sede.csic.gob.es/tramites/convocatorias-de-personal/convocatoria/url-externa?url=https://bambu.csic.es/alfresco/webdav/aplicaciones/Convocatorias/rrhh/2024/12/38140/75889/2024_12_38140_75889_CL24_5_PUB_APROB_SEGUNDA%20fase_Sintesis%20y%20Aplicacion%20de%20Materiales%20Bidimensionales.pdf)
+
 Education
 ======
-* Ph.D. in Materials Science, Northwestern Polytechnical University, Joint Research at Ulm University, Germany
-* B.S. in Materials Science, Northwestern Polytechnical University
+* **PhD in Materials Science** · Northwestern Polytechnical University, Xi’an, China
+  * Visiting PhD Student, Institute of Semiconductor Physics, Ulm University, Germany (October 2007 – March 2010). In Klaus Thonke’s group, I grew ZnO nanostructures by epitaxy, characterized their optical properties and studied their use in photodetectors.
+* **BS in Materials Science** · Northwestern Polytechnical University, Xi’an, China
 
 Work Experience
 ======
-* 2021 - Present: Visiting Professor
-  * Materials Science Institute of Madrid, CSIC, Spain
-  * Research focus: 2D Semiconducting Materials & Sensors, Internet of Things (IOT), Machine Learning, AI for Materials
+* **Visiting Professor** · July 2021 – Present
+  * Materials Science Institute of Madrid (ICMM-CSIC), Madrid, Spain
+  * At ICMM-CSIC, I study strain in 2D semiconductors and develop optoelectronic devices and automated experiments.
 
-* July 2020 – December 2026: Associate Professor
-  * Xidian University, China
-  * Teaching and research: 2D Semiconducting Materials & Sensors, Internet of Things (IOT), Machine Learning, AI for Materials
+* **Associate Professor** · July 2020 – December 2026
+  * School of Advanced Materials and Nanotechnology, Xidian University, Xi’an, China
+  * I taught and supervised students in materials science and studied 2D semiconductors for optoelectronics and sensing. My work also focused on machine learning for materials research and laboratory automation.
 
-* 2017 - 2019: Postdoctoral Researcher
-  * Case Western Reserve University, USA
-  * Research focus: Nanoelectromechanical systems (NEMS), nano-and micro-fabrications and sensors, Data analysis using Python
-  
-* 2014 - 2020: Assistant Professor
-  * Xidian University, China
-  * Teaching and research: Wide Bandgap Semiconductors (III-N & Oxide) Materials and Devices, 2D Materials & Sensors, Machine Learning
+* **Postdoctoral Researcher** · November 2017 – November 2019
+  * Department of Electrical Engineering and Computer Science, Case Western Reserve University, Cleveland, USA
+  * In Philip Feng’s group, I studied how mechanical strain changes the optical and electronic properties of 2D semiconductors. I fabricated and characterized nanoscale devices for optoelectronics and sensing.
 
-* April 2013 – June 2014: MEMS Engineer / Project Manager
+* **Assistant Professor** · July 2014 – June 2020
+  * School of Advanced Materials and Nanotechnology, Xidian University, Xi’an, China
+  * I taught materials science and studied wide-bandgap semiconductors, including III-nitrides and oxides, as well as 2D materials for sensors. During this appointment, I conducted postdoctoral research at Case Western Reserve University from November 2017 to November 2019.
+
+* **MEMS Engineer / Project Manager** · April 2013 – June 2014
   * FACRI, Xi’an, China
-  * Coordinated a joint project with Fraunhofer ENAS in Germany that brought MEMS gyroscopes into mass production.
+  * I coordinated a joint project with Fraunhofer ENAS in Germany that brought MEMS gyroscopes into mass production.
 
 Skills
 ======
