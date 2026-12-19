@@ -28,7 +28,7 @@ Work Experience
 ======
 * **Visiting Professor** · August 2021 – Present
   * Materials Science Institute of Madrid (ICMM-CSIC), Madrid, Spain
-  * At ICMM-CSIC, I study strain in 2D semiconductors and develop optoelectronic devices and automated experiments.
+  * At ICMM-CSIC, I use AI to guide the synthesis of 2D materials and explore their applications in optoelectronics and sensing. I also study how strain affects 2D semiconductors and develop tools to automate experiments.
 
 * **Associate Professor** · July 2020 – December 2026
   * School of Advanced Materials and Nanotechnology, Xidian University, Xi’an, China

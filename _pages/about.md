@@ -9,15 +9,16 @@ redirect_from:
 
 Welcome! I am **Yong Xie**, Incoming Tenured Scientist at ICMM-CSIC.
 
-My research focuses on the **synthesis, characterization, and device applications of low-dimensional materials**, with emphasis on the optical, mechanical, and electronic properties of **2D semiconductors** and their use in **optoelectronic devices, sensing, and AI-enabled scientific instrumentation**.
+I use **AI to guide the synthesis of 2D materials** and explore their applications in **optoelectronics and sensing**. I study how strain changes the optical and electronic properties of **2D semiconductors**, build optoelectronic devices and develop tools to automate experiments.
 
 With 17+ years of research experience across academia and industry, I work at the intersection of **materials science**, **device engineering**, and **AI for Science**.
 
 ## Research Interests
 
-- Optical and electronic properties of low-dimensional semiconductors
-- 2D materials for optoelectronics and sensing
-- AI agents and autonomous workflows for scientific experiments
+- AI for the synthesis and applications of 2D materials
+- Effects of strain on the optical and electronic properties of 2D semiconductors
+- Optoelectronic devices and sensors based on 2D materials
+- AI agents for automated materials characterization and device testing
 
 ## Quick Links
 
