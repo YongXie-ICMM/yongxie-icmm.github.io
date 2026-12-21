@@ -10,8 +10,6 @@ redirect_from:
 
 <div class="yx-intro" markdown="1">
 
-Welcome! I am **Yong Xie**, <span class="yx-role">Incoming Tenured Scientist at ICMM-CSIC.</span>
-
 I use **AI** to guide the synthesis of **2D materials**, explore their device applications and automate experiments. I study how strain changes the optical and electronic properties of 2D semiconductors and develop **optoelectronic devices and sensors**.
 
 With 20+ years of research and engineering experience across academia and industry, I work at the intersection of **materials science**, **device engineering**, and **AI for Science**.
@@ -20,25 +18,25 @@ With 20+ years of research and engineering experience across academia and indust
 
 ## Research Interests
 
-- **AI for 2D materials** — synthesis, device applications and laboratory automation
-- **Strain engineering** in 2D semiconductors and heterostructures
-- **Optoelectronics and sensing** with 2D materials
+- **AI for 2D materials** Synthesis, device applications and laboratory automation
+- **Strain engineering** 2D semiconductors and heterostructures
+- **Optoelectronics and sensing** Devices based on 2D materials
 
 ## Quick Links
 
-- 📄 [Publications](/publications/)
-- 🎤 [Talks](/talks/)
-- 📰 [Group News](/group-news/)
-- 👨‍🏫 [Teaching](/teaching/)
-- 📘 [Learning Resources](/learning/)
-- 🧾 [Curriculum Vitae](/cv/)
+- [Publications](/publications/)
+- [Talks](/talks/)
+- [Group News](/group-news/)
+- [Teaching](/teaching/)
+- [Learning Resources](/learning/)
+- [Curriculum Vitae](/cv/)
 
 ## Latest Highlights
 
-- 📣 On Monday, 14 December 2026, I passed the oral defense for a **Tenured Scientist** position at **ICMM-CSIC**. I’ll officially join the institute soon. [CSIC *oposición* results (PDF)](https://sede.csic.gob.es/tramites/convocatorias-de-personal/convocatoria/url-externa?url=https://bambu.csic.es/alfresco/webdav/aplicaciones/Convocatorias/rrhh/2024/12/38140/75889/2024_12_38140_75889_CL24_5_PUB_APROB_SEGUNDA%20fase_Sintesis%20y%20Aplicacion%20de%20Materiales%20Bidimensionales.pdf)
-- 🏆 **AgentX-AgentBeats 2026 (UC Berkeley):** our team *MateFin* won **1st place (tie)** in the Web Agent track. [Read more](/group-news/)
-- 🧪 **Recent publications (2026)** include a [mini-review on autonomous 2D device development](/publication/2026-12-10-autonomous-development-of-2d-devices) in *Nano Letters*, a News & Views article on sliding ferroelectricity in *Nature Nanotechnology*, and studies of submicron patterning in *Nanoscale Advances* and LED-based reconstructive spectroscopy in *Applied Physics Letters*. [Publications](/publications/)
-- 🎓 **Student & group updates:** invited talks, thesis defenses, and academic activities. [Group News](/group-news/)
+- On Monday, 14 December 2026, I passed the oral defense for a **Tenured Scientist** position at **ICMM-CSIC**. I’ll officially join the institute soon. [CSIC *oposición* results (PDF)](https://sede.csic.gob.es/tramites/convocatorias-de-personal/convocatoria/url-externa?url=https://bambu.csic.es/alfresco/webdav/aplicaciones/Convocatorias/rrhh/2024/12/38140/75889/2024_12_38140_75889_CL24_5_PUB_APROB_SEGUNDA%20fase_Sintesis%20y%20Aplicacion%20de%20Materiales%20Bidimensionales.pdf)
+- **AgentX-AgentBeats 2026 (UC Berkeley):** our team *MateFin* won **1st place (tie)** in the Web Agent track. [Read more](/group-news/)
+- **Recent publications (2026)** include a [mini-review on autonomous 2D device development](/publication/2026-12-10-autonomous-development-of-2d-devices) in *Nano Letters*, a News & Views article on sliding ferroelectricity in *Nature Nanotechnology*, and studies of submicron patterning in *Nanoscale Advances* and LED-based reconstructive spectroscopy in *Applied Physics Letters*. [Publications](/publications/)
+- **Student & group updates:** invited talks, thesis defenses, and academic activities. [Group News](/group-news/)
 
 ## Selected Publications
 
@@ -48,7 +46,7 @@ With 20+ years of research and engineering experience across academia and indust
   {% if post.venue %}<em>{{ post.venue }}</em>{% endif %}{% if post.link %} · [Link]({{ post.link }}){% endif %}{% if post.paperurl %} · [PDF]({{ post.paperurl }}){% endif %}
 {% endfor %}
 
-➡️ [View full publications list](/publications/)
+[View full publications list](/publications/)
 
 ## Recent Talks
 
@@ -57,7 +55,7 @@ With 20+ years of research and engineering experience across academia and indust
 - **{{ post.title }}** ({{ post.date | date: "%Y-%m" }}){% if post.venue %} — {{ post.venue }}{% endif %}{% if post.location %}, {{ post.location }}{% endif %}
 {% endfor %}
 
-➡️ [View all talks](/talks/)
+[View all talks](/talks/)
 
 ## Contact
 
@@ -70,9 +68,9 @@ With 20+ years of research and engineering experience across academia and indust
 ## Visitor Statistics
 
 <p style="font-size: 0.95em; color: #666;">
-  <span>👀 Site page views: <span id="site-page-views">Loading…</span></span>
+  <span>Site page views: <span id="site-page-views">Loading…</span></span>
   &nbsp;|&nbsp;
-  <span>🧑‍🤝‍🧑 Unique visitors: <span id="site-unique-visitors">Loading…</span></span>
+  <span>Unique visitors: <span id="site-unique-visitors">Loading…</span></span>
 </p>
 
 <p style="font-size: 0.8em; color: #777;">Counting started 28 October 2026. Unique visitors are estimated per browser.</p>

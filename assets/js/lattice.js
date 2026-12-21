@@ -8,41 +8,56 @@
   const neighbors = svg.querySelector('.lattice-neighbors');
   const focus = svg.querySelector('.lattice-focus');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const palette = {C: ['#a4a9af','#58626e'], B: ['#d5a28f','#a55a41'], N: ['#8ca9c8','#446e9c']};
+  const palette = {C: ['#637d8b','#314c5e'], B: ['#ce915f','#a76335'], N: ['#40848e','#176670']};
   const clamp = (x,lo,hi) => Math.min(hi,Math.max(lo,x));
   const atoms = [], links = [];
   let selected, drag, frame, lastTime, center, width, height;
   let moving = false, inView = true;
 
-  // Lay out a connected honeycomb at the available width. Add or remove rings
-  // on resize rather than stretching one fixed patch to fit every screen.
+  // Fit a single layer to the space around the name. A narrow, curved chain
+  // opens out into a wider flake. The two sublattices share the same bonds.
   function build() {
-    const w = Math.round(root.getBoundingClientRect().width);
-    if (!w || w === width) return;
+    const w = Math.round(root.clientWidth), h = Math.round(root.clientHeight);
+    if (!w || !h || (w === width && h === height)) return;
     if (drag) release();
     highlight(null);
     moving = false;
     width = w;
-    const target = clamp(12.5 + width*.014, 15, 22);
+    height = h;
+    const compact = h < 155;
+    const target = compact ? clamp(width/15,15,20) : clamp(width/34,19,24);
     const cols = Math.max(3, 1 + Math.round(((width-32)/target - 2)/1.5));
     const side = (width-32)/(2+1.5*(cols-1));
     const half = Math.sqrt(3)/2;
     const sites = new Map();
     const corners = [[-2,0],[-1,-1],[1,-1],[2,0],[1,1],[-1,1]];
-    const wide = clamp((width-240)/460,0,1);
-    // The curved spine and unequal bays define the shoreline. Only complete
-    // rings are added, sharing their integer vertex keys with adjacent rings.
+    const ease = t => { const x = clamp(t,0,1); return x*x*(3-2*x); };
+    const bell = (u,mid,radius) => Math.exp(-(((u-mid)/radius)**2));
+    const label = root.parentElement.querySelector('.page__title');
+    const shoulder = clamp((label.offsetWidth-46)/width,.23,.42);
+    const spread = u => ease((u-shoulder)/.31);
+    function position(i,j) {
+      const u = (i+2)/(4+3*(cols-1));
+      const phase = 2*Math.PI*u;
+      const x = 16 + (i+2)*side/2 + side*.11*Math.sin(j*.56+phase*1.6);
+      const spine = compact ? height*.44 + 9*Math.sin(phase*1.37-.92)
+        : 35 + 5*Math.sin(phase*1.67-.2) + spread(u)*(68+10*Math.sin(phase*1.88+.24));
+      const scale = compact ? .89 : .79 + .17*spread(u);
+      const y = spine + side*((j-.5)*half*scale+.075*Math.sin(phase*4+j*.54));
+      return {x,y,u};
+    }
     function site(i,j) {
       const key = i+','+j;
       if (sites.has(key)) return sites.get(key);
-      const u = (i+2)/(4+3*(cols-1));
-      const phase = 2*Math.PI*u;
-      const symbol = u < .52 ? 'C' : ((i+30)%3 === 1 ? 'B' : 'N');
-      const x = 16 + (i+2)*side/2 + side*.105*Math.sin(j*.6+phase);
-      const y = side*(half*j + (.2+wide*.26)*Math.sin(phase*2.2-.5) + .12*Math.cos(phase*3+j*.5));
+      const {x,y,u} = position(i,j);
+      const symbol = u < .56 ? 'C' : ((i+30)%3 === 1 ? 'B' : 'N');
+      const radius = compact ? 2.75 : 3.65;
       const node = document.createElementNS(svg.namespaceURI,'circle');
-      node.setAttribute('r', String(clamp(side*.147,2.7,3.55)));
+      const fade = compact ? .52+.43*ease(u*1.9) : .22+.8*ease(u*1.6);
+      const weight = clamp(fade*(1.1-.12*Math.abs(j-.5))*(1-.53*ease((u-.89)/.11)),.18,1);
+      node.setAttribute('r', String(radius*(.6+.47*weight)));
       node.setAttribute('fill',palette[symbol][0]);
+      node.setAttribute('fill-opacity',weight.toFixed(2));
       const atom = {node,symbol,edges:[],x,y,dx:0,dy:0,vx:0,vy:0};
       sites.set(key,atom);
       return atom;
@@ -60,21 +75,24 @@
     links.length = 0;
     for (let i=0; i<cols; i++) {
       const u = i/(cols-1);
-      const lobe = (x,r) => Math.sqrt(Math.max(0,1-((u-x)/r)**2));
-      const breadth = Math.max(1.05, (1.7+wide*.65)*lobe(.12,.128),
-        (2.25+wide*.88)*lobe(.38,.228), (1.7+wide*.6)*lobe(.59,.17),
-        (2.55+wide*1.05)*lobe(.79,.211));
-      const axis = -.62*Math.cos(2*Math.PI*(u*1.65+.08)) + .28*Math.sin(2*Math.PI*u*3);
-      const bottom = Math.floor((axis+breadth-(i%2))/2)*2+i%2;
-      const top = Math.ceil((axis-breadth-(i%2))/2)*2+i%2;
-      for (let j=top; j<=bottom; j+=2) ring(i,j);
+      const depth = compact ? .8 + (height/98)*1.65*bell(u,.66,.29) :
+        .93 + 1.73*bell(u,.495,.089) + 3.88*bell(u,.713,.118) + 1.97*bell(u,.894,.08);
+      const axis = .5 + (compact ? .27 : .78)*Math.sin(u*21+.65);
+      for (let j=i%2-4; j<=5; j+=2) {
+        if (j === i%2) {
+          ring(i,j);
+        } else if (Math.abs(j-axis)<depth && (compact || u>shoulder+.07)) {
+          // Keep the entire cell in view, including the free edge.
+          if (corners.every(([di,dj]) => {
+            const {y} = position(i*3+di,j+dj);
+            return y>=8 && y<=height-8;
+          })) ring(i,j);
+        }
+      }
     }
     atoms.length = 0;
     atoms.push(...sites.values());
-    const minY = Math.min(...atoms.map(a=>a.y));
-    height = Math.ceil(Math.max(...atoms.map(a=>a.y))-minY+30);
     svg.setAttribute('viewBox','0 0 '+width+' '+height);
-    for (const a of atoms) a.y += 15-minY;
     layer.replaceChildren(...atoms.map(a=>a.node));
     const distance = a => Math.hypot(a.x-width/2,a.y-height/2);
     center = atoms.reduce((a,b) => distance(a)<distance(b) ? a : b);
@@ -122,8 +140,8 @@
     const t = time*.001;
     for (const a of atoms) {
       // A low-amplitude travelling wave keeps the sheet alive at rest.
-      const wx = reduced.matches ? 0 : 2.4*Math.sin(t*.8+a.y*.026+a.x*.012)+1.2*Math.cos(t*1.3+a.x*.035);
-      const wy = reduced.matches ? 0 : 3.2*Math.cos(t*.75-a.x*.018)+1.5*Math.sin(t*1.17+a.y*.02+a.x*.032);
+      const wx = reduced.matches ? 0 : 1.65*Math.sin(t*.68+a.y*.018+a.x*.014)+.65*Math.cos(t*1.1+a.x*.033);
+      const wy = reduced.matches ? 0 : 2.7*Math.cos(t*.73-a.x*.016)+.72*Math.sin(t*1.1+a.y*.02+a.x*.028);
       a.px = a.x + a.dx + wx;
       a.py = a.y + a.dy + wy;
       a.node.setAttribute('cx',a.px.toFixed(2));
@@ -229,7 +247,14 @@
     else pause();
   }).observe(svg);
   reduced.addEventListener?.('change',wake);
-  root.parentElement.classList.add('has-lattice');
+  // Keep the sticky sidebar identity available after scrolling past the heading.
+  const sidebar = document.querySelector('#main .sidebar');
+  if (sidebar && 'IntersectionObserver' in window) {
+    sidebar.classList.add('with-hero');
+    new IntersectionObserver(([entry]) => {
+      sidebar.classList.toggle('with-hero',entry.isIntersecting);
+    }, {rootMargin:'-70px 0px 0px'}).observe(root.parentElement.querySelector('.yx-role'));
+  }
   root.hidden = false;
   build();
   if ('ResizeObserver' in window) new ResizeObserver(build).observe(root);
