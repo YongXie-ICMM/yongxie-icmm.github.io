@@ -1,0 +1,60 @@
+/* A free-standing illustration beside the bio, inline after the greeting on mobile. */
+.yx-intro.has-lattice > p:first-child { text-wrap: balance; }
+@media (min-width: 760px) {
+  .yx-intro.has-lattice {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 41%;
+    column-gap: 2%;
+    align-items: start;
+  }
+  .yx-intro.has-lattice > p { grid-column: 1; }
+  .yx-intro.has-lattice > p:last-child { margin-bottom: 0; }
+  #lattice {
+    grid-area: 1 / 2 / span 3;
+    align-self: center;
+    margin: -2.35em 0 0;
+  }
+}
+#lattice[hidden] { display: none; }
+#lattice {
+  min-width: 0;
+  line-height: 0;
+  scroll-margin-top: 85px;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+#lattice svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 0;
+  background: none;
+  box-shadow: none;
+  overflow: visible;
+  pointer-events: none;
+}
+#lattice svg:focus, #lattice svg:focus-visible { outline: none; }
+#lattice svg:focus-visible .lattice-atoms .lattice-center {
+  fill: #445e74;
+  r: 7px;
+}
+#lattice path { fill: none; stroke: #dce1e6; stroke-width: 1.15; }
+#lattice .lattice-neighbors { stroke-width: 1.55; }
+#lattice .lattice-atoms circle {
+  pointer-events: all;
+  touch-action: none;
+  cursor: grab;
+  stroke: transparent;
+  stroke-width: 24;
+}
+#lattice .lattice-atoms circle:active { cursor: grabbing; }
+#lattice .lattice-focus { visibility: hidden; }
+#lattice .lattice-focus text {
+  text-anchor: middle;
+  font: 600 12px system-ui, sans-serif;
+  fill: white;
+}
+@media (max-width: 759px) {
+  #lattice { width: min(94%, 390px); margin: -.25em auto 1.25em; }
+}

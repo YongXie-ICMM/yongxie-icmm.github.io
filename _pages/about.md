@@ -7,11 +7,17 @@ redirect_from:
   - /about.html
 ---
 
+<div class="yx-intro" markdown="1">
+
 Welcome! I am **Yong Xie**, Incoming Tenured Scientist at ICMM-CSIC.
+
+{% include lattice.html %}
 
 I use **AI** to guide the synthesis of **2D materials**, explore their device applications and automate experiments. I study how strain changes the optical and electronic properties of 2D semiconductors and develop **optoelectronic devices and sensors**.
 
-With 17+ years of research experience across academia and industry, I work at the intersection of **materials science**, **device engineering**, and **AI for Science**.
+With 20+ years of research and engineering experience across academia and industry, I work at the intersection of **materials science**, **device engineering**, and **AI for Science**.
+
+</div>
 
 ## Research Interests
 
