@@ -2,14 +2,13 @@
 permalink: /
 title: "Home"
 author_profile: true
+lattice: true
 redirect_from: 
   - /about/
   - /about.html
 ---
 
 <div class="yx-intro" markdown="1">
-
-{% include lattice.html %}
 
 Welcome! I am **Yong Xie**, <span class="yx-role">Incoming Tenured Scientist at ICMM-CSIC.</span>
 
