@@ -9,9 +9,9 @@ redirect_from:
 
 <div class="yx-intro" markdown="1">
 
-Welcome! I am **Yong Xie**, Incoming Tenured Scientist at ICMM-CSIC.
-
 {% include lattice.html %}
+
+Welcome! I am **Yong Xie**, <span class="yx-role">Incoming Tenured Scientist at ICMM-CSIC.</span>
 
 I use **AI** to guide the synthesis of **2D materials**, explore their device applications and automate experiments. I study how strain changes the optical and electronic properties of 2D semiconductors and develop **optoelectronic devices and sensors**.
 

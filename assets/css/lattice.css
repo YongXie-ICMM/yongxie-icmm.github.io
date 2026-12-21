@@ -1,22 +1,16 @@
-/* A free-standing illustration beside the bio, inline after the greeting on mobile. */
-.yx-intro.has-lattice > p:first-child { text-wrap: balance; }
-@media (min-width: 760px) {
-  .yx-intro.has-lattice {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) 41%;
-    column-gap: 2%;
-    align-items: start;
-  }
-  .yx-intro.has-lattice > p { grid-column: 1; }
-  .yx-intro.has-lattice > p:last-child { margin-bottom: 0; }
-  #lattice {
-    grid-area: 1 / 2 / span 3;
-    align-self: center;
-    margin: -2.35em 0 0;
-  }
-}
+/* Keep the sheet near the heading. Let the following lines use the full page. */
+.yx-intro.has-lattice { display: flow-root; }
+.yx-intro.has-lattice > p { text-wrap: pretty; }
+.yx-intro.has-lattice .yx-role { display: inline-block; vertical-align: top; }
+.yx-intro.has-lattice > p:first-of-type strong { white-space: nowrap; }
+.yx-intro.has-lattice > p:last-child { clear: right; margin-bottom: 0; }
 #lattice[hidden] { display: none; }
 #lattice {
+  float: right;
+  width: min(32%, 15em);
+  margin: -3.8em 0 0 1.15em;
+  shape-outside: polygon(0 40%, 30% 0, 100% 0, 100% 100%, 33% 96%, 7% 76%) border-box;
+  shape-margin: 1em;
   min-width: 0;
   line-height: 0;
   scroll-margin-top: 85px;
@@ -37,11 +31,12 @@
 #lattice svg:focus, #lattice svg:focus-visible { outline: none; }
 #lattice svg:focus-visible .lattice-atoms .lattice-center {
   fill: #445e74;
-  r: 7px;
+  r: 8.5px;
 }
-#lattice path { fill: none; stroke: #dce1e6; stroke-width: 1.15; }
-#lattice .lattice-neighbors { stroke-width: 1.55; }
+#lattice path { fill: none; stroke: #dce1e6; stroke-width: 1.55; }
+#lattice .lattice-neighbors { stroke-width: 2; }
 #lattice .lattice-atoms circle {
+  r: 5.65px;
   pointer-events: all;
   touch-action: none;
   cursor: grab;
@@ -52,9 +47,22 @@
 #lattice .lattice-focus { visibility: hidden; }
 #lattice .lattice-focus text {
   text-anchor: middle;
-  font: 600 12px system-ui, sans-serif;
+  font: 600 14px system-ui, sans-serif;
   fill: white;
 }
-@media (max-width: 759px) {
-  #lattice { width: min(94%, 390px); margin: -.25em auto 1.25em; }
+#lattice .lattice-focus circle { r: 12px; }
+@media (max-width: 1199px) {
+  #lattice { margin-top: -3.1em; }
+}
+@media (max-width: 640px) {
+  .yx-intro.has-lattice .yx-role { display: inline; }
+  #lattice {
+    width: 40%;
+    margin: -2.75em 0 0 .65em;
+    shape-margin: .55em;
+  }
+  #lattice .lattice-atoms circle { r: 6.5px; }
+  #lattice path { stroke-width: 2.2; }
+  #lattice .lattice-focus circle { r: 16px; }
+  #lattice .lattice-focus text { font-size: 19px; transform: translateY(2px); }
 }
