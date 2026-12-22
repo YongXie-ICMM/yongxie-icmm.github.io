@@ -87,7 +87,7 @@
   display:block; color:var(--delft); font-size:16px; letter-spacing:-.02em; margin-bottom: 5px;
 }
 #main #quick-links+ul { display:flex; flex-wrap:wrap; gap: 8px 24px; font-size:15px; }
-#main :is(#latest-highlights,#selected-publications,#recent-talks)+ul li { padding: .85em 0; border-top: 1px solid var(--hairline); }
+#main :is(#latest-highlights,#recent-talks)+ul li { padding: .85em 0; border-top: 1px solid var(--hairline); }
 #main .page__content li p { margin: 0; }
 #main #selected-publications { scroll-margin-top: 96px; }
 #main #visitor-statistics { font-size:21px; }

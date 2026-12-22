@@ -83,24 +83,19 @@
 }
 #main .page__content > :is(.section-jumps + h2.year-heading, h2:first-child) { margin-top: 0; }
 
-/* Publications and talks */
-#main .yx-publications { list-style: none; margin: 0; padding: 0; }
-#main .yx-publications li, .news-entry {
+/* News and publication summaries */
+.news-entry {
   border-top: 1px solid var(--rule);
   padding: 1.05em 0;
   margin: 0;
 }
-#main .yx-publications li { grid-template-columns: 3.25em minmax(0,1fr); }
-#main .yx-publications time, #main .news-entry time {
+#main .news-entry time {
   color: var(--copper);
   font-weight: 600;
   font-size: 14px;
   line-height: 1.8;
   font-variant-numeric: tabular-nums;
 }
-#main .yx-paper-title { font-size: 1.04em; letter-spacing: -.012em; }
-#main .yx-paper-details { color: var(--muted); line-height: 1.55; }
-#main .yx-paper-links:not(:has(a)) { display: none; }
 .record-summary { margin-top: 7px; color: var(--slate); font-size: 15px; }
 .record-summary summary { font-size: 14px; cursor: pointer; color: var(--delft); width: fit-content; }
 .record-summary summary::marker { color: var(--copper); font-size: .75em; }
@@ -193,10 +188,9 @@ body[data-section="cv"] #main li > ul li { margin-bottom: .2em; }
 @media (max-width: 660px) {
   .section-jumps { gap: 8px 18px; margin: 5px 0 18px; padding: 10px 0; }
   #main .section-jumps a.outbound { margin-left: 0; }
-  .news-entry, #main .yx-publications li { grid-template-columns: minmax(0,1fr); gap: 4px; padding: .9em 0; }
+  .news-entry { grid-template-columns: minmax(0,1fr); gap: 4px; padding: .9em 0; }
   #main .news-copy p:has(.group-news-image) { flex-direction: column; }
   #main .news-copy img.group-news-image { max-height: 320px; }
-  #main .yx-paper-details { font-size: 14px; }
   #main .page__share .btn span { display: inline; }
 }
 /* Photos use native image links for the existing Magnific Popup gallery. */

@@ -3,6 +3,9 @@
   <time datetime="{{ post.date | date: '%Y-%m' }}">{% if include.month %}{{ post.date | date: "%b" }}{% else %}{{ record_year }}{% endif %}</time>
   <div>
     <a class="yx-paper-title" href="{{ post.url }}">{{ post.title }}</a>
+    {% if post.collection == "publications" and post.citation %}
+      {% include paper-citation.html citation=post.citation byline=true %}
+    {% endif %}
     <div class="yx-paper-details">
       {% if post.collection == "talks" %}
       <span>{{ post.type }} · <em>{{ post.venue }}</em>{% if post.location %} · {{ post.location }}{% endif %}</span>
@@ -20,7 +23,7 @@
     <details class="record-summary">
       <summary>{% if post.excerpt %}Summary &amp; citation{% else %}Citation{% endif %}</summary>
       {% if post.excerpt %}{{ post.excerpt | markdownify }}{% endif %}
-      <p class="citation">{{ post.citation }}</p>
+      <p class="citation">{% include paper-citation.html citation=post.citation %}</p>
     </details>
     {% endif %}
   </div>

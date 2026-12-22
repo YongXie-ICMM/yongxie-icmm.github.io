@@ -1,0 +1,24 @@
+{%- comment -%}
+  Publication citations use "Author, Author. (Year). Title…".
+  Keep the byline and the complete reference tied to the same author list.
+{%- endcomment -%}
+{%- assign citation_parts = include.citation | split: ". (" -%}
+{%- if citation_parts.size > 1 -%}
+  {%- assign author_names = citation_parts.first | replace: ", and ", ", " | split: ", " -%}
+  {%- if include.byline %}<div class="yx-paper-authors">{% endif -%}
+  {%- for author_name in author_names -%}
+    {%- unless forloop.first %}, {% endunless -%}
+    {%- if author_name == site.author.name -%}
+      <strong>{{ author_name | escape }}</strong>
+    {%- else -%}
+      {{ author_name | escape }}
+    {%- endif -%}
+  {%- endfor -%}
+  {%- if include.byline -%}
+    </div>
+  {%- else -%}
+    {{ include.citation | remove_first: citation_parts.first }}
+  {%- endif -%}
+{%- elsif include.byline != true -%}
+  {{ include.citation }}
+{%- endif -%}

@@ -64,17 +64,22 @@ body { color: var(--slate); }
 }
 
 /* Publication metadata is identical on the homepage, in the CV and in the catalogue. */
-.yx-publications li {
+#main .yx-publications { list-style: none; margin: 0; padding: 0; }
+#main .yx-publications li {
+  border-top: 1px solid var(--rule);
+  padding: 1.05em 0;
+  margin: 0;
   display:grid;
-  grid-template-columns: 3em minmax(0, 1fr);
+  grid-template-columns: 3.25em minmax(0, 1fr);
   column-gap:1em;
   line-height:1.5;
 }
-.yx-publications time {
-  font-size:15px;
-  line-height:1.7;
+#main .yx-publications time {
+  font-size:14px;
+  line-height:1.8;
+  font-weight:600;
   font-variant-numeric:tabular-nums;
-  color:var(--quiet);
+  color:var(--copper);
 }
 #main .yx-paper-title {
   display: block;
@@ -82,10 +87,28 @@ body { color: var(--slate); }
   color:var(--ink);
   text-decoration:none;
   font-weight:600;
+  font-size:clamp(16.5px,1.4vw,18px);
+  letter-spacing:-.012em;
   text-wrap:pretty;
 }
 #main .yx-paper-title:is(:hover,:focus-visible) { color:var(--delft); text-decoration:underline; }
+#main .yx-paper-authors {
+  margin: 6px 0 0;
+  color: var(--slate);
+  font-size: 15px;
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+#main .page .yx-paper-authors strong,
+#main .page :is(.citation, .record-citation) strong {
+  color: var(--ink);
+  font-weight: 700;
+  white-space: nowrap;
+}
+#main header .yx-paper-authors { font-size: 16px; margin-bottom: 10px; }
 .yx-paper-details {
+  color: var(--muted);
+  line-height: 1.55;
   display:flex;
   flex-wrap:wrap;
   align-items:baseline;
@@ -95,10 +118,10 @@ body { color: var(--slate); }
   font-size:15px;
 }
 #main .yx-paper-links { display: inline-flex; gap: 16px; }
-@media (max-width:640px) {
-  .yx-publications li { grid-template-columns:minmax(0,1fr); gap:3px; }
-  .yx-publications time { font-weight:500; font-size:14px; }
-  .yx-paper-details { display:grid; gap:6px; }
+#main .yx-paper-links:not(:has(a)) { display: none; }
+@media (max-width:660px) {
+  #main .yx-publications li { grid-template-columns:minmax(0,1fr); gap:4px; padding:.9em 0; }
+  .yx-paper-details { display:grid; gap:6px; font-size:14px; }
 }
 #main .yx-paper-links a { white-space: nowrap; }
 #main .page__content :is(h1,h2,h3,h4,time)[id] { scroll-margin-top: 6rem; }

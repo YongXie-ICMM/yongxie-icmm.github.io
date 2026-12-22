@@ -47,6 +47,7 @@ layout: default
         {% if page.collection == 'talks' %}
           <p class="record-meta"><time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%-d %B %Y" }}</time> · {{ page.type }} · {{ page.venue }}{% if page.location %} · {{ page.location }}{% endif %}</p>
         {% elsif page.collection == 'publications' %}
+          {% include paper-citation.html citation=page.citation byline=true %}
           <p class="record-meta"><em>{{ page.venue }}</em>{% unless page_venue_has_year %} · {{ page_year }}{% endunless %}</p>
         {% elsif page.collection == 'teaching' %}
           {% if page.title_zh %}
@@ -80,7 +81,10 @@ layout: default
         </div>
         {% endif %}
         {% if page.citation %}
-        <section class="record-citation"><h2>Recommended citation</h2><p>{{ page.citation }}</p></section>
+        <section class="record-citation">
+          <h2>Recommended citation</h2>
+          <p>{% if page.collection == 'publications' %}{% include paper-citation.html citation=page.citation %}{% else %}{{ page.citation }}{% endif %}</p>
+        </section>
         {% endif %}
       </section>
 
