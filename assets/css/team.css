@@ -42,7 +42,13 @@
 #main .team-nav a { font-size: 14px; font-weight: 600; text-decoration: none; }
 #main .team-nav a:last-child { margin-left: auto; font-weight: 400; }
 #main .team-nav a:hover { text-decoration: underline; }
-.student-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 6%; }
+.student-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 24px 6%; }
+.student-grid article:last-child:nth-child(odd) { grid-column: 1 / -1; }
+@media (min-width: 1150px) {
+  .student-grid { grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: 3.5%; }
+  .student-grid article:last-child:nth-child(odd) { grid-column: auto; }
+  .student-grid .student-place { min-height: 2.9em; text-wrap: balance; }
+}
 .student-grid article { border-top: 2px solid var(--delft); padding: 16px 0 6px; }
 .student-grid p { margin: 0 0 12px; }
 #main .student-role { font: 600 11px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: .095em; text-transform: uppercase; color: var(--copper); margin-bottom: 8px; }
