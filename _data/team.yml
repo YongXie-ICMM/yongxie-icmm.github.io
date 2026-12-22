@@ -1,0 +1,258 @@
+# The year for a degree is the thesis or defence year. A training period is shown as a range.
+# Use "destination" only for a documented next step, never for a home or host institution.
+alumni:
+  - id: doctoral
+    title: Doctoral alumni
+    people:
+      - name: Wenliang Zhang
+        zh: 张文亮
+        year: Sep 2022
+        affiliation: Universidad Autónoma de Madrid
+        research: Made electronic devices and light detectors on paper using van der Waals materials. His PhD, co-supervised by Andres Castellanos-Gomez and Yong Xie, earned cum laude.
+        destination: Associate Professor, Shaanxi University of Science and Technology, Xi’an · October 2022
+        url: /publication/2023-11-17-van-der-waals-paper-electronics
+        link: Paper electronics
+  - id: masters
+    title: Master’s alumni
+    people:
+      - name: Yang Liu
+        zh: 刘洋
+        year: 2026
+        affiliation: Xidian University
+        research: Grew InMnTe crystals and studied their ferromagnetic properties. He also helped build a low-cost self-driving lab for physics education.
+        destination: SiEn (芯恩) · Qingdao
+        url: https://doi.org/10.1063/5.0283529
+        link: APL Machine Learning
+      - name: Xiaolong He
+        zh: 何小龙
+        year: Jun 2025
+        affiliation: Xidian University
+        research: Used a microcontroller to measure the electrical properties of MoS₂ and identify its layer count. Trained at ICMM-CSIC in Madrid in 2023.
+        destination: BYD (比亚迪)
+        url: /photos/
+        link: Madrid visit
+      - name: Kexin He
+        zh: 贺可昕
+        year: Jun 2025
+        affiliation: Xidian University
+        research: Used dry abrasive deposition to prepare thin films of van der Waals materials for reconfigurable spectrometers.
+        url: /publication/2023-11-17-van-der-waals-paper-electronics
+        link: Trends in Chemistry
+      - name: Yizhe Xue
+        zh: 薛一哲
+        year: Jun 2025
+        affiliation: Xidian University
+        research: Controlled the growth of twisted MoS₂ bilayers and studied how their stacking affects their optical and electrical response.
+        url: /publication/2024-02-26-identification-twisted-bilayer
+        link: Nano Letters
+      - name: Ziwei Dang
+        zh: 党紫薇
+        year: May 2024
+        affiliation: Xidian University
+        research: Made atomically thin indium telluride photodetectors that distinguish light polarisation from the ultraviolet to the near infrared.
+        note: Graduate Innovation Fund · 2022
+        url: https://doi.org/10.1002/smll.202400311
+        link: Small
+      - name: Haitao Yang
+        zh: 杨海涛
+        year: May 2024
+        affiliation: Xidian University
+        research: Trained deep learning models to determine layer number and twist angle from microscope images of MoS₂.
+        url: /publication/2024-02-26-identification-twisted-bilayer
+        link: Nano Letters
+      - name: Haoran Li
+        zh: 李浩然
+        year: May 2024
+        affiliation: Xidian University
+        research: Investigated photodetection in 2D MnS and the growth of α-Ga₂Se₃ for broadband detectors spanning ultraviolet to near-infrared wavelengths.
+        note: Graduate Innovation Fund · 2022
+        url: https://doi.org/10.1002/sstr.202400062
+        link: Small Structures
+      - name: Wenshuai Hu
+        zh: 胡文帅
+        year: 2023
+        affiliation: Xidian University
+        research: Used MEMS thermal actuators to stretch 2D semiconductors and tune the response of photodetectors.
+        note: Graduate Innovation Fund
+        destination: AVIC (航空工业集团)
+        url: /publication/2022-08-28-straining-wse2-thermal-annealing
+        link: WSe₂ strain experiments
+      - name: Chenyang Liu
+        zh: 刘晨阳
+        year: 2022
+        affiliation: Xidian University
+        research: Studied how strain changes MoS₂ devices and why some 2D semiconductors stay conductive after the light is switched off.
+        note: Graduate Innovation Fund
+        destination: ZTE (中兴通讯)
+      - name: Yan Bai
+        zh: 白艳
+        year: 2022
+        affiliation: Xidian University
+        research: Studied how strain changes the optical properties of atomically thin WSe₂. Co-supervised with Peixian Li.
+        note: Graduate Innovation Fund
+        destination: Inspur (浪潮) · Xi’an
+      - name: Guanfei Wang
+        zh: 王冠飞
+        year: 2021
+        affiliation: Xidian University
+        research: Investigated enhancement-mode and depletion-mode transistors made from ultra-wide-bandgap β-Ga₂O₃.
+        note: Outstanding Graduate Student
+        destination: Xi’an UniIC Semiconductors (西安紫光国芯)
+      - name: Tang Nan
+        zh: 南瑭
+        year: 2018
+        affiliation: Xidian University
+        research: Grew large-area WS₂ films and built heterojunction devices. Co-supervised with Xiaohua Ma.
+        destination: ZTE (中兴通讯)
+      - name: Ruixue Wu
+        zh: 吴瑞雪
+        year: 2018
+        affiliation: Xidian University
+        research: Grew monolayer MoS₂ and integrated it into semiconductor heterojunctions. Co-supervised with Xiaohua Ma.
+        destination: GalaxyCore (格科微电子)
+      - name: Manfred Madel
+        year: 2009–10
+        affiliation: Ulm University
+        research: Grew and characterised arrays of patterned ZnO nanopillars with Klaus Thonke and Yong Xie.
+        destination: PhD at Ulm University, then United Monolithic Semiconductors (UMS) · Ulm, 2015
+      - name: Thilo Zoberbier
+        year: 2008–09
+        affiliation: Ulm University
+        research: Grew and characterised zinc oxide thin films. Co-supervised with Klaus Thonke.
+      - name: Reinhard Frey
+        year: 2008–09
+        affiliation: Ulm University
+        research: Investigated the growth and properties of ZnO nanopillars. Co-supervised with Klaus Thonke.
+      - name: Qinghua Zhao
+        zh: 赵清华
+        affiliation: Northwestern Polytechnical University
+        research: Studied how strain and exposure to air affect GaSe and InSe photodetectors. His master’s research was co-supervised with Tao Wang.
+        destination: Professor, School of Materials Science and Engineering, Northwestern Polytechnical University · 2021
+        url: https://gs.nwpu.edu.cn/info/2490/16897.htm
+        link: Research at Northwestern Polytechnical University
+  - id: undergraduates
+    title: Undergraduate alumni
+    subtitle: Final-year projects at Xidian University
+    people:
+      - name: Deao Bao
+        year: 2025
+        research: Fabrication of bilayer MoS₂ with a controlled twist angle.
+      - name: Weitao Liang
+        year: 2025
+        research: A microcontroller-based system for measuring the electrical properties of MoS₂.
+      - name: Hongzhi Zhu
+        year: 2024
+        research: Deep learning to identify the number of layers and twist angle in CVD-grown MoS₂.
+      - name: Jinyu Chi
+        year: 2024
+        research: Temperature sensing and data collection for the industrial Internet of Things.
+      - name: Liang Guan
+        year: 2023
+        research: Automatic identification of bilayer MoS₂ using deep learning.
+      - name: Xiaolong He
+        zh: 何小龙
+        year: 2022
+        research: Synthesis, characterisation and strain engineering of 2D semiconductor devices.
+        destination: Master’s research in the same group at Xidian University
+      - name: Yunqi Mou
+        zh: 牟云琪
+        year: 2022
+        research: On-chip memory devices based on chalcogenide phase-change materials.
+        destination: Graduate study, School of Microelectronics, Fudan University
+      - name: Lei Guo
+        zh: 郭蕾
+        year: 2022
+        research: Machine learning to measure the thickness of ultrathin semiconductors.
+        destination: Second degree in software engineering, Xidian University
+      - name: Yunming Yao
+        zh: 么芸溟
+        year: 2022
+        research: Quantum light sources made from ultra-wide-bandgap semiconductors.
+        destination: Master’s degree programme, University of Washington · Seattle
+      - name: Aiying Peng
+        zh: 彭艾盈
+        year: 2021
+        research: MEMS control of strain in 2D semiconductor materials.
+        destination: Graduate study, South China University of Technology
+      - name: Hangdong Wei
+        zh: 魏杭东
+        year: 2021
+        research: Fabrication of wrinkled monolayer transition metal dichalcogenides for devices.
+        destination: Graduate study, Institute of Semiconductors, Chinese Academy of Sciences
+      - name: Zhengkun Li
+        zh: 李政坤
+        year: 2021
+        research: Controlled strain in atomically thin MoS₂.
+        destination: Graduate study, Southeast University
+      - name: Haoxin Li
+        zh: 李浩鑫
+        year: 2021
+        research: Enhancement-mode and depletion-mode devices based on gallium oxide.
+        destination: Graduate study, University of Science and Technology of China (USTC)
+      - name: Dongbo Sun
+        zh: 孙东博
+        year: 2020
+        research: Strain control of nanoelectromechanical systems on MEMS chips.
+        destination: Graduate study in microelectronics, USTC
+      - name: Weifan Zhou
+        zh: 周伟凡
+        year: 2020
+        research: Flexible electronic skin that senses force and magnetic fields.
+        destination: Graduate study, Suzhou Institute of Nano-Tech and Nano-Bionics, Chinese Academy of Sciences
+      - name: Yaqun Ma
+        zh: 马亚群
+        year: 2020
+        research: Wide-bandgap Ga₂O₃ semiconductor materials and devices.
+        destination: Graduate study, Xidian University
+      - name: Shengjun Zhou
+        zh: 周圣均
+        year: 2020
+        research: Optical memory devices based on 2D semiconductors.
+        destination: Graduate study, Xidian University
+      - name: Jinjin Li
+        zh: 李金金
+        year: 2017
+        research: Chemical vapour deposition of 2D transition metal dichalcogenides.
+        destination: Graduate study, Tongji University
+      - name: Xinxin Yu
+        zh: 于欣欣
+        year: 2017
+        research: Transferring atomically thin transition metal dichalcogenides between substrates.
+        destination: BOE (京东方)
+      - name: Yu Xia
+        zh: 夏禹
+        year: 2017
+        research: Characterisation of the properties of transition metal sulfides.
+        destination: KTC
+visitors:
+  - name: Qianqian Wu
+    zh: 吴倩倩
+    year: 2024–25
+    affiliation: Jiangnan University
+    research: During a 12-month CSC doctoral visit at ICMM-CSIC, Qianqian and Ying Zhang adapted a €200 LCD 3D printer for wafer-scale maskless photolithography.
+    url: https://doi.org/10.1002/smtd.202501336
+    link: Small Methods
+  - name: Valentino Jadriško
+    year: 2021–22
+    affiliation: ICMM-CSIC
+    research: Four-week doctoral visit through ITN-2Exciting. Collaborative work explored how strain changes the electronic structure of WS₂ bilayers with different stacking angles.
+    url: /publication/2026-02-05-strain-control-ws2-homobilayers
+    link: Nanoscale
+  - name: Irantzu Landa-Garcia
+    year: 2021–22
+    affiliation: ICMM-CSIC
+    research: Four-week doctoral visit through ITN-2Exciting. Collaborative work examined how strain affects exciton dynamics in monolayer WS₂.
+    url: /publication/2026-11-19-strain-control-exciton-dynamics-ws2-monolayers
+    link: The Journal of Physical Chemistry Letters
+  - name: Xu-Qian Zheng
+    year: 2017–19
+    affiliation: Case Western Reserve University
+    research: Studied resonant nanoelectromechanical systems made from ultra-wide-bandgap crystals during joint research training with Philip Feng and Yong Xie.
+  - name: Zhan Wang
+    zh: 王湛
+    year: 2015–17
+    affiliation: Xidian University
+    research: Worked on salt-assisted growth of in-plane MoS₂–WS₂ heterostructures with Xiaohua Ma and Yong Xie.
+    note: National Scholarship
+    url: https://doi.org/10.1088/1361-6528/aa6f01
+    link: Nanotechnology

@@ -42,12 +42,7 @@ body { color: var(--slate); }
 }
 #main .page__content h3 { color: var(--ink); margin-top: 2em; }
 #main .page__content strong { color: var(--ink); font-weight: 600; }
-.team-intro { display: grid; grid-template-columns: minmax(0, 1fr) 32%; gap: 5%; align-items: start; }
-.team-intro figure { display: block; float: none; margin: .25em 0 0; width: auto; }
-.team-intro img { display: block; width: 100%; aspect-ratio: 1.18; height: auto; object-fit: cover; object-position: 50% 64%; }
-.team-intro figcaption { display: block; margin-top: .55em; font-size: .79em; color: var(--muted); }
-.team-links { display: flex; flex-wrap: wrap; gap: .4em 1.35em; font-weight: 600; font-size: .93em; }
-.section-note, .course-time, .source-links, .course-meta { font-size: .9em; color: var(--muted); }
+.course-time, .source-links, .course-meta { font-size: .9em; color: var(--muted); }
 #main .academic-list {
   display: grid;
   grid-template-columns: 19% minmax(0,1fr);
@@ -76,8 +71,6 @@ body { color: var(--slate); }
 #main .interview-body strong { color: var(--delft); }
 .interview-note { border-left: 3px solid #b9c9e2; padding-left: 1em; }
 @media (max-width: 720px) {
-  .team-intro { display: block; }
-  .team-intro img { aspect-ratio: 1.6; object-position: 50% 57%; }
   #main .academic-list { display: block; }
   #main .academic-list dt { padding: .85em 0 0; }
   #main .academic-list dd { border: 0; padding: .35em 0 1em; }

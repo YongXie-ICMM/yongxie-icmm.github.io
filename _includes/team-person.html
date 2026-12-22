@@ -1,0 +1,15 @@
+<li class="person">
+  <div class="person-name">
+    <h4>{{ person.name }}{% if person.zh %} <span lang="zh-CN">{{ person.zh }}</span>{% endif %}</h4>
+    <p>{% if person.year %}{{ person.year }}{% endif %}{% if person.year and person.affiliation %} · {% endif %}{{ person.affiliation }}</p>
+  </div>
+  <div class="person-work">
+    <p>{{ person.research }}</p>
+    {% if person.destination %}
+    <p class="destination"><span aria-hidden="true">→</span><span class="sr-only">Next step </span>{{ person.destination }}</p>
+    {% endif %}
+    {% if person.note or person.url %}
+    <p class="student-note">{% if person.note %}{{ person.note }}{% endif %}{% if person.note and person.url %} · {% endif %}{% if person.url %}<a href="{{ person.url }}">{{ person.link }} <span aria-hidden="true">↗</span></a>{% endif %}</p>
+    {% endif %}
+  </div>
+</li>
