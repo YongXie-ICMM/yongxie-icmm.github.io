@@ -16,8 +16,9 @@
 </script>
 
 <!-- For all browsers -->
-<link rel="stylesheet" href="{{ base_path }}/assets/css/main.css?v=20261028-news-images">
+<link rel="stylesheet" href="{{ base_path }}/assets/css/main.css?v=20261222-team">
 
+{% if page.academic or page.collection == 'teaching' %}<link rel="stylesheet" href="{{ base_path }}/assets/css/academic.css?v=1">{% endif %}
 {% if page.lattice %}<link rel="stylesheet" href="/assets/css/lattice.css?v=6">{% endif %}
 
 <meta http-equiv="cleartype" content="on">

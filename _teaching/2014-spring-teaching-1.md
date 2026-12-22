@@ -1,39 +1,17 @@
 ---
-title: "Artificial Intelligence Transforming Materials Science"
+title: Artificial Intelligence Transforming Materials Science
+title_zh: 人工智能变革材料科学
 collection: teaching
-type: "Undergraduate course"
+course_order: 1
+course_group: Undergraduate courses
+type: General studies
 permalink: /teaching/2019-spring-ai-materials
-venue: "Xidian University"
-date: 2020-01-01
-location: "Xi'an, China"
+venue: Xidian University
+location: Xi’an, China
+schedule: Spring and Fall 2020, Spring 2024 · 16 hours
+date: '2020-01-01'
 ---
 
-This is a general studies course exploring the role of AI in revolutionizing materials science, offered in the Spring 2020, Fall 2020, and Spring 2024 semesters.
+How can a model help a scientist choose the next experiment? This general studies course introduces the use of AI in materials research, from interpreting measurements to guiding materials synthesis.
 
----
-
-title: "Semiconductor Technology to Transform the Future"
-collection: teaching
-type: "Undergraduate course"
-permalink: /teaching/2020-fall-semiconductor-future
-venue: "University, General Studies"
-date: 2020-01-01
-location: "City, Country"
----
-
-This general studies course introduces disruptive advances in semiconductor technology.
-
----
-
-title: "Undergraduate Academic Guidance"
-collection: teaching
-type: "Undergraduate course"
-permalink: /teaching/2018-academic-guidance
-venue: "University"
-date: 2018-01-01
-location: "City, Country"
----
-
-A continual undergraduate academic advising program offered since 2018.
-
-======
+[All courses and teaching certificates](/teaching/)

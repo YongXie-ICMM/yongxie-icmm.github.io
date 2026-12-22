@@ -28,7 +28,7 @@ With 20+ years of research and engineering experience across academia and indust
   <div>
     <p>PhD students <strong>Qianqian Wu</strong> and <strong>Ying Zhang</strong> turned a €200 LCD 3D printer into a tool for <a href="/publication/2025-10-10-low-cost-maskless-photolithography-for-van-der-waals-materials-and-devices">patterning microelectronic devices</a>.</p>
     <p>Thinking about a thesis project or a research visit at ICMM-CSIC in Madrid? <a href="mailto:xieyong.nwpu@gmail.com?subject=Student%20research%20inquiry">Email me</a> with a question you’d like to explore, a little about your background and when you could start.</p>
-    <p class="yx-student-links"><a href="/photos/">Group photos</a> <a href="/learning/">Learning resources</a></p>
+    <p class="yx-student-links"><a href="/team/">Meet the team</a> <a href="/photos/">Group photos</a> <a href="/learning/">Learning resources</a></p>
   </div>
   <img src="/images/2025-small-methods-figure2.jpg" width="1440" height="1080" alt="The team behind the LCD 3D printer photolithography study" loading="lazy">
 </div>

@@ -3,10 +3,51 @@ layout: single
 title: "Teaching"
 permalink: /teaching/
 author_profile: true
+academic: true
+excerpt: "Courses at Xidian University in materials science, artificial intelligence, semiconductor technology and crystal growth."
 ---
 
-{% include base_path %}
+<p class="teaching-intro">At Xidian University, I taught students how semiconductor materials grow, how they work in devices and how AI can help answer experimental questions.</p>
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+{% assign courses = site.teaching | sort: "course_order" %}
+{% assign groups = courses | map: "course_group" | uniq %}
+{% for group in groups %}
+<h2>{{ group }}</h2>
+<dl class="academic-list course-list">
+  {% for course in courses %}
+    {% if course.course_group == group %}
+  <dt>{{ course.type }}</dt>
+  <dd>
+    <a href="{{ course.url }}">{{ course.title }}</a>
+    <span lang="zh-CN">{{ course.title_zh }}</span>
+    <span class="course-time">{{ course.schedule }}</span>
+  </dd>
+    {% endif %}
+  {% endfor %}
+</dl>
 {% endfor %}
+
+<h2 id="training">Teaching development</h2>
+<p>To bring statistics and machine learning into my teaching, I earned certificates in four core courses of the <a href="https://micromasters.mit.edu/ds/">MITx MicroMasters programme in Statistics and Data Science</a>. Each course title below opens its certificate.</p>
+<dl class="academic-list certificate-list">
+  <dt>2022 · MITx</dt>
+  <dd><a href="/images/teaching/mitx-statistics.png">Fundamentals of Statistics</a></dd>
+  <dt>2021 · MITx</dt>
+  <dd><a href="/images/teaching/mitx-data-analysis.jpg">Data Analysis: Statistical Modeling and Computation in Applications</a></dd>
+  <dt>2020 · MITx</dt>
+  <dd><a href="/images/teaching/mitx-machine-learning.jpg">Machine Learning with Python — From Linear Models to Deep Learning</a></dd>
+  <dt>2019 · MITx</dt>
+  <dd><a href="/images/teaching/mitx-probability.jpg">Probability — The Science of Uncertainty and Data</a></dd>
+</dl>
+
+<h3>Photonics and big data teaching</h3>
+<dl class="academic-list certificate-list">
+  <dt>2021 · UBCx</dt>
+  <dd><a href="/images/teaching/ubcx-silicon-photonics.jpg">Silicon Photonics Design, Fabrication and Data Analysis</a></dd>
+  <dt>2021 · Xidian / USF</dt>
+  <dd><a href="/images/teaching/xidian-usf-big-data.jpg">Summer Teacher Training Program on Big Data Teaching</a><br>Xidian University and the University of South Florida</dd>
+  <dt>2019 · MITx</dt>
+  <dd><a href="/images/teaching/mitx-photonic-circuits.jpg">Photonic Integrated Circuits 1</a></dd>
+</dl>
+
+<p class="source-links"><a href="/team/#undergraduates">Undergraduate research</a> · <a href="/learning/">Learning resources</a> · <a href="https://web.xidian.edu.cn/yxie/teach.html" lang="zh-CN">西电个人主页 · 课程教学</a></p>

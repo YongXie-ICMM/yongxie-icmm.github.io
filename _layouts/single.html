@@ -44,7 +44,10 @@ layout: default
           {% assign page_venue_has_year = true %}
         {% endif %}
         {% if page.collection == 'teaching' %}
-          {% if page_venue_has_year %}
+          {% if page.title_zh %}
+            <p class="course-subtitle" lang="zh-CN">{{ page.title_zh }}</p>
+            <p class="course-meta">{{ page.type }} · {{ page.venue }}{% if page.schedule %} · {{ page.schedule }}{% endif %}</p>
+          {% elsif page_venue_has_year %}
             <p> {{ page.type }}, <i>{{ page.venue }}</i> </p>
           {% else %}
             <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page_year }} </p>

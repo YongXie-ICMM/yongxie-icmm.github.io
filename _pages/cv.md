@@ -74,9 +74,14 @@ Talks
 
 Teaching
 ======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+{% assign courses = site.teaching | sort: "course_order" %}
+<ul>
+  {% for course in courses %}
+  <li><a href="{{ course.url }}">{{ course.title }}</a> · {{ course.schedule }}</li>
+  {% endfor %}
+</ul>
+
+[Course descriptions and teaching certificates](/teaching/)
 
 Honors
 ======
@@ -102,7 +107,7 @@ Learning Certificates
 * **2021** — **Data Analysis: Statistical Modeling and Computation in Applications**, MITx Courses
   * Issued: Jun 2021
   * Credential ID: `f523a4a64e6d4993bc73319d6985572b`
-* **2021** — **Phot1x: Silicon Photonics Design, Fabrication and Data Analysis**, MITx Courses
+* **2021** — **Phot1x: Silicon Photonics Design, Fabrication and Data Analysis**, UBCx
   * Issued: Apr 2021
   * Credential ID: `554a987262e648baacc005d115a696cf`
 * **2020** — **6.86x: Machine Learning with Python — From Linear Models to Deep Learning**, MITx Courses

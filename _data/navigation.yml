@@ -11,6 +11,9 @@ main:
   - title: "For Students"
     url: "/#for-students"
 
+  - title: "Team"
+    url: /team/
+
   - title: "Publications"
     url: /publications/
 

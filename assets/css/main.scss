@@ -71,3 +71,9 @@
     max-width: 100%;
   }
 }
+
+/* Leave room for the Team link before the mobile menu takes over. */
+.greedy-nav .visible-links li:not(:first-child) a {
+  margin-left: .72rem;
+  margin-right: .72rem;
+}
