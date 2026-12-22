@@ -23,6 +23,13 @@ alumni:
         destination: SiEn (芯恩) · Qingdao
         url: https://doi.org/10.1063/5.0283529
         link: APL Machine Learning
+      - name: Qianjie Lei
+        zh: 雷乾杰
+        year: 2026
+        affiliation: Xidian University
+        research: Applied AI to the growth and strain engineering of twisted bilayer MoS₂. He also helped build a <a href="https://doi.org/10.1063/5.0283529">self-driving lab</a> and studied how strain affects WS₂ bilayers.
+        url: /publication/2026-02-05-strain-control-ws2-homobilayers
+        link: Nanoscale
       - name: Xiaolong He
         zh: 何小龙
         year: Jun 2025
