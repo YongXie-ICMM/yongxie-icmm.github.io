@@ -37,6 +37,17 @@
 }
 .student-grid article { border-top: 2px solid var(--delft); padding: 16px 0 6px; }
 .student-grid p { margin: 0 0 12px; }
+#main .student-portrait {
+  float: right;
+  width: min(27%, 74px);
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 24%;
+  border-radius: 50%;
+  margin: 1px 0 0 10px;
+}
+.student-grid .student-place + p { clear: both; }
 #main .student-role { font: 600 11px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: .095em; text-transform: uppercase; color: var(--copper); margin-bottom: 8px; }
 #main .student-grid h3 { font: normal 28px/1.18 var(--book); letter-spacing: -.035em; margin: 0 0 5px; }
 #main .student-place, #main .student-note, #main .person-name p { font-size: 14px; line-height: 1.45; color: var(--muted); }

@@ -35,8 +35,6 @@ With 20+ years of research and engineering experience across academia and indust
 
 ## Latest Highlights
 
-- **Advanced Functional Materials** published our [study of MoS₂ memory devices](/group-news/#afm-mos2-memory). We used light to read the stored state without applying a voltage.
-
 - **Asia Marchesin** has won an [Erasmus+ EU4EU scholarship](/group-news/#asia-marchesin) to join our group at ICMM-CSIC and work on photodetectors based on 2D materials.
 
 - On Monday, 14 December 2026, I passed the oral defense for a **Tenured Scientist** position at **ICMM-CSIC**. I’ll officially join the institute soon. [CSIC *oposición* results (PDF)](https://sede.csic.gob.es/tramites/convocatorias-de-personal/convocatoria/url-externa?url=https://bambu.csic.es/alfresco/webdav/aplicaciones/Convocatorias/rrhh/2024/12/38140/75889/2024_12_38140_75889_CL24_5_PUB_APROB_SEGUNDA%20fase_Sintesis%20y%20Aplicacion%20de%20Materiales%20Bidimensionales.pdf)
@@ -50,7 +48,10 @@ With 20+ years of research and engineering experience across academia and indust
 {% assign selected_pubs = site.publications | where: 'selected', true | sort: 'date' | reverse %}
 <ul class="yx-publications">
 {% for post in selected_pubs %}
-  {% include record-row.html %}
+  {% assign first_author = post.citation | split: ". (" | first | split: ", " | first | strip %}
+  {% if first_author == site.author.name or post.co_first_authors contains site.author.name or post.corresponding_authors contains site.author.name %}
+    {% include record-row.html %}
+  {% endif %}
 {% endfor %}
 </ul>
 

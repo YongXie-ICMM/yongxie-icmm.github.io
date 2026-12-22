@@ -72,7 +72,7 @@ Publications
 
 <ul class="yx-publications">
   {% for post in site.publications reversed %}
-    {% include record-row.html %}
+    {% unless post.show_in_cv == false %}{% include record-row.html %}{% endunless %}
   {% endfor %}
 </ul>
 

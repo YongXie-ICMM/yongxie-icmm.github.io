@@ -2,7 +2,7 @@
 title: "Self-Powered Optoelectronic Memories Based on Large Area Exfoliated MoS₂ Flakes on ITO"
 collection: publications
 category: manuscripts
-selected: true
+show_in_cv: false
 online_first: true
 permalink: /publication/2026-12-22-self-powered-optoelectronic-memories
 excerpt: 'Light reveals the state of a MoS₂ memory device without an external read voltage. The direction of the photocurrent tells the two states apart.'
