@@ -5,8 +5,6 @@ permalink: /learning/science-road/
 author_profile: true
 ---
 
-# 科学之路 -- 我的启悟
-
 献给青年科学工作者  
 黄瑞新  
 （根据提供文稿整理）

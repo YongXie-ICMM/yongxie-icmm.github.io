@@ -5,9 +5,7 @@ permalink: /learning/
 author_profile: true
 ---
 
-## Recommended Resources
-
-### Research Writing and Figure Design
+## Research Writing and Figure Design
 
 - [Behind the Scenes of Paper Writing](https://www.sophielwang.com/blog/paper-writing)
   Sophie L. Wang shares her approach to writing research papers and planning figures.
@@ -15,7 +13,7 @@ author_profile: true
 - [Figma](https://www.figma.com/)
   A collaborative tool for designing figures and other visuals.
 
-### Programming
+## Programming
 
 - [MISSING Semester 2026 (MIT CSAIL)](https://missing.csail.mit.edu/2026/)
   A practical guide to tools and workflows that are often missing from formal CS curricula.
@@ -26,7 +24,7 @@ author_profile: true
 - [Andrej Karpathy - Intro to Large Language Models](https://www.youtube.com/watch?v=7xTGNNLPyMI&t=6315s)
   An excellent video for understanding the core ideas behind LLMs.
 
-### Education
+## Education
 
 - [如何培养创新型人才](/learning/innovative-talent/)
 

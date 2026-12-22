@@ -16,5 +16,3 @@ This work introduces nail-polish microfibers as accessible shadow masks for fabr
 **Article type:** Research Article · **Access:** Open access
 
 **Corresponding authors:** Yong Xie and Andres Castellanos-Gomez
-
-[Read the open-access article](https://doi.org/10.1039/d6na00537c).

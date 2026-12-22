@@ -1,20 +1,6 @@
-/* Team directory. Keep the site masthead, typography and profile consistent. */
-#main, .masthead__inner-wrap { max-width: 1220px; padding-inline: clamp(20px,4vw,48px); }
-#site-nav .visible-links a[href$="/team/"] { color: var(--delft); }
-#site-nav .visible-links a[href$="/team/"]:before { transform: scaleX(1); }
-@media (min-width: 1111px) {
-  #site-nav .masthead__menu-item--lg { min-width: calc(196px + clamp(28px,5vw,68px) - 1rem); }
-}
-@media (min-width: 925px) {
-  #main { display: grid; grid-template-columns: 196px minmax(0,1fr); gap: clamp(28px,5vw,68px); }
-  #main:before, #main:after { display: none; }
-  #main .sidebar { position: sticky; top: 96px; padding: 0; align-self: start; width: auto; margin: 0; height: auto; max-height: calc(100vh - 100px); overflow-y: auto; }
-  #main .page { width: auto; margin: 0; padding: 0; min-width: 0; }
-  #main .sidebar div.author__avatar { display: block; width: 158px; margin: 8px 0 0; }
-  #main .sidebar .author__avatar img { display: block; width: 100%; }
-}
+/* Team directory */
 #main .page__title { font-size: clamp(2.4rem, 4.6vw, 3.2rem); margin: 0 0 18px; letter-spacing: -.04em; }
-#main .team-page { --copper: #ab5325; font-size: 16px; line-height: 1.6; }
+#main .team-page { font-size: 16px; line-height: 1.6; }
 .team-page [hidden] { display: none !important; }
 .team-page [id] { scroll-margin-top: 6rem; }
 #main .team-page h2 { margin: 0 0 22px; font-size: clamp(1.75rem, 3vw, 2.15rem); letter-spacing: -.035em; }

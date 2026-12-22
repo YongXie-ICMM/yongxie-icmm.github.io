@@ -46,20 +46,7 @@ With 20+ years of research and engineering experience across academia and indust
 {% assign selected_pubs = site.publications | where: 'selected', true | sort: 'date' | reverse %}
 <ul class="yx-publications">
 {% for post in selected_pubs %}
-  {% assign journal = post.venue | split: ", " | first %}
-  <li>
-    <time datetime="{{ post.date | date: '%Y' }}">{{ post.date | date: '%Y' }}</time>
-    <div>
-      <a class="yx-paper-title" href="{{ post.url }}">{{ post.title }}</a>
-      <div class="yx-paper-details">
-        <span><em>{{ journal }}</em>{{ post.venue | remove_first: journal }}{% if post.online_first %} · Online {{ post.date | date: "%-d %b" }}{% endif %}</span>
-        <span class="yx-paper-links">
-          {% if post.link %}<a href="{{ post.link }}" aria-label="Article for {{ post.title | strip_html | escape }}">Article</a>{% endif %}
-          {% if post.paperurl and post.paperurl != post.link %}<a href="{{ post.paperurl }}" aria-label="PDF for {{ post.title | strip_html | escape }}">PDF</a>{% endif %}
-        </span>
-      </div>
-    </div>
-  </li>
+  {% include record-row.html %}
 {% endfor %}
 </ul>
 
@@ -69,7 +56,7 @@ With 20+ years of research and engineering experience across academia and indust
 
 {% assign recent_talks = site.talks | sort: 'date' | reverse %}
 {% for post in recent_talks limit:3 %}
-- **{{ post.title }}** ({{ post.date | date: "%Y-%m" }}){% if post.venue %} — {{ post.venue }}{% endif %}{% if post.location %}, {{ post.location }}{% endif %}
+- [**{{ post.title }}**]({{ post.url }}) ({{ post.date | date: "%Y-%m" }}){% if post.venue %} — {{ post.venue }}{% endif %}{% if post.location %}, {{ post.location }}{% endif %}
 {% endfor %}
 
 [View all talks](/talks/)

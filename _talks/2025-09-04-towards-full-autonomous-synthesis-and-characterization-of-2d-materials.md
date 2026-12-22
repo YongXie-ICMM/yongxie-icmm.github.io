@@ -13,5 +13,3 @@ header:
 ---
 
 Invited talk on using LLMs and AI to achieve fully autonomous synthesis and characterization of 2D materials.
-
-[Download Slides](/files/Flatlands2025_YXie_v2.pdf)

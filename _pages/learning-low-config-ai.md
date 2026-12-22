@@ -5,8 +5,6 @@ permalink: /learning/low-config-ai/
 author_profile: true
 ---
 
-# 西湖大学讲席教授陈华一：警惕将学生培养为“低配版AI”
-
 （转载自科学网 https://news.sciencenet.cn/htmlnews/2024/9/529430.shtm）  
 作者：王兆昱  来源：中国科学报  发布时间：2024/9/6 20:45:02
 

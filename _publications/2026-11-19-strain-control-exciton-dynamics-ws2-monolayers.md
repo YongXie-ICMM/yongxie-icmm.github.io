@@ -1,5 +1,5 @@
 ---
-title: "Strain Control of the Exciton Dynamics in WS2 Monolayers"
+title: "Strain Control of the Exciton Dynamics in WS₂ Monolayers"
 collection: publications
 category: manuscripts
 permalink: /publication/2026-11-19-strain-control-exciton-dynamics-ws2-monolayers
@@ -11,5 +11,3 @@ link: 'https://doi.org/10.1021/acs.jpclett.6c02377'
 ---
 
 In this collaborative study, uniaxial tensile strain is used to tune exciton recombination in WS₂ monolayers. At 1% applied strain, the dominant few-picosecond recombination time is reduced by about half, pointing to strain as a tool for controlling exciton dynamics in 2D semiconductors.
-
-[Read the article](https://doi.org/10.1021/acs.jpclett.6c02377).

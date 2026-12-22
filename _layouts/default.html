@@ -11,7 +11,10 @@ layout: compress
     {% include head/custom.html %}
   </head>
 
-  <body>
+  {% assign section = page.url | split: '/' | slice: 1 | first %}
+  {% if section == 'publication' %}{% assign section = 'publications' %}{% endif %}
+  {% if page.url == '/' %}{% assign section = 'home' %}{% endif %}
+  <body data-section="{{ section | escape }}">
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}

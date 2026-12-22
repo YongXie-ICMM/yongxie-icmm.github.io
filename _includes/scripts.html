@@ -1,13 +1,11 @@
 <script src="{{ base_path }}/assets/js/main.min.js"></script>
 <script defer src="{{ base_path }}/assets/js/visitor-stats.js"></script>
 
-{% if page.lattice %}
 <script>
   /* Close the mobile menu on in-page navigation. */
   document.getElementById('site-nav')?.addEventListener('click', function (event) {
     if (event.target.closest('.hidden-links a')) this.querySelector('button.close')?.click();
   });
 </script>
-{% endif %}
 
 {% include analytics.html %}

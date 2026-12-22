@@ -18,8 +18,12 @@
 <!-- For all browsers -->
 <link rel="stylesheet" href="{{ base_path }}/assets/css/main.css?v=20261222-team">
 
-{% if page.academic or page.collection == 'teaching' %}<link rel="stylesheet" href="{{ base_path }}/assets/css/academic.css?v=1">{% endif %}
-{% if page.team %}<link rel="stylesheet" href="{{ base_path }}/assets/css/team.css?v=2">{% endif %}
-{% if page.lattice %}<link rel="stylesheet" href="/assets/css/lattice.css?v=6">{% endif %}
+<link rel="stylesheet" href="{{ base_path }}/assets/css/site.css?v=1">
+{% if page.lattice %}
+<link rel="stylesheet" href="{{ base_path }}/assets/css/lattice.css?v=7">
+{% else %}
+<link rel="stylesheet" href="{{ base_path }}/assets/css/academic.css?v=2">
+{% endif %}
+{% if page.team %}<link rel="stylesheet" href="{{ base_path }}/assets/css/team.css?v=3">{% endif %}
 
 <meta http-equiv="cleartype" content="on">

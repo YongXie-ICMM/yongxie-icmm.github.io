@@ -1,0 +1,28 @@
+{% comment %}Keep the Markdown year headings and date labels used by main.py.{% endcomment %}
+{% capture year_marker %}
+## {% endcapture %}
+{% capture entry_marker %}
+- [{% endcapture %}
+{% assign sections = news | split: year_marker %}
+<nav class="section-jumps" aria-label="Browse news by year">
+  {% for section_text in sections offset:1 %}
+    {% assign year = section_text | slice: 0,4 %}
+    <a href="#year-{{ year }}">{{ year }}</a>
+  {% endfor %}
+</nav>
+{% for section_text in sections offset:1 %}
+  {% assign year = section_text | slice: 0,4 %}
+  <h2 class="year-heading" id="year-{{ year }}"><span id="{{ year }}">{{ year }}</span></h2>
+  {% assign entries = section_text | split: entry_marker %}
+  {% assign intro = entries.first | remove_first: year | strip %}
+  {% if intro != "" %}{{ intro | markdownify }}{% endif %}
+  {% for entry in entries offset:1 %}
+    {% assign label = entry | split: "]" | first %}
+    {% assign iso = label | replace: ".", "-" %}
+    {% assign prefix = label | append: "]" %}
+<div class="news-entry">
+  <time datetime="{{ iso }}">{% case iso.size %}{% when 10 %}{{ iso | date: "%-d %b" }}{% when 7 %}{{ iso | append: "-01" | date: "%b" }}{% else %}{{ year }}{% endcase %}</time>
+  <div class="news-copy">{{ entry | remove_first: prefix | strip | markdownify }}</div>
+</div>
+  {% endfor %}
+{% endfor %}

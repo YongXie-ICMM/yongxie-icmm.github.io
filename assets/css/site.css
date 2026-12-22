@@ -1,0 +1,111 @@
+:root {
+  --copper: #ab5325;
+  --muted: #526977;
+  --rule: #dce5eb;
+  --ink: #152b36;
+  --slate: #3e515d;
+  --quiet: #59717a;
+  --delft: #1f305e;
+  --hairline: #dfe7e8;
+  --book: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+}
+body { color: var(--slate); }
+#main, .masthead__inner-wrap { max-width: 1220px; padding-inline: clamp(20px,4vw,48px); }
+@media (min-width: 1111px) {
+  #site-nav .masthead__menu-item--lg { min-width: calc(196px + clamp(28px,5vw,68px) - 1rem); }
+}
+.masthead { border-color: var(--hairline); }
+#site-nav a { font-size: 15px; color: var(--slate); }
+#site-nav .masthead__menu-item--lg a { color: var(--ink); font-size: 17px; letter-spacing: -.025em; }
+#site-nav a[aria-current] { color: var(--delft); }
+#site-nav a[aria-current]:before { transform: scaleX(1); }
+#site-nav .visible-links a:before { height: 2px; background: var(--delft); }
+#site-nav button { background-color: var(--ink); border-radius: 4px; }
+#main a { color: var(--delft); text-decoration-color: #b9c9e2; text-underline-offset: .2em; }
+#main a:hover, #main a:focus-visible { color: var(--ink); text-decoration-color: var(--delft); }
+#main .sidebar { opacity: 1; }
+#main .sidebar .author__urls-wrapper { cursor: auto; }
+#main .sidebar .author__name { color: var(--ink); letter-spacing: -.02em; }
+#main .sidebar .author__avatar img {
+  display:block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: 50% 18%;
+  border-radius: 50%;
+  padding: 0;
+  border: 0;
+}
+#main .author__urls a { color: var(--slate); }
+#main .author__urls li i { color: var(--quiet); text-align: center; }
+@media (min-width:925px) {
+  #main { display: grid; grid-template-columns: 196px minmax(0,1fr); gap: clamp(28px,5vw,68px); }
+  #main:before, #main:after { display:none; }
+  #main .sidebar { position:sticky; top: 96px; padding: 0; align-self: start; width: auto; height: auto; max-height: calc(100vh - 100px); overflow-y: auto; margin: 0; }
+  #main > .page, #main > .archive { float: none; width: auto; padding:0; margin:0; min-width:0; }
+  #main .sidebar div.author__avatar { display:block; width:158px; margin: 8px 0 0; }
+  #main > .page:first-child, #main > .archive:first-child { grid-column: 1 / -1; }
+  #main > .page__related { grid-column: 2; width: auto; padding: 0; }
+  #main .sidebar .author__urls { display: block !important; }
+  #main .sidebar .author__urls-wrapper button { display: none; }
+  #main .sidebar .author__name { font-size: 20px; margin: 18px 0 6px; }
+  #main .sidebar .author__desktop { display: block; }
+  #main .author__bio { font-size:14px; line-height:1.55; margin:0; max-width: 185px; }
+  #main .author__urls { margin-top: 24px; padding: 18px 0 0; border-top: 1px solid var(--hairline); }
+  #main .author__urls li { font-size:14px; line-height: 1.6; margin-bottom: 5px; }
+  #main .author__urls li a { padding-block: 0; }
+  #main .author__urls i { min-width: 20px; margin-right: 7px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  #main, .masthead, .page__footer { animation: none; }
+}
+@media (min-width:925px) and (max-width:1110px) {
+  #main { grid-template-columns: 170px minmax(0,1fr); gap: 36px; }
+}
+
+/* Publication metadata is identical on the homepage, in the CV and in the catalogue. */
+.yx-publications li {
+  display:grid;
+  grid-template-columns: 3em minmax(0, 1fr);
+  column-gap:1em;
+  line-height:1.5;
+}
+.yx-publications time {
+  font-size:15px;
+  line-height:1.7;
+  font-variant-numeric:tabular-nums;
+  color:var(--quiet);
+}
+#main .yx-paper-title {
+  display: block;
+  width: fit-content;
+  color:var(--ink);
+  text-decoration:none;
+  font-weight:600;
+  text-wrap:pretty;
+}
+#main .yx-paper-title:is(:hover,:focus-visible) { color:var(--delft); text-decoration:underline; }
+.yx-paper-details {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:4px 16px;
+  margin-top:5px;
+  font-size:15px;
+}
+#main .yx-paper-links { display: inline-flex; gap: 16px; }
+@media (max-width:640px) {
+  .yx-publications li { grid-template-columns:minmax(0,1fr); gap:3px; }
+  .yx-publications time { font-weight:500; font-size:14px; }
+  .yx-paper-details { display:grid; gap:6px; }
+}
+#main .yx-paper-links a { white-space: nowrap; }
+#main .page__content :is(h1,h2,h3,h4,time)[id] { scroll-margin-top: 6rem; }
+#main .page__content { overflow-wrap: anywhere; }
+#main .sidebar img { transition: none; }
+#site-nav .hidden-links a[aria-current] { font-weight: 600; }
+@media (max-width: 924px) {
+  #main .sidebar { z-index: 4; }
+  #main .author__urls-wrapper button { font-size: 13px; padding: 8px 11px; }
+}

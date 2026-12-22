@@ -1,0 +1,9 @@
+{% if page.collection == 'publications' %}
+  <a class="section-back" href="/publications/">← Publications</a>
+{% elsif page.collection == 'talks' %}
+  <a class="section-back" href="/talks/">← Talks</a>
+{% elsif page.collection == 'teaching' %}
+  <a class="section-back" href="/teaching/">← Teaching</a>
+{% elsif page.url contains '/learning/' and page.url != '/learning/' %}
+  <a class="section-back" href="/learning/">← Learning</a>
+{% endif %}

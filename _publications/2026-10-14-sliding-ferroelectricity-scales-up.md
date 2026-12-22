@@ -16,5 +16,3 @@ This News & Views article discusses how wafer-scale growth of rhombohedral boron
 **Article type:** News & Views
 
 **Corresponding authors:** Yong Xie and Andres Castellanos-Gomez
-
-[Read the article at Nature Nanotechnology](https://www.nature.com/articles/s41565-026-02293-z).

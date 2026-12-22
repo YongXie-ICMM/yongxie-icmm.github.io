@@ -16,5 +16,3 @@ This work presents a low-cost approach to reconstructive spectrometry using arra
 **Article type:** Research Article · **Access:** Open access
 
 **Corresponding author:** Andres Castellanos-Gomez
-
-[Read the open-access article](https://doi.org/10.1063/5.0301896).

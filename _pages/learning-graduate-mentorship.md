@@ -5,8 +5,6 @@ permalink: /learning/graduate-mentorship/
 author_profile: true
 ---
 
-# 培养研究生，导师应先学生之忧而忧
-
 （转自科学网）
 
 ■ 中国科学院院士 杨卫
