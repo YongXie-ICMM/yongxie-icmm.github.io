@@ -8,6 +8,7 @@ date: 2023-11-17
 venue: 'Trends in Chemistry, 5(12), 920–934'
 paperurl: '/files/paper2.pdf'
 link: 'https://www.cell.com/trends/chemistry/fulltext/S2589-5974(23)00238-1'
+corresponding_authors: ["Andres Castellanos-Gomez", "Yong Xie"]
 citation: 'Wenliang Zhang, Kexin He, Andres Castellanos-Gomez, Yong Xie. (2023). &quot;Van der Waals Materials for Paper Electronics.&quot; <i>Trends in Chemistry</i>, Elsevier.'
 ---
 

@@ -105,6 +105,28 @@ body { color: var(--slate); }
   font-weight: 700;
   white-space: nowrap;
 }
+#main .paper-author { display: inline-block; max-width: 100%; }
+#main .author-mark {
+  color: var(--copper);
+  position: relative;
+  vertical-align: baseline;
+  top: -.35em;
+  font-size: .82em;
+  line-height: 0;
+  font-weight: 600;
+  margin-left: .1em;
+}
+#main .author-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 22px;
+  margin: 0 0 16px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.55;
+}
+#main .author-key .author-mark { font-size: 1em; top: -.12em; margin: 0 .1em 0 0; }
+#main header .author-key { font-size: 13px; margin-bottom: 12px; }
 #main header .yx-paper-authors { font-size: 16px; margin-bottom: 10px; }
 .yx-paper-details {
   color: var(--muted);

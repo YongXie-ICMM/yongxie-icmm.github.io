@@ -9,6 +9,8 @@ date: 2021-02-01
 venue: 'Advanced Materials Technologies, 6(2), 2000794'
 paperurl: '/files/paper3.pdf'
 link: 'https://onlinelibrary.wiley.com/doi/full/10.1002/admt.202000794'
+corresponding_authors: ["Yong Xie", "Philip X.-L. Feng"]
+co_first_authors: ["Yong Xie", "Jaesung Lee"]
 citation: 'Yong Xie, Jaesung Lee, Yanan Wang, Philip X.-L. Feng. (2021). &quot;Straining and Tuning Atomic Layer Nanoelectromechanical Resonators via Comb-Drive MEMS Actuators.&quot; <i>Advanced Materials Technologies</i>, 6(2), 2000794.'
 ---
 

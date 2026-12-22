@@ -7,6 +7,8 @@ excerpt: 'This paper presents a facile three-point approach combined with a dry 
 date: 2022-08-28
 venue: 'Journal of Applied Physics, 132(8)'
 paperurl: '/files/paper4.pdf'
+corresponding_authors: ["Yong Xie"]
+co_first_authors: ["Wenshuai Hu", "Yabin Wang"]
 citation: 'Wenshuai Hu, Yabin Wang, Kexin He, Xiaolong He, Yan Bai, Chenyang Liu, Nan Zhou, Haolin Wang, Peixian Li, Xiaohua Ma, Yong Xie. (2022). &quot;Straining of Atomically Thin WSe2 Crystals: Suppressing Slippage by Thermal Annealing.&quot; <i>Journal of Applied Physics</i>, 132(8).' 
 link: 'https://pubs.aip.org/aip/jap/article/132/8/085104/2837483'
 ---

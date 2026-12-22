@@ -35,6 +35,8 @@ With 20+ years of research and engineering experience across academia and indust
 
 ## Latest Highlights
 
+- **Advanced Functional Materials** published our [study of MoS₂ memory devices](/group-news/#afm-mos2-memory). We used light to read the stored state without applying a voltage.
+
 - **Asia Marchesin** has won an [Erasmus+ EU4EU scholarship](/group-news/#asia-marchesin) to join our group at ICMM-CSIC and work on photodetectors based on 2D materials.
 
 - On Monday, 14 December 2026, I passed the oral defense for a **Tenured Scientist** position at **ICMM-CSIC**. I’ll officially join the institute soon. [CSIC *oposición* results (PDF)](https://sede.csic.gob.es/tramites/convocatorias-de-personal/convocatoria/url-externa?url=https://bambu.csic.es/alfresco/webdav/aplicaciones/Convocatorias/rrhh/2024/12/38140/75889/2024_12_38140_75889_CL24_5_PUB_APROB_SEGUNDA%20fase_Sintesis%20y%20Aplicacion%20de%20Materiales%20Bidimensionales.pdf)
@@ -42,6 +44,8 @@ With 20+ years of research and engineering experience across academia and indust
 - **Recent publications (2026)** include a [mini-review on autonomous 2D device development](/publication/2026-12-10-autonomous-development-of-2d-devices) in *Nano Letters*, a News & Views article on sliding ferroelectricity in *Nature Nanotechnology*, and studies of submicron patterning in *Nanoscale Advances* and LED-based reconstructive spectroscopy in *Applied Physics Letters*. [Publications](/publications/)
 
 ## Selected Publications
+
+{% include author-key.html %}
 
 {% assign selected_pubs = site.publications | where: 'selected', true | sort: 'date' | reverse %}
 <ul class="yx-publications">

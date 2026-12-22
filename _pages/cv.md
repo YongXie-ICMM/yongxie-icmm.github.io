@@ -68,6 +68,8 @@ Skills
 
 Publications
 ------
+{% include author-key.html %}
+
 <ul class="yx-publications">
   {% for post in site.publications reversed %}
     {% include record-row.html %}

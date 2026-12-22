@@ -7,6 +7,7 @@ permalink: /publication/2026-08-24-submicron-microdevice-patterning
 excerpt: 'Open access: Plasma-thinned nail-polish microfibers serve as low-cost shadow masks for submicron electrode patterning and fabrication of 2D-material microdevices.'
 date: 2026-08-24
 venue: 'Nanoscale Advances, 8(21), 6189–6197'
+corresponding_authors: ["Yong Xie", "Andres Castellanos-Gomez"]
 citation: 'Yong Xie, Qianjie Lei, Nuria Jiménez-Arévalo, Esteban Zamora-Amo, Thomas Pucher, Andres Castellanos-Gomez. (2026). &quot;Submicron microdevice patterning with plasma-thinned nail-polish microfiber shadow masks.&quot; <i>Nanoscale Advances</i>. DOI: 10.1039/d6na00537c.'
 link: 'https://doi.org/10.1039/d6na00537c'
 ---

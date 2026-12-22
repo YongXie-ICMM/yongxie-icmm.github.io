@@ -4,7 +4,7 @@
   <div>
     <a class="yx-paper-title" href="{{ post.url }}">{{ post.title }}</a>
     {% if post.collection == "publications" and post.citation %}
-      {% include paper-citation.html citation=post.citation byline=true %}
+      {% include paper-citation.html paper=post byline=true %}
     {% endif %}
     <div class="yx-paper-details">
       {% if post.collection == "talks" %}
@@ -23,7 +23,7 @@
     <details class="record-summary">
       <summary>{% if post.excerpt %}Summary &amp; citation{% else %}Citation{% endif %}</summary>
       {% if post.excerpt %}{{ post.excerpt | markdownify }}{% endif %}
-      <p class="citation">{% include paper-citation.html citation=post.citation %}</p>
+      <p class="citation">{% include paper-citation.html paper=post %}</p>
     </details>
     {% endif %}
   </div>

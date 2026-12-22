@@ -7,6 +7,7 @@ excerpt: 'This study presents a facile laser trimming method to insulate single-
 date: 2022-12-21
 venue: 'Nano Research, 16(4), 5042–5046'
 paperurl: '/files/paper5.pdf'  # Replace with actual URL if available
+corresponding_authors: ["Yong Xie", "Andres Castellanos-Gomez"]
 citation: 'Yong Xie, Onur Çakıroğlu, Wenshuai Hu, Kexin He, Sergio Puebla, Thomas Pucher, Qinghua Zhao, Xiaohua Ma, Carmen Munuera, Andres Castellanos-Gomez. (2023). &quot;Laser Trimming for Lithography-Free Fabrications of MoS2 Devices.&quot; <i>Nano Research</i>, 16(4), 5042-5046.' 
 link: 'https://link.springer.com/article/10.1007/s12274-022-5241-2'  # Replace with actual URL if available
 ---

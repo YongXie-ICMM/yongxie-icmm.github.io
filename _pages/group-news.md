@@ -8,6 +8,9 @@ author_profile: true
 {% capture news %}
 ## 2026
 
+- [2026.12.22] Our paper [Self-Powered Optoelectronic Memories Based on Large Area Exfoliated MoS₂ Flakes on ITO](https://doi.org/10.1002/adfm.80379) is now online in *Advanced Functional Materials*. Congratulations to **Nuria Jimenez-Arevalo** and the team! We showed that light can read a stored bit without an external voltage. The two memory states produce photocurrents in opposite directions.
+{: #afm-mos2-memory }
+
 - [2026.12.17] Congratulations to **Asia Marchesin**, a master’s student at the University of Padua, on winning an **Erasmus+ EU4EU scholarship**! She will join our group at **ICMM-CSIC** in Madrid for a research traineeship on **photodetectors based on 2D materials**.
 {: #asia-marchesin }
 

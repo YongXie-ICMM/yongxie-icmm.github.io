@@ -5,6 +5,7 @@
     <a class="outbound" href="{{ site.author.googlescholar }}">Google Scholar <span aria-hidden="true">↗</span></a>
   {% endif %}
 </nav>
+{% if page.url == '/publications/' %}{% include author-key.html %}{% endif %}
 {% for year in by_year %}
   <h2 class="year-heading" id="year-{{ year.name }}">{{ year.name }}</h2>
   <ul class="yx-publications">

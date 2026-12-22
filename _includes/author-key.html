@@ -1,0 +1,4 @@
+<div class="author-key">
+  {% if include.paper == nil or include.paper.corresponding_authors %}<span><sup class="author-mark">*</sup> Corresponding author</span>{% endif %}
+  {% if include.paper == nil or include.paper.co_first_authors %}<span><sup class="author-mark">†</sup> Co-first authors (equal contribution)</span>{% endif %}
+</div>

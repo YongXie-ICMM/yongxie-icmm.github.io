@@ -1,24 +1,35 @@
 {%- comment -%}
   Publication citations use "Author, Author. (Year). Title…".
-  Keep the byline and the complete reference tied to the same author list.
+  Show contribution marks only in bylines so readers can copy a clean citation.
 {%- endcomment -%}
-{%- assign citation_parts = include.citation | split: ". (" -%}
+{%- assign citation = include.paper.citation -%}
+{%- assign citation_parts = citation | split: ". (" -%}
 {%- if citation_parts.size > 1 -%}
   {%- assign author_names = citation_parts.first | replace: ", and ", ", " | split: ", " -%}
   {%- if include.byline %}<div class="yx-paper-authors">{% endif -%}
   {%- for author_name in author_names -%}
     {%- unless forloop.first %}, {% endunless -%}
+    {%- if include.byline %}<span class="paper-author">{% endif -%}
     {%- if author_name == site.author.name -%}
       <strong>{{ author_name | escape }}</strong>
     {%- else -%}
       {{ author_name | escape }}
     {%- endif -%}
+    {%- if include.byline -%}
+      {%- if include.paper.corresponding_authors contains author_name -%}
+        <sup class="author-mark" title="Corresponding author">*</sup>
+      {%- endif -%}
+      {%- if include.paper.co_first_authors contains author_name -%}
+        <sup class="author-mark" title="Co-first author (equal contribution)">†</sup>
+      {%- endif -%}
+      </span>
+    {%- endif -%}
   {%- endfor -%}
   {%- if include.byline -%}
     </div>
   {%- else -%}
-    {{ include.citation | remove_first: citation_parts.first }}
+    {{ citation | remove_first: citation_parts.first }}
   {%- endif -%}
 {%- elsif include.byline != true -%}
-  {{ include.citation }}
+  {{ citation }}
 {%- endif -%}
