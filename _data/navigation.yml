@@ -8,6 +8,9 @@ main:
   - title: "Home"
     url: /
 
+  - title: "For Students"
+    url: "/#for-students"
+
   - title: "Publications"
     url: /publications/
 

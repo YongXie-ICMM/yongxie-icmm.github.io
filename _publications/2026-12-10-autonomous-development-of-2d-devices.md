@@ -3,6 +3,7 @@ title: "Integration toward End-to-End Autonomous Development of 2D Devices"
 collection: publications
 category: manuscripts
 selected: true
+online_first: true
 permalink: /publication/2026-12-10-autonomous-development-of-2d-devices
 excerpt: 'This mini-review explores how measurements from one 2D device can guide the choice of materials and the design of the next.'
 date: 2026-12-10

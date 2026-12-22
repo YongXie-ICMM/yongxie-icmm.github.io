@@ -7,6 +7,8 @@ author_profile: true
 
 ## 2026
 
+- <time datetime="2026-12-17" id="asia-marchesin" style="scroll-margin-top: 6rem;">[2026.12.17]</time> Congratulations to **Asia Marchesin**, a master’s student at the University of Padua, on winning an **Erasmus+ EU4EU scholarship**! She will join our group at **ICMM-CSIC** in Madrid for a research traineeship on **photodetectors based on 2D materials**.
+
 - [2026.12.14] On Monday, I passed the oral defense in the Spanish National Research Council’s competitive selection process (*oposición*). After several years as a visiting professor, I’ll soon officially join **ICMM-CSIC** as a **Tenured Scientist** (*Científico Titular*). [Official CSIC results (PDF)](https://sede.csic.gob.es/tramites/convocatorias-de-personal/convocatoria/url-externa?url=https://bambu.csic.es/alfresco/webdav/aplicaciones/Convocatorias/rrhh/2024/12/38140/75889/2024_12_38140_75889_CL24_5_PUB_APROB_SEGUNDA%20fase_Sintesis%20y%20Aplicacion%20de%20Materiales%20Bidimensionales.pdf)
 
 - [2026.12.10] Our mini-review, [Integration toward End-to-End Autonomous Development of 2D Devices](https://doi.org/10.1021/acs.nanolett.6c03964), was published online in *Nano Letters*. We examine how automated material identification, device design, fabrication, and characterization can be connected in closed-loop workflows for 2D devices.
