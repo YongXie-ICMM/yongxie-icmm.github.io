@@ -3,7 +3,7 @@
   --ink: #152b36;
   --slate: #3e515d;
   --quiet: #59717a;
-  --sea: #176f73;
+  --delft: #1f305e;
   --hairline: #dfe7e8;
   --book: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
 }
@@ -15,12 +15,12 @@ body { color: var(--slate); }
 .masthead { border-color: var(--hairline); }
 #site-nav a { font-size: 15px; color: var(--slate); }
 #site-nav .masthead__menu-item--lg a { color: var(--ink); font-size: 17px; letter-spacing: -.025em; }
-#site-nav .visible-links li:nth-child(2) a { color: var(--sea); }
+#site-nav .visible-links li:nth-child(2) a { color: var(--delft); }
 #site-nav .visible-links li:nth-child(2) a:before { transform: scaleX(1); }
-#site-nav .visible-links a:before { height: 2px; background: var(--sea); }
+#site-nav .visible-links a:before { height: 2px; background: var(--delft); }
 #site-nav button { background-color: var(--ink); border-radius: 4px; }
-#main a { color: var(--sea); text-decoration-color: #bacdcd; text-underline-offset: .2em; }
-#main a:hover { color: var(--ink); text-decoration-color: var(--sea); }
+#main a { color: var(--delft); text-decoration-color: #b9c9e2; text-underline-offset: .2em; }
+#main a:hover { color: var(--ink); text-decoration-color: var(--delft); }
 #main .sidebar { opacity: 1; }
 #main .sidebar .author__urls-wrapper { cursor: auto; }
 #main .sidebar .author__name { color: var(--ink); letter-spacing: -.02em; }
@@ -71,7 +71,7 @@ body { color: var(--slate); }
 .yx-identity { padding-top: 25px; }
 .yx-kicker {
   display: block;
-  color: var(--sea);
+  color: var(--delft);
   letter-spacing: .19em;
   font: 600 11px/18px -apple-system, system-ui, sans-serif;
   text-transform: uppercase;
@@ -85,7 +85,7 @@ body { color: var(--slate); }
   overflow-wrap: normal;
 }
 .yx-role {
-  color: var(--sea);
+  color: var(--delft);
   font-size: clamp(16px,1.48vw,19px);
   font-weight: 500;
   letter-spacing: -.015em;
@@ -101,7 +101,7 @@ body { color: var(--slate); }
 }
 #lattice svg { display:block; width:100%; height:100%; overflow:visible; pointer-events:none; }
 #lattice svg:focus { outline:none; }
-#lattice svg:focus-visible .lattice-center { fill: var(--sea); r:5px; }
+#lattice svg:focus-visible .lattice-center { fill: var(--delft); r:5px; }
 #lattice path { fill:none; stroke:#becfd4; stroke-width:1; }
 #lattice .lattice-neighbors { stroke-width: 1.5; }
 #lattice .lattice-atoms circle {
@@ -167,7 +167,7 @@ body { color: var(--slate); }
   #main .sidebar .author__content { display:none; }
   #main .sidebar div.author__avatar { width:var(--portrait); }
   #main .author__urls-wrapper { display:block; pointer-events:auto; }
-  #main .author__urls-wrapper button { font-size: 13px; color: var(--sea); border: 1px solid var(--hairline); padding: 8px 11px; }
+  #main .author__urls-wrapper button { font-size: 13px; color: var(--delft); border: 1px solid var(--hairline); padding: 8px 11px; }
   #main .yx-hero { margin:0 0 18px; min-height:0; display:block; }
   .yx-identity { padding: 0; }
   .yx-kicker { height:var(--ribbon); display:flex; align-items:center; }

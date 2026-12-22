@@ -2,6 +2,7 @@
 title: "Straining and Tuning Atomic Layer Nanoelectromechanical Resonators via Comb-Drive MEMS Actuators"
 collection: publications
 category: manuscripts
+selected: true
 permalink: /publication/2021-02-straining-tuning-nems-comb-drive
 excerpt: 'This paper demonstrates a heterogeneous integration approach for continuous and broad frequency tuning in 2D NEMS resonators using voltage-controlled SOI comb-drive MEMS actuators.'
 date: 2021-02-01

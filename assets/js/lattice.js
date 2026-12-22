@@ -8,7 +8,7 @@
   const neighbors = svg.querySelector('.lattice-neighbors');
   const focus = svg.querySelector('.lattice-focus');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-  const palette = {C: ['#637d8b','#314c5e'], B: ['#ce915f','#a76335'], N: ['#40848e','#176670']};
+  const palette = {C: ['#637d8b','#314c5e'], B: ['#ce915f','#a76335'], N: ['#2858a1','#1f305e']};
   const clamp = (x,lo,hi) => Math.min(hi,Math.max(lo,x));
   const atoms = [], links = [];
   let selected, drag, frame, lastTime, center, width, height;
