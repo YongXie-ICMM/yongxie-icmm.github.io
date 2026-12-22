@@ -8,7 +8,6 @@
   {%- assign author_names = citation_parts.first | replace: ", and ", ", " | split: ", " -%}
   {%- if include.byline %}<div class="yx-paper-authors">{% endif -%}
   {%- for author_name in author_names -%}
-    {%- unless forloop.first %}, {% endunless -%}
     {%- if include.byline %}<span class="paper-author">{% endif -%}
     {%- if author_name == site.author.name -%}
       <strong>{{ author_name | escape }}</strong>
@@ -22,8 +21,10 @@
       {%- if include.paper.co_first_authors contains author_name -%}
         <sup class="author-mark" title="Co-first author (equal contribution)">†</sup>
       {%- endif -%}
-      </span>
     {%- endif -%}
+    {%- unless forloop.last -%},{%- endunless -%}
+    {%- if include.byline %}</span>{% endif -%}
+    {%- unless forloop.last %}{{ ' ' }}{% endunless -%}
   {%- endfor -%}
   {%- if include.byline -%}
     </div>
