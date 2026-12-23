@@ -1,0 +1,28 @@
+# Search and sharing text for the navigation pages. Visible headings stay short.
+"/":
+  title: "Yong Xie | AI for 2D Materials | ICMM-CSIC"
+  description: "Yong Xie, incoming Tenured Scientist at ICMM-CSIC in Madrid, uses AI to grow 2D materials and studies how light and strain affect semiconductor devices."
+"/team/":
+  title: "2D Materials Research Team | Yong Xie | ICMM-CSIC"
+  description: "Meet Yong Xie’s students, visiting researchers and alumni in Madrid and Xi’an. Explore their projects on 2D semiconductors, AI and photodetectors."
+"/publications/":
+  title: "Publications on 2D Materials and Optoelectronics | Yong Xie"
+  description: "Browse Yong Xie’s papers on 2D materials, strain engineering and AI for laboratory automation. Filter by research topic, author or collaborating country."
+"/group-news/":
+  title: "Research Group News | Yong Xie | ICMM-CSIC"
+  description: "Follow new papers, journal covers, awards and research visits from Yong Xie’s group working on 2D materials and optoelectronic devices."
+"/photos/":
+  title: "Lab and Group Photos | Yong Xie | ICMM-CSIC"
+  description: "Photos from the 2D Foundry at ICMM-CSIC in Madrid, student research visits and group activities with Yong Xie and collaborators."
+"/talks/":
+  title: "Talks on AI for 2D Materials | Yong Xie"
+  description: "Explore Yong Xie’s talks on AI for materials synthesis, automated experiments, twisted bilayer MoS₂ and optoelectronic devices."
+"/teaching/":
+  title: "Materials Science and AI Courses | Yong Xie"
+  description: "Explore courses Yong Xie taught at Xidian University on AI for materials science, 2D devices, semiconductor technology and crystal growth."
+"/learning/":
+  title: "Resources for Research Students | Yong Xie"
+  description: "Yong Xie’s reading list for research students covers scientific writing, figure design, programming, AI tools and graduate mentorship."
+"/cv/":
+  title: "Yong Xie | Academic CV | ICMM-CSIC"
+  description: "Yong Xie’s education, research positions, engineering experience and publications in semiconductor materials, optoelectronics and AI for science."

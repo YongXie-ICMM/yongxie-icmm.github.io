@@ -246,6 +246,7 @@
   font-size: 14px;
   color: var(--muted);
 }
+.research-credit em { color: var(--copper); font-weight: 500; }
 .research-controls:not([hidden]) {
   display: flex;
   align-items: center;
