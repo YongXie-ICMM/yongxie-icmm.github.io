@@ -135,6 +135,16 @@ alumni:
     title: Undergraduate alumni
     subtitle: Final-year projects at Xidian University
     people:
+      - name: Nuraili Nurikimu
+        zh: 努尔艾力·努尔衣克木
+        year: 2026
+        research: Used AI to study thickness control in CVD-grown MoS₂ and characterised the films with optical spectroscopy.
+        note: Xidian University Outstanding Undergraduate Thesis
+        url: /files/2026-outstanding-undergraduate-thesis-advisor.pdf
+        link: Certificate
+      - name: Jianyi Zhang
+        year: 2026
+        research: Designed a low-cost maskless lithography system and used it to fabricate MoS₂ devices.
       - name: Deao Bao
         year: 2025
         research: Fabrication of bilayer MoS₂ with a controlled twist angle.
@@ -226,6 +236,11 @@ alumni:
         research: Characterisation of the properties of transition metal sulfides.
         destination: KTC
 visitors:
+  - name: Katarzyna Hołodnik-Małecka
+    year: 2026
+    affiliation: Wrocław University of Science and Technology, Poland
+    research: During a five-month visit to ICMM-CSIC, Katarzyna used a smartphone-connected thermal camera to map local heating in graphite devices with lock-in thermography.
+    note: Two manuscripts in preparation
   - name: Qianqian Wu
     zh: 吴倩倩
     year: 2024–25

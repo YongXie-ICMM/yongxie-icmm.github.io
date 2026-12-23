@@ -40,7 +40,7 @@ author_profile: true
 
 - [2026.08] Our open-access paper, [Temperature configurable light-emitting diode (LED) array as a reconstructive spectrometer](https://doi.org/10.1063/5.0301896), is now published in *Applied Physics Letters*, **129(7), 073305**. We demonstrate a low-cost reconstructive spectrometer using commercial LEDs as detectors, with temperature tuning to improve spectral reconstruction.
 
-- [2026.06] **Prof. Yong Xie** received recognition for his outstanding supervision of an undergraduate graduation thesis. The thesis he advised, on thickness-controlled CVD growth and optical characterization of two-dimensional MoS₂, was selected as a **university-level Outstanding Undergraduate Graduation Thesis** for Xidian University's Class of 2022. Congratulations to the student on this achievement! [View the award certificate](/files/2026-outstanding-undergraduate-thesis-advisor.pdf).
+- [2026.06] Congratulations to **Nuraili Nurikimu** on receiving Xidian University’s **Outstanding Undergraduate Thesis award**! Supervised by **Yong Xie**, Nuraili used AI to study how to control the thickness of MoS₂ films grown by chemical vapour deposition and measured the films using optical spectroscopy. [View the award certificate](/files/2026-outstanding-undergraduate-thesis-advisor.pdf).
 
 ![Certificate recognizing Prof. Yong Xie's supervision of a university-level outstanding undergraduate graduation thesis](/images/2026-outstanding-undergraduate-thesis-advisor.png){: .align-center .group-news-image }
 
