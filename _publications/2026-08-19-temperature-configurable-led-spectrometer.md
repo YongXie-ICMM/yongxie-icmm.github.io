@@ -9,6 +9,7 @@ date: 2026-08-19
 venue: 'Applied Physics Letters, 129(7), 073305'
 corresponding_authors: ["Andres Castellanos-Gomez"]
 citation: 'Yong Xie, Thiago L. Vasconcelos, Nuria Jiménez-Arévalo, Eduardo R. Hernández, Andres Castellanos-Gomez. (2026). &quot;Temperature configurable light-emitting diode (LED) array as a reconstructive spectrometer.&quot; <i>Applied Physics Letters</i>, 129(7), 073305. DOI: 10.1063/5.0301896.'
+arxiv_url: https://arxiv.org/abs/2612.15509
 link: 'https://doi.org/10.1063/5.0301896'
 ---
 

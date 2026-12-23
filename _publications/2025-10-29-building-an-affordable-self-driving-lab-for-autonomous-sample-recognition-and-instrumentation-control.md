@@ -11,6 +11,7 @@ paperurl: 'https://pubs.aip.org/aip/aml/article/3/4/046105/3369966'
 corresponding_authors: ["Yichun Zhou", "Yong Xie"]
 co_first_authors: ["Yang Liu", "Qianjie Lei", "Xiaolong He"]
 citation: 'Yang Liu, Qianjie Lei, Xiaolong He, Yizhe Xue, Kexin He, Haitao Yang, Yong Wang, Xian Zhang, Li Yang, Yichun Zhou, Ruiqi Hu, Yong Xie. (2025). Building an affordable self-driving lab: Practical machine learning experiments for physics education using Internet-of-Things. APL Machine Learning, 3(4), 046105.'
+arxiv_url: https://arxiv.org/abs/2604.13139
 link: 'https://pubs.aip.org/aip/aml/article/3/4/046105/3369966'
 ---
 

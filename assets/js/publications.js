@@ -16,7 +16,8 @@
   const records = Array.from(catalogue.querySelectorAll('.yx-publications > li'), row => ({
     row,
     kind: row.dataset.kind,
-    text: normalize(row.textContent + ' ' + row.querySelector('.yx-paper-links a')?.href)
+    text: normalize([row.textContent, row.querySelector('.yx-paper-links a')?.href,
+      row.dataset.arxiv && 'arXiv:' + row.dataset.arxiv].join(' '))
   }));
   const url = new URL(location.href);
   search.value = url.searchParams.get('q') || '';

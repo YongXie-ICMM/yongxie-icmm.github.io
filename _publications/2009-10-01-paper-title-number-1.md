@@ -11,6 +11,7 @@ paperurl: '/files/paper1.pdf'
 corresponding_authors: ["Yan Zhou", "Ping-Heng Tan", "Eduardo R. Hernández", "Yong Xie"]
 co_first_authors: ["Haitao Yang", "Ruiqi Hu", "Heng Wu", "Xiaolong He"]
 citation: 'Haitao Yang, Ruiqi Hu, Heng Wu, Xiaolong He, Yan Zhou, Yizhe Xue, Kexin He, Wenshuai Hu, Haosen Chen, Mingming Gong, Xin Zhang, Ping-Heng Tan, Eduardo R. Hernández, and Yong Xie. (2024). &quot;Identification and Structural Characterization of Twisted Atomically Thin Bilayer Materials by Deep Learning.&quot; <i>Nano Letters</i>, 24(9), 2789–2797.'
+arxiv_url: https://arxiv.org/abs/2604.15960
 link: 'https://pubs.acs.org/doi/full/10.1021/acs.nanolett.3c04815'
 ---
 

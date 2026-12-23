@@ -19,5 +19,12 @@ author_profile: true
     </div>
     <div class="publication-status" role="status"></div>
   </div>
-  {% include record-index.html records=site.publications %}
+  {% comment %}When both versions exist, list the journal article and preserve the preprint URL on its detail page.{% endcomment %}
+  {% assign published_versions = site.publications | map: 'arxiv_url' | compact %}
+  {% assign catalogue = '' | split: ',' %}
+  {% for paper in site.publications %}
+    {% if paper.category == 'preprints' and published_versions contains paper.link %}{% continue %}{% endif %}
+    {% assign catalogue = catalogue | push: paper %}
+  {% endfor %}
+  {% include record-index.html records=catalogue %}
 </div>

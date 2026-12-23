@@ -10,6 +10,7 @@ venue: 'Small Structures, 6(8), 2500173'
 paperurl: '/files/2025-autonomous-lab.pdf'
 corresponding_authors: ["Yong Xie", "Andres Castellanos-Gomez"]
 citation: 'Yong Xie, Kexin He, Andres Castellanos-Gomez. (2025). &quot;Toward Full Autonomous Laboratory Instrumentation Control with Large Language Models.&quot; <i>Small Structures</i>, 6, 2500173.'
+arxiv_url: https://arxiv.org/abs/2604.03286
 link: 'https://doi.org/10.1002/sstr.202500173'
 ---
 
