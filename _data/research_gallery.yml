@@ -5,6 +5,12 @@
   image: 2026-nature-nanotechnology-sliding-ferroelectricity.webp
   alt: Growth of a four-inch rhombohedral boron nitride wafer and the two polarisation states of a sliding-ferroelectric memory transistor.
   url: /publication/2026-10-14-sliding-ferroelectricity-scales-up
+- title: AI measures the twist in bilayer MoS₂
+  journal: Nano Letters
+  year: 2024
+  image: 2024-nano-letters-twisted-bilayer-toc.png
+  alt: Two neural networks identify monolayer and bilayer MoS₂ in optical images and predict twist angles of 59° and 1°.
+  url: /publication/2024-02-26-identification-twisted-bilayer
 - title: A tunable LED spectrometer
   journal: Applied Physics Letters
   short_journal: Appl. Phys. Lett.

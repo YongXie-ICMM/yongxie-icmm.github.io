@@ -9,6 +9,8 @@
 {% assign section_meta = site.data.section_metadata[page.url] %}
 {% if section_meta %}
   {% assign seo_title = section_meta.title %}
+{% elsif page.research_area or page.collection == 'publications' %}
+  {% assign seo_title = page.title | strip_html | append: " | " | append: site.author.name %}
 {% elsif page.title %}
   {% assign seo_title = page.title | append: " " | append: site.title_separator | append: " " | append: site.title %}
 {% endif %}
@@ -57,10 +59,10 @@
   <meta property="og:url" content="{{ page.url | prepend: seo_url | replace: "/index.html", "/" }}">
 {% endif %}
 
-{% if section_meta %}
+{% if section_meta or page.collection == 'publications' or page.research_area %}
   <meta name="description" content="{{ seo_description }}">
 {% endif %}
-{% if section_meta or page.excerpt %}
+{% if section_meta or page.excerpt or page.research_area %}
   <meta property="og:description" content="{{ seo_description }}">
 {% endif %}
 
@@ -116,6 +118,13 @@
   <link rel="next" href="{{ paginator.next_page_path | prepend: seo_url }}">
 {% endif %}
 
+{% if page.collection == 'publications' %}
+  {% assign ref = site.data.publication_citations[page.url] %}
+  {% assign paper_title = page.title | strip_html | strip %}
+  {% assign paper_authors = page.citation | split: ". (" | first | replace: ", and ", ", " | split: ", " %}
+  {% assign paper_year = page.date | date: "%Y" %}
+  {% assign paper_date = ref.published | default: paper_year %}
+{% endif %}
 {% assign profile_url = seo_url | append: '/' %}
 {% assign person_id = profile_url | append: '#person' %}
 {% capture scholar_identity %}
@@ -157,6 +166,11 @@
       "mainEntity": { "@id": {{ person_id | jsonify }} }
     },
     {% endif %}
+    {% if page.collection == 'publications' %}
+      {% include article-schema.html %},
+    {% elsif page.url == '/publications/' or page.research_area %}
+      {% include catalogue-schema.html %},
+    {% endif %}
     {{ scholar_identity }}
   ]
 }
@@ -174,4 +188,5 @@
 {% if site.yandex_site_verification %}
   <meta name="yandex-verification" content="{{ site.yandex_site_verification }}">
 {% endif %}
+{% if page.collection == 'publications' %}{% include citation-meta.html %}{% endif %}
 <!-- end SEO -->

@@ -9,7 +9,7 @@ venue: 'Small Methods, 9(11), e01336'
 paperurl: 'https://onlinelibrary.wiley.com/doi/full/10.1002/smtd.202501336'
 corresponding_authors: ["Yong Xie", "Andres Castellanos-Gomez"]
 co_first_authors: ["Qianqian Wu", "Ying Zhang"]
-citation: 'Qianqian Wu, Ying Zhang, Thomas Pucher, Bob McLarnon, Esteban Zamora Amo, Peng Zhang, Yong Xie, Andres Castellanos-Gomez. (2025). Low-Cost Maskless Photolithography Using an LCD-3D Printer for Microelectronic Devices. Small Methods, 9(11), e01336.'
+citation: 'Qianqian Wu, Ying Zhang, Thomas Pucher, Bob McLarnon, Esteban Zamora Amo, Peng Zhang, Yong Xie, Andres Castellanos-Gomez. (2025). Low-Cost Maskless Photolithography Using an LCD-3D Printer for Microelectronic Devices. Small Methods, 9(11), e01336. DOI: 10.1002/smtd.202501336.'
 link: 'https://onlinelibrary.wiley.com/doi/full/10.1002/smtd.202501336'
 ---
 

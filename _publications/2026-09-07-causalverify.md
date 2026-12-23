@@ -10,7 +10,7 @@ venue: arXiv:2609.07944
 corresponding_authors:
 - Yonghong Zhang
 - Yong Xie
-citation: 'Yonghong Zhang, Ricardo Correia, Isabel M. Parra, Yong Xie. (2026). &quot;CausalVerify: End-to-End Verification of Causal Analyses by Language Models.&quot; arXiv:2609.07944.'
+citation: 'Yonghong Zhang, Ricardo Correia, Isabel M. Parra, Yong Xie. (2026). &quot;CausalVerify: End-to-End Verification of Causal Analyses by Language Models.&quot; arXiv:2609.07944. DOI: 10.48550/arXiv.2609.07944.'
 link: https://arxiv.org/abs/2609.07944
 ---
 

@@ -1,0 +1,791 @@
+# Keyed by canonical permalink. Preserve leading zeros in identifiers.
+# Source: publication records checked against Crossref, WoS, DataCite and proceedings.
+# Use the citation year if the publication day is unknown. The byline, title
+# and description come from the corresponding _publications document.
+/publication/2007-07-01-vertical-bridgman-hgmnte:
+  doi: "10.1016/j.jcrysgro.2007.03.043"
+  published: "2007-07-01"
+  journal_title: "Journal of Crystal Growth"
+  issn: "0022-0248"
+  volume: "305"
+  issue: "1"
+  firstpage: "104"
+  lastpage: "108"
+  areas: [growth]
+/publication/2008-11-15-gan-zno-nanopillars:
+  doi: "10.1016/j.jcrysgro.2008.07.009"
+  published: "2008-11-15"
+  journal_title: "Journal of Crystal Growth"
+  issn: "0022-0248"
+  volume: "310"
+  issue: "23"
+  firstpage: "5139"
+  lastpage: "5142"
+  areas: [growth]
+/publication/2009-11-01-coaxial-gainn-gan-nanotubes:
+  doi: "10.1088/1757-899x/6/1/012002"
+  published: "2009-11-01"
+  conference_title: "E-MRS 2009 Spring Meeting, Symposium K"
+  journal_title: "IOP Conference Series: Materials Science and Engineering"
+  issn: "1757-899X"
+  volume: "6"
+  issue: "1"
+  article_number: "012002"
+  areas: [growth]
+/publication/2011-08-01-aligned-zno-nanorods:
+  doi: "10.1002/pssb.201147101"
+  published: "2011-06-24"
+  journal_title: "physica status solidi (b)"
+  issn: "0370-1972"
+  volume: "248"
+  issue: "8"
+  firstpage: "1915"
+  lastpage: "1918"
+  areas: [growth]
+/publication/2012-04-30-c-axis-zno-epitaxy:
+  doi: "10.1063/1.4709430"
+  published: "2012-04-30"
+  journal_title: "Applied Physics Letters"
+  issn: "0003-6951"
+  volume: "100"
+  issue: "18"
+  article_number: "182101"
+  areas: [growth]
+/publication/2012-07-01-hillock-free-cdznte:
+  doi: "10.1016/j.matlet.2012.03.050"
+  published: "2012"
+  journal_title: "Materials Letters"
+  issn: "0167-577X"
+  volume: "78"
+  firstpage: "39"
+  lastpage: "41"
+  areas: [growth]
+/publication/2012-07-01-zno-stacking-faults:
+  doi: "10.1088/0256-307x/29/7/077803"
+  published: "2012-07-19"
+  journal_title: "Chinese Physics Letters"
+  issn: "0256-307X"
+  volume: "29"
+  issue: "7"
+  article_number: "077803"
+  areas: [growth]
+/publication/2012-09-15-zno-seed-layers:
+  doi: "10.1016/j.matlet.2012.05.119"
+  published: "2012-09-15"
+  journal_title: "Materials Letters"
+  issn: "0167-577X"
+  volume: "83"
+  firstpage: "31"
+  lastpage: "34"
+  areas: [growth]
+/publication/2012-11-01-soi-zno-nanowire-photodetector:
+  doi: "10.1116/1.4759261"
+  published: "2012-11-01"
+  journal_title: "Journal of Vacuum Science & Technology B"
+  issn: "2166-2746"
+  volume: "30"
+  issue: "6"
+  article_number: "061801"
+  areas: [optics]
+/publication/2012-12-15-zno-silicon-photodetector:
+  doi: "10.1063/1.4771696"
+  published: "2012-12-15"
+  journal_title: "Journal of Applied Physics"
+  issn: "0021-8979"
+  volume: "112"
+  issue: "12"
+  article_number: "123111"
+  areas: [optics]
+/publication/2012-thick-cdznte-epitaxy:
+  doi: "10.1039/c1ce06412f"
+  published: "2012"
+  journal_title: "CrystEngComm"
+  issn: "1466-8033"
+  volume: "14"
+  issue: "5"
+  firstpage: "1790"
+  lastpage: "1794"
+  areas: [growth]
+/publication/2013-04-30-zno-nanowire-photoluminescence:
+  published: "2013-04-30"
+  journal_title: "Journal of Functional Materials"
+  issn: "1001-9731"
+  volume: "44"
+  issue: "8"
+  firstpage: "1077"
+  lastpage: "1080"
+  areas: [optics]
+/publication/2015-02-01-aln-gate-dielectric:
+  doi: "10.1109/ted.2014.2377781"
+  published: "2015"
+  journal_title: "IEEE Transactions on Electron Devices"
+  issn: "0018-9383"
+  volume: "62"
+  issue: "2"
+  firstpage: "512"
+  lastpage: "518"
+  areas: [fab, electronics]
+/publication/2015-04-01-mems-quality-factor:
+  doi: "10.1007/s00542-014-2161-4"
+  published: "2015"
+  journal_title: "Microsystem Technologies"
+  issn: "0946-7076"
+  volume: "21"
+  issue: "4"
+  firstpage: "825"
+  lastpage: "829"
+  areas: [strain]
+/publication/2015-08-01-zno-optical-gas-sensing:
+  doi: "10.1002/pssa.201431688"
+  published: "2015-03-18"
+  journal_title: "physica status solidi (a)"
+  issn: "1862-6300"
+  volume: "212"
+  issue: "8"
+  firstpage: "1810"
+  lastpage: "1816"
+  areas: [optics]
+/publication/2015-10-19-gan-threshold-voltage:
+  doi: "10.1063/1.4934185"
+  published: "2015-10-19"
+  journal_title: "Applied Physics Letters"
+  issn: "0003-6951"
+  volume: "107"
+  issue: "16"
+  article_number: "163503"
+  areas: [fab, electronics]
+/publication/2016-01-29-nonpolar-gan-raman-mapping:
+  doi: "10.1038/srep19955"
+  published: "2016-01-29"
+  journal_title: "Scientific Reports"
+  issn: "2045-2322"
+  volume: "6"
+  issue: "1"
+  article_number: "19955"
+  areas: [growth]
+/publication/2016-04-01-zno-oxygen-vacancies:
+  doi: "10.1088/2053-1591/3/4/045011"
+  published: "2016-04-18"
+  journal_title: "Materials Research Express"
+  issn: "2053-1591"
+  volume: "3"
+  issue: "4"
+  article_number: "045011"
+  areas: [optics]
+/publication/2016-05-01-algan-gan-dielectric-charges:
+  doi: "10.7567/jjap.55.05fh01"
+  published: "2016-05-01"
+  journal_title: "Japanese Journal of Applied Physics"
+  issn: "0021-4922"
+  volume: "55"
+  issue: "5S"
+  article_number: "05FH01"
+  areas: [electronics]
+/publication/2016-05-31-graphene-quantum-dots:
+  doi: "10.1039/c6ra06012a"
+  published: "2016-05-31"
+  journal_title: "RSC Advances"
+  issn: "2046-2069"
+  volume: "6"
+  issue: "60"
+  firstpage: "54644"
+  lastpage: "54648"
+  areas: [growth]
+/publication/2016-07-01-strontium-titanate-resistive-switching:
+  doi: "10.1088/2053-1591/3/7/075903"
+  published: "2016-07-21"
+  journal_title: "Materials Research Express"
+  issn: "2053-1591"
+  volume: "3"
+  issue: "7"
+  article_number: "075903"
+  areas: [electronics]
+/publication/2016-07-28-gate-thickness-phase-transition:
+  doi: "10.1039/c6cp01963c"
+  published: "2016-07-28"
+  journal_title: "Physical Chemistry Chemical Physics"
+  issn: "1463-9076"
+  volume: "18"
+  issue: "28"
+  firstpage: "18719"
+  lastpage: "18726"
+  areas: [growth]
+/publication/2016-08-01-biodegradable-mgo-memory:
+  doi: "10.1109/led.2016.2585665"
+  published: "2016"
+  journal_title: "IEEE Electron Device Letters"
+  issn: "0741-3106"
+  volume: "37"
+  issue: "8"
+  firstpage: "990"
+  lastpage: "993"
+  areas: [electronics]
+/publication/2016-12-01-tio2-nanotube-photoanodes:
+  doi: "10.1007/s10008-016-3301-9"
+  published: "2016-06-28"
+  journal_title: "Journal of Solid State Electrochemistry"
+  issn: "1432-8488"
+  volume: "20"
+  issue: "12"
+  firstpage: "3337"
+  lastpage: "3348"
+  areas: [optics]
+/publication/2017-02-24-monolayer-mos2-close-precursor:
+  doi: "10.1088/1361-6528/aa5439"
+  published: "2017-02-24"
+  journal_title: "Nanotechnology"
+  issn: "0957-4484"
+  volume: "28"
+  issue: "8"
+  article_number: "084001"
+  areas: [growth]
+/publication/2017-03-01-hbn-synthesis-review:
+  doi: "10.1088/1674-4926/38/3/031003"
+  published: "2017-03-20"
+  journal_title: "Journal of Semiconductors"
+  issn: "1674-4926"
+  volume: "38"
+  issue: "3"
+  article_number: "031003"
+  areas: [growth]
+/publication/2017-03-28-zno-photoconductivity-ambient:
+  doi: "10.1063/1.4978911"
+  published: "2017-03-28"
+  journal_title: "Journal of Applied Physics"
+  issn: "0021-8979"
+  volume: "121"
+  issue: "12"
+  article_number: "124301"
+  areas: [optics]
+/publication/2017-08-11-nacl-mos2-ws2-heterostructures:
+  doi: "10.1088/1361-6528/aa6f01"
+  published: "2017-08-11"
+  journal_title: "Nanotechnology"
+  issn: "0957-4484"
+  volume: "28"
+  issue: "32"
+  article_number: "325602"
+  areas: [growth]
+/publication/2017-11-01-evaporation-moo2-microflakes:
+  doi: "10.1016/j.cplett.2017.08.043"
+  published: "2017"
+  journal_title: "Chemical Physics Letters"
+  issn: "0009-2614"
+  volume: "687"
+  firstpage: "14"
+  lastpage: "18"
+  areas: [growth]
+/publication/2018-02-01-annealing-tio2-nanorods:
+  doi: "10.1007/s10008-017-3786-x"
+  published: "2018"
+  journal_title: "Journal of Solid State Electrochemistry"
+  issn: "1432-8488"
+  volume: "22"
+  issue: "2"
+  firstpage: "567"
+  lastpage: "580"
+  areas: [electronics]
+/publication/2018-02-01-bridgman-gase-crystals:
+  doi: "10.3390/ma11020186"
+  published: "2018-01-24"
+  journal_title: "Materials"
+  issn: "1996-1944"
+  volume: "11"
+  issue: "2"
+  article_number: "186"
+  areas: [growth]
+/publication/2018-02-01-gate-lattice-vibrations:
+  doi: "10.3390/cryst8020074"
+  published: "2018-02-01"
+  journal_title: "Crystals"
+  issn: "2073-4352"
+  volume: "8"
+  issue: "2"
+  article_number: "74"
+  areas: [growth]
+/publication/2018-02-01-oxygen-doping-ws2:
+  doi: "10.3390/ma11020218"
+  published: "2018-01-31"
+  journal_title: "Materials"
+  issn: "1996-1944"
+  volume: "11"
+  issue: "2"
+  article_number: "218"
+  areas: [electronics]
+/publication/2018-02-05-nacl-assisted-cvd-photoconductivity:
+  doi: "10.1557/adv.2018.156"
+  published: "2018-02-05"
+  journal_title: "MRS Advances"
+  issn: "2059-8521"
+  volume: "3"
+  issue: "6-7"
+  firstpage: "365"
+  lastpage: "371"
+  areas: [growth]
+/publication/2018-11-01-temperature-compensated-mems-oscillator:
+  doi: "10.3390/mi9110559"
+  published: "2018-10-29"
+  journal_title: "Micromachines"
+  issn: "2072-666X"
+  volume: "9"
+  issue: "11"
+  article_number: "559"
+  areas: [strain]
+/publication/2019-01-27-frequency-comb-oscillator:
+  doi: "10.1109/memsys.2019.8870745"
+  published: "2019-01-27"
+  conference_title: "2019 IEEE 32nd International Conference on Micro Electro Mechanical Systems (MEMS)"
+  isbn: "978-1-7281-1610-5"
+  firstpage: "165"
+  lastpage: "168"
+  areas: [strain]
+/publication/2019-01-27-high-frequency-hbn-waveguides:
+  doi: "10.1109/memsys.2019.8870808"
+  published: "2019-01-27"
+  conference_title: "2019 IEEE 32nd International Conference on Micro Electro Mechanical Systems (MEMS)"
+  isbn: "978-1-7281-1610-5"
+  firstpage: "319"
+  lastpage: "322"
+  areas: [strain]
+/publication/2019-02-01-gallium-oxide-ultraviolet-transducer:
+  doi: "10.1063/1.5054625"
+  published: "2019-02-01"
+  journal_title: "APL Materials"
+  issn: "2166-532X"
+  volume: "7"
+  issue: "2"
+  article_number: "022523"
+  areas: [optics, strain]
+/publication/2019-02-19-temperature-monolayer-ws2:
+  doi: "10.1557/adv.2019.98"
+  published: "2019-02-19"
+  journal_title: "MRS Advances"
+  issn: "2059-8521"
+  volume: "4"
+  issue: "3-4"
+  firstpage: "255"
+  lastpage: "262"
+  areas: [growth]
+/publication/2019-03-01-hbn-optical-contrast:
+  doi: "10.1364/ome.9.001223"
+  published: "2019-03-01"
+  journal_title: "Optical Materials Express"
+  issn: "2159-3930"
+  volume: "9"
+  issue: "3"
+  firstpage: "1223"
+  lastpage: "1232"
+  areas: [optics]
+/publication/2019-04-01-programmable-mems-amplifier:
+  doi: "10.1109/tcsi.2018.2880675"
+  published: "2019"
+  journal_title: "IEEE Transactions on Circuits and Systems I: Regular Papers"
+  issn: "1549-8328"
+  volume: "66"
+  issue: "4"
+  firstpage: "1405"
+  lastpage: "1418"
+  areas: [strain]
+/publication/2019-06-23-comb-drive-resonator-tuning:
+  doi: "10.1109/transducers.2019.8808703"
+  published: "2019-06-23"
+  conference_title: "2019 20th International Conference on Solid-State Sensors, Actuators and Microsystems & Eurosensors XXXIII (TRANSDUCERS & EUROSENSORS XXXIII)"
+  isbn: "978-1-5386-8104-6"
+  firstpage: "254"
+  lastpage: "257"
+  areas: [strain]
+/publication/2019-11-05-graphene-gate-encapsulation:
+  doi: "10.1021/acsomega.9b01752"
+  published: "2019-11-05"
+  journal_title: "ACS Omega"
+  issn: "2470-1343"
+  volume: "4"
+  issue: "19"
+  firstpage: "18002"
+  lastpage: "18010"
+  areas: [growth]
+/publication/2019-12-01-hbn-phononic-waveguides:
+  doi: "10.1021/acsphotonics.9b01094"
+  published: "2019-12-18"
+  journal_title: "ACS Photonics"
+  issn: "2330-4022"
+  volume: "6"
+  issue: "12"
+  firstpage: "3225"
+  lastpage: "3232"
+  areas: [strain]
+/publication/2020-02-28-tungsten-sulfide-telluride-alloys:
+  doi: "10.1016/j.apsusc.2019.144371"
+  published: "2020"
+  journal_title: "Applied Surface Science"
+  issn: "0169-4332"
+  volume: "504"
+  article_number: "144371"
+  areas: [growth]
+/publication/2020-11-01-res2-nanoflowers-carbon-cloth:
+  doi: "10.1002/admi.202001196"
+  published: "2020-10-05"
+  journal_title: "Advanced Materials Interfaces"
+  issn: "2196-7350"
+  volume: "7"
+  issue: "22"
+  article_number: "2001196"
+  areas: [growth]
+/publication/2021-02-straining-tuning-nems-comb-drive:
+  doi: "10.1002/admt.202000794"
+  published: "2021"
+  journal_title: "Advanced Materials Technologies"
+  issn: "2365-709X"
+  volume: "6"
+  issue: "2"
+  article_number: "2000794"
+  areas: [strain]
+/publication/2022-02-07-anisotropic-strain-res2:
+  doi: "10.1063/5.0081127"
+  published: "2022-02-07"
+  journal_title: "Applied Physics Letters"
+  issn: "0003-6951"
+  volume: "120"
+  issue: "6"
+  article_number: "063101"
+  areas: [strain]
+/publication/2022-03-01-nanoindentation-cu-ta:
+  doi: "10.3390/nano12061022"
+  published: "2022-03-21"
+  journal_title: "Nanomaterials"
+  issn: "2079-4991"
+  volume: "12"
+  issue: "6"
+  article_number: "1022"
+  areas: [strain]
+/publication/2022-05-05-deformation-fracture-gallium-telluride:
+  doi: "10.1021/acs.jpclett.2c00411"
+  published: "2022-05-05"
+  journal_title: "The Journal of Physical Chemistry Letters"
+  issn: "1948-7185"
+  volume: "13"
+  issue: "17"
+  firstpage: "3831"
+  lastpage: "3839"
+  areas: [strain]
+/publication/2022-08-01-magnetic-mnse-photodetection:
+  doi: "10.1002/advs.202202177"
+  published: "2022-06-05"
+  journal_title: "Advanced Science"
+  issn: "2198-3844"
+  volume: "9"
+  issue: "22"
+  article_number: "2202177"
+  areas: [optics]
+/publication/2022-08-28-straining-wse2-thermal-annealing:
+  doi: "10.1063/5.0096190"
+  published: "2022-08-28"
+  journal_title: "Journal of Applied Physics"
+  issn: "0021-8979"
+  volume: "132"
+  issue: "8"
+  article_number: "085104"
+  areas: [strain]
+/publication/2022-09-28-freestanding-ferroelectric-transistors:
+  doi: "10.1021/acs.nanolett.2c02395"
+  published: "2022-09-28"
+  journal_title: "Nano Letters"
+  issn: "1530-6984"
+  volume: "22"
+  issue: "18"
+  firstpage: "7457"
+  lastpage: "7466"
+  areas: [electronics]
+/publication/2022-12-09-ws2-photodetectors-on-paper:
+  doi: "10.29026/oea.2023.220101"
+  published: "2023"
+  journal_title: "Opto-Electronic Advances"
+  issn: "2096-4579"
+  volume: "6"
+  issue: "3"
+  article_number: "220101"
+  areas: [optics]
+/publication/2023-01-01-automated-strain-engineering:
+  doi: "10.1002/admt.202201091"
+  published: "2023"
+  journal_title: "Advanced Materials Technologies"
+  issn: "2365-709X"
+  volume: "8"
+  issue: "1"
+  article_number: "2201091"
+  areas: [ai, strain]
+/publication/2023-01-15-bone-conduction-pickup:
+  doi: "10.1109/mems49605.2023.10052340"
+  published: "2023-01-15"
+  conference_title: "2023 IEEE 36th International Conference on Micro Electro Mechanical Systems (MEMS)"
+  isbn: "978-1-6654-9308-6"
+  firstpage: "949"
+  lastpage: "952"
+  areas: [strain]
+/publication/2023-04-laser-trimming-mos2:
+  doi: "10.1007/s12274-022-5241-2"
+  published: "2023"
+  journal_title: "Nano Research"
+  issn: "1998-0124"
+  volume: "16"
+  issue: "4"
+  firstpage: "5042"
+  lastpage: "5046"
+  areas: [fab]
+/publication/2023-06-05-afm-ironing-moire-structures:
+  doi: "10.1021/acs.nanolett.2c04765"
+  published: "2023-06-14"
+  journal_title: "Nano Letters"
+  issn: "1530-6984"
+  volume: "23"
+  issue: "11"
+  firstpage: "4749"
+  lastpage: "4755"
+  areas: [growth]
+/publication/2023-08-21-graphene-sapphire-mos2-photodetectors:
+  doi: "10.1038/s41699-023-00419-8"
+  published: "2023-08-21"
+  journal_title: "npj 2D Materials and Applications"
+  issn: "2397-7132"
+  volume: "7"
+  issue: "1"
+  article_number: "57"
+  areas: [growth, optics]
+/publication/2023-09-01-exciton-physics-teaching-lab:
+  doi: "10.1088/1361-6404/ace748"
+  published: "2023-09-01"
+  journal_title: "European Journal of Physics"
+  issn: "0143-0807"
+  volume: "44"
+  issue: "5"
+  article_number: "055501"
+  areas: [optics]
+/publication/2023-09-10-vertical-mos2-carbon-cloth:
+  doi: "10.1088/1361-6528/acd854"
+  published: "2023-09-10"
+  journal_title: "Nanotechnology"
+  issn: "0957-4484"
+  volume: "34"
+  issue: "37"
+  article_number: "375601"
+  areas: [growth]
+/publication/2023-10-01-roll-to-roll-exfoliation:
+  doi: "10.1002/smtd.202300326"
+  published: "2023-06-15"
+  journal_title: "Small Methods"
+  issn: "2366-9608"
+  volume: "7"
+  issue: "10"
+  article_number: "2300326"
+  areas: [growth]
+/publication/2023-11-03-albumen-mos2-phototransistors:
+  doi: "10.1038/s41699-023-00436-7"
+  published: "2023-11-03"
+  journal_title: "npj 2D Materials and Applications"
+  issn: "2397-7132"
+  volume: "7"
+  issue: "1"
+  article_number: "73"
+  areas: [optics, electronics]
+/publication/2023-11-17-van-der-waals-paper-electronics:
+  doi: "10.1016/j.trechm.2023.10.003"
+  published: "2023"
+  journal_title: "Trends in Chemistry"
+  issn: "2589-5974"
+  volume: "5"
+  issue: "12"
+  firstpage: "920"
+  lastpage: "934"
+  areas: [electronics]
+/publication/2023-12-09-optoelectronic-neuron-compression:
+  doi: "10.1109/iedm45741.2023.10413806"
+  published: "2023-12-09"
+  conference_title: "2023 International Electron Devices Meeting (IEDM)"
+  isbn: "979-8-3503-2767-0"
+  firstpage: "1"
+  lastpage: "4"
+  areas: [optics, electronics]
+/publication/2024-02-26-identification-twisted-bilayer:
+  doi: "10.1021/acs.nanolett.3c04815"
+  published: "2024-03-06"
+  journal_title: "Nano Letters"
+  issn: "1530-6984"
+  volume: "24"
+  issue: "9"
+  firstpage: "2789"
+  lastpage: "2797"
+  areas: [ai]
+/publication/2024-08-01-intrinsic-vacancy-semiconductor:
+  doi: "10.1002/sstr.202400062"
+  published: "2024-04-21"
+  journal_title: "Small Structures"
+  issn: "2688-4062"
+  volume: "5"
+  issue: "8"
+  article_number: "2400062"
+  areas: [growth, optics]
+/publication/2024-10-01-low-symmetry-2d-t-inte:
+  doi: "10.1002/smll.202400311"
+  published: "2024-05-28"
+  journal_title: "Small"
+  issn: "1613-6810"
+  volume: "20"
+  issue: "40"
+  article_number: "2400311"
+  areas: [optics]
+/publication/2025-01-01-polarized-raman-black-phosphorus:
+  doi: "10.1002/lpor.202400485"
+  published: "2025"
+  journal_title: "Laser & Photonics Reviews"
+  issn: "1863-8880"
+  volume: "19"
+  issue: "1"
+  article_number: "2400485"
+  areas: [optics]
+/publication/2025-05-05-short-wave-infrared-photocurrent:
+  doi: "10.1088/1361-6463/adc273"
+  published: "2025-05-05"
+  journal_title: "Journal of Physics D: Applied Physics"
+  issn: "0022-3727"
+  volume: "58"
+  issue: "18"
+  article_number: "185102"
+  areas: [optics]
+/publication/2025-07-03-autonomous-lab:
+  doi: "10.1002/sstr.202500173"
+  published: "2025-07-03"
+  journal_title: "Small Structures"
+  issn: "2688-4062"
+  volume: "6"
+  issue: "8"
+  article_number: "2500173"
+  areas: [ai]
+/publication/2025-09-01-micro-vacuum-ultraviolet-source:
+  doi: "10.1109/led.2025.3587719"
+  published: "2025"
+  journal_title: "IEEE Electron Device Letters"
+  issn: "0741-3106"
+  volume: "46"
+  issue: "9"
+  firstpage: "1616"
+  lastpage: "1619"
+  areas: [optics]
+/publication/2025-10-10-low-cost-maskless-photolithography-for-van-der-waals-materials-and-devices:
+  doi: "10.1002/smtd.202501336"
+  published: "2025-10-10"
+  journal_title: "Small Methods"
+  issn: "2366-9608"
+  volume: "9"
+  issue: "11"
+  article_number: "e01336"
+  areas: [fab]
+/publication/2025-10-29-building-an-affordable-self-driving-lab-for-autonomous-sample-recognition-and-instrumentation-control:
+  doi: "10.1063/5.0283529"
+  published: "2025-12-01"
+  journal_title: "APL Machine Learning"
+  issn: "2770-9019"
+  volume: "3"
+  issue: "4"
+  article_number: "046105"
+  areas: [ai]
+/publication/2026-02-05-strain-control-ws2-homobilayers:
+  doi: "10.1039/D5NR01872B"
+  published: "2026-02-05"
+  journal_title: "Nanoscale"
+  issn: "2040-3364"
+  volume: "18"
+  issue: "5"
+  firstpage: "2780"
+  lastpage: "2789"
+  areas: [strain]
+/publication/2026-03-01-automated-atomic-site-identification:
+  doi: "10.1016/j.ultramic.2025.114303"
+  published: "2026"
+  journal_title: "Ultramicroscopy"
+  issn: "0304-3991"
+  volume: "281"
+  article_number: "114303"
+  areas: [ai]
+/publication/2026-06-18-reusable-electrodes-2d-devices:
+  doi: "10.3762/bjnano.17.58"
+  published: "2026-06-18"
+  journal_title: "Beilstein Journal of Nanotechnology"
+  issn: "2190-4286"
+  volume: "17"
+  firstpage: "818"
+  lastpage: "827"
+  areas: [fab, electronics]
+/publication/2026-08-19-temperature-configurable-led-spectrometer:
+  doi: "10.1063/5.0301896"
+  published: "2026-08-17"
+  journal_title: "Applied Physics Letters"
+  issn: "0003-6951"
+  volume: "129"
+  issue: "7"
+  article_number: "073305"
+  areas: [optics]
+/publication/2026-08-24-submicron-microdevice-patterning:
+  doi: "10.1039/d6na00537c"
+  published: "2026-08-24"
+  journal_title: "Nanoscale Advances"
+  issn: "2516-0230"
+  volume: "8"
+  issue: "21"
+  firstpage: "6189"
+  lastpage: "6197"
+  areas: [fab]
+/publication/2026-09-06-agent-benchmark-reliability:
+  doi: "10.48550/arXiv.2609.09218"
+  published: "2026-09-06"
+  technical_report_institution: "arXiv"
+  technical_report_number: "arXiv:2609.09218"
+  areas: [ai]
+/publication/2026-09-07-causalverify:
+  doi: "10.48550/arXiv.2609.07944"
+  published: "2026-09-07"
+  technical_report_institution: "arXiv"
+  technical_report_number: "arXiv:2609.07944"
+  areas: [ai]
+/publication/2026-09-07-scanning-photocurrent-microscopy:
+  doi: "10.48550/arXiv.2609.07321"
+  published: "2026-09-07"
+  technical_report_institution: "arXiv"
+  technical_report_number: "arXiv:2609.07321"
+  areas: [optics]
+/publication/2026-10-14-sliding-ferroelectricity-scales-up:
+  doi: "10.1038/s41565-026-02293-z"
+  published: "2026-10-14"
+  journal_title: "Nature Nanotechnology"
+  issn: "1748-3387"
+  volume: "21"
+  issue: "11"
+  firstpage: "1514"
+  lastpage: "1515"
+  areas: [electronics]
+/publication/2026-11-19-strain-control-exciton-dynamics-ws2-monolayers:
+  doi: "10.1021/acs.jpclett.6c02377"
+  published: "2026-11-19"
+  journal_title: "The Journal of Physical Chemistry Letters"
+  issn: "1948-7185"
+  volume: "17"
+  issue: "46"
+  firstpage: "13276"
+  lastpage: "13283"
+  areas: [strain]
+/publication/2026-12-10-autonomous-development-of-2d-devices:
+  doi: "10.1021/acs.nanolett.6c03964"
+  published: "2026-12-23"
+  journal_title: "Nano Letters"
+  issn: "1530-6984"
+  volume: "26"
+  issue: "50"
+  firstpage: "17362"
+  lastpage: "17378"
+  areas: [ai]
+/publication/2026-12-22-self-powered-optoelectronic-memories:
+  doi: "10.1002/adfm.80379"
+  published: "2026-12-22"
+  journal_title: "Advanced Functional Materials"
+  issn: "1616-301X"
+  article_number: "e80379"
+  areas: [optics, electronics]

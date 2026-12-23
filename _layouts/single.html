@@ -17,10 +17,13 @@ layout: default
 <div id="main" role="main">
   {% include sidebar.html %}
 
-  <article class="page" itemscope itemtype="http://schema.org/CreativeWork">
+  <article class="page" itemscope {% if page.collection == 'publications' %}itemtype="https://schema.org/ScholarlyArticle" itemid="{{ page.url | absolute_url }}#article"{% else %}itemtype="https://schema.org/CreativeWork"{% endif %}>
     {% if page.title %}<meta itemprop="headline" content="{{ page.title | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
     {% if page.excerpt %}<meta itemprop="description" content="{{ page.excerpt | markdownify | strip_html | strip_newlines | escape_once }}">{% endif %}
-    {% if page.date %}<meta itemprop="datePublished" content="{{ page.date | date: "%B %d, %Y" }}">{% endif %}
+    {% if page.collection == 'publications' %}
+      {% assign ref = site.data.publication_citations[page.url] %}
+      {% if ref.published %}<meta itemprop="datePublished" content="{{ ref.published }}">{% endif %}
+    {% elsif page.date %}<meta itemprop="datePublished" content="{{ page.date | date: '%Y-%m-%d' }}">{% endif %}
     {% if page.modified %}<meta itemprop="dateModified" content="{{ page.modified | date: "%B %d, %Y" }}">{% endif %}
 
     <div class="page__inner-wrap">
@@ -90,6 +93,14 @@ layout: default
         {% endif %}
       </section>
 
+      {% if page.collection == 'publications' and ref.areas %}
+        <nav class="section-jumps" aria-label="Related research areas">
+          {% for area in ref.areas %}
+            {% assign field = site.pages | where: "research_area", area | first %}
+            <a href="{{ field.url | relative_url }}">{{ field.title | escape_once }} <span aria-hidden="true">→</span></a>
+          {% endfor %}
+        </nav>
+      {% endif %}
       <footer class="page__meta">
         {% if site.data.ui-text[site.locale].meta_label %}
           <h4 class="page__meta-title">{{ site.data.ui-text[site.locale].meta_label }}</h4>

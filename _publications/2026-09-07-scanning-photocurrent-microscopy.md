@@ -14,7 +14,7 @@ corresponding_authors:
 co_first_authors:
 - Nuria Jiménez-Arévalo
 - Dan Zheng
-citation: Nuria Jiménez-Arévalo, Dan Zheng, Yong Xie, Peng Cheng, Yi Liu, Rafael Luque Merino, Haiwen Yu, Tao Wang, Riccardo Frisenda, Andres Castellanos-Gomez, Qinghua Zhao. (2026). &quot;Modular and Cost-effective Scanning Photocurrent Microscopy System for Sub-micron characterization of 2D optoelectronic devices.&quot; arXiv:2609.07321.
+citation: 'Nuria Jiménez-Arévalo, Dan Zheng, Yong Xie, Peng Cheng, Yi Liu, Rafael Luque Merino, Haiwen Yu, Tao Wang, Riccardo Frisenda, Andres Castellanos-Gomez, Qinghua Zhao. (2026). &quot;Modular and Cost-effective Scanning Photocurrent Microscopy System for Sub-micron characterization of 2D optoelectronic devices.&quot; arXiv:2609.07321. DOI: 10.48550/arXiv.2609.07321.'
 link: https://arxiv.org/abs/2609.07321
 ---
 

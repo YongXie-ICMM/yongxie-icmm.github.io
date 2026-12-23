@@ -1,0 +1,50 @@
+{% assign fields = site.pages | where_exp: "entry", "entry.research_area != nil" | sort: "area_order" %}
+{% assign pdf_ext = page.paperurl | slice: -4,4 %}
+{
+  "@type": "ScholarlyArticle",
+  "@id": {{ canonical_url | append: '#article' | jsonify }},
+  "url": {{ canonical_url | jsonify }},
+  "mainEntityOfPage": {{ canonical_url | jsonify }},
+  "name": {{ paper_title | jsonify }},
+  "headline": {{ paper_title | jsonify }},
+  "description": {{ page.excerpt | strip_html | strip | jsonify }},
+  "datePublished": {{ paper_date | jsonify }},
+  "author": [
+    {% for author in paper_authors %}
+      { "@type": "Person", {% if author == site.author.name %}"@id": {{ person_id | jsonify }}, {% endif %}"name": {{ author | strip | jsonify }} }{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ],
+  {% if ref.doi %}
+    {% assign doi_url = ref.doi | prepend: 'https://doi.org/' %}
+    "identifier": { "@type": "PropertyValue", "propertyID": "DOI", "value": {{ ref.doi | jsonify }}, "url": {{ doi_url | jsonify }} },
+  {% endif %}
+  {% if ref.journal_title %}
+    "isPartOf": {
+      {% if ref.issue %}"@type": "PublicationIssue", "issueNumber": {{ ref.issue | jsonify }}, "isPartOf": { {% endif %}
+      {% if ref.volume %}"@type": "PublicationVolume", "volumeNumber": {{ ref.volume | jsonify }}, "isPartOf": { {% endif %}
+      "@type": "Periodical", "name": {{ ref.journal_title | jsonify }}, "issn": {{ ref.issn | jsonify }}
+      {% if ref.volume %} } {% endif %}
+      {% if ref.issue %} } {% endif %}
+    },
+  {% elsif ref.conference_title %}
+    "isPartOf": { "@type": "Book", "name": {{ ref.conference_title | jsonify }}, "isbn": {{ ref.isbn | jsonify }} },
+  {% endif %}
+  {% if ref.conference_title %}"publication": { "@type": "PublicationEvent", "name": {{ ref.conference_title | jsonify }} },{% endif %}
+  {% if page.category == 'preprints' %}"creativeWorkStatus": "Preprint", "version": {{ page.venue | jsonify }},{% endif %}
+  {% if ref.firstpage %}"pageStart": {{ ref.firstpage | jsonify }}, "pageEnd": {{ ref.lastpage | jsonify }},{% endif %}
+  {% if ref.article_number %}"pagination": {{ ref.article_number | jsonify }},{% endif %}
+  {% if pdf_ext == '.pdf' %}
+    "encoding": { "@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": {{ page.paperurl | absolute_url | jsonify }} },
+  {% endif %}
+  {% if ref.areas %}
+    "about": [
+      {% for area in ref.areas %}
+        {% assign field = fields | where: "research_area", area | first %}
+        { "@type": "Thing", "name": {{ field.title | jsonify }}, "url": {{ field.url | absolute_url | jsonify }} }{% unless forloop.last %},{% endunless %}
+      {% endfor %}
+    ],
+  {% endif %}
+  "sameAs": [
+    {{ page.link | jsonify }}{% if ref.doi and page.link != doi_url %}, {{ doi_url | jsonify }}{% endif %}{% if page.arxiv_url %}, {{ page.arxiv_url | jsonify }}{% endif %}
+  ]
+}

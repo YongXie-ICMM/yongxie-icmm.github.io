@@ -1,0 +1,12 @@
+{%- comment -%}Shared by the HTML list and its structured data. Prefer the journal version when available.{%- endcomment -%}
+{%- assign published_versions = site.publications | map: 'arxiv_url' | compact -%}
+{%- assign catalogue = '' | split: ',' -%}
+{%- assign ordered_papers = site.publications | sort: 'date' | reverse -%}
+{%- for paper in ordered_papers -%}
+  {%- if paper.category == 'preprints' and published_versions contains paper.link -%}{%- continue -%}{%- endif -%}
+  {%- assign reference = site.data.publication_citations[paper.url] -%}
+  {%- if page.research_area -%}
+    {%- unless reference.areas contains page.research_area -%}{%- continue -%}{%- endunless -%}
+  {%- endif -%}
+  {%- assign catalogue = catalogue | push: paper -%}
+{%- endfor -%}

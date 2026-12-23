@@ -40,7 +40,6 @@
 <g class="atlas-label" data-place="CZE">
 <circle class="atlas-target" cx="465.6" cy="78.3" r="5.1"/><circle class="atlas-pin" cx="465.6" cy="78.3" r="2.7"/></g>
 <g class="atlas-label" data-place="SAU">
-<path d="M535.5 151.7 L517 203 H493"/><text x="493" y="217" text-anchor="middle">Saudi Arabia <tspan></tspan></text>
 <circle class="atlas-target" cx="535.5" cy="151.7" r="9"/><circle class="atlas-pin" cx="535.5" cy="151.7" r="3.65"/></g>
 <g class="atlas-label" data-place="ITA">
 <path d="M459.7 98.5 L482 124 H502"/><text x="502" y="130" text-anchor="middle">Italy <tspan></tspan></text>

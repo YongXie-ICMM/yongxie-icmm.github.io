@@ -10,7 +10,7 @@ venue: arXiv:2609.09218
 corresponding_authors:
 - Yonghong Zhang
 - Yong Xie
-citation: 'Yonghong Zhang, Shadi Motaali, Vu Phong Dinh, Avin Piroutiniya, Jorge E. López de Vergara, Luis de Pedro, Ricardo Correia, Isabel M. Parra, Yong Xie. (2026). &quot;The Double Measurement Confound in Agent Benchmarks: De-Scaffolding, Ground-Truth Scoring, and Reliability Beyond the Mean.&quot; arXiv:2609.09218.'
+citation: 'Yonghong Zhang, Shadi Motaali, Vu Phong Dinh, Avin Piroutiniya, Jorge E. López de Vergara, Luis de Pedro, Ricardo Correia, Isabel M. Parra, Yong Xie. (2026). &quot;The Double Measurement Confound in Agent Benchmarks: De-Scaffolding, Ground-Truth Scoring, and Reliability Beyond the Mean.&quot; arXiv:2609.09218. DOI: 10.48550/arXiv.2609.09218.'
 link: https://arxiv.org/abs/2609.09218
 ---
 

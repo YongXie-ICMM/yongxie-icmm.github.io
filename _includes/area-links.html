@@ -1,0 +1,18 @@
+{% assign fields = site.pages | where_exp: "entry", "entry.research_area != nil" | sort: "area_order" %}
+<nav class="research-areas" aria-labelledby="research-areas">
+  <h2 id="research-areas">Browse by research area</h2>
+  <div>
+    {% for field in fields %}
+      {% assign total = 0 %}
+      {% for paper in site.publications %}
+        {% assign reference = site.data.publication_citations[paper.url] %}
+        {% if reference.areas contains field.research_area %}{% assign total = total | plus: 1 %}{% endif %}
+      {% endfor %}
+      <a href="{{ field.url | relative_url }}"{% if page.url == field.url %} aria-current="page"{% endif %}>
+        <span>{{ field.title | escape }}</span>
+        <span class="area-count">{{ total }}<span class="sr-only"> papers</span></span>
+        <span class="area-arrow" aria-hidden="true">→</span>
+      </a>
+    {% endfor %}
+  </div>
+</nav>

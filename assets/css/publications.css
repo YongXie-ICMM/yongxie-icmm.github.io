@@ -266,3 +266,35 @@
 @container (max-width: 354px) {
   #main .atlas-jump { display:none; }
 }
+
+/* Permanent topic links work without the interactive map or keyword filters. */
+.research-areas { margin: 1.4rem 0 1.8rem; container-type: inline-size; }
+#main .research-areas h2 {
+  margin: 0 0 .45em;
+  padding: .6em 0 0;
+  border-top: 1px solid var(--rule);
+  font: normal clamp(23px,3.2cqw,29px)/1.2 var(--book);
+  letter-spacing: -.025em;
+  color: var(--delft);
+}
+.research-areas > div { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 4.5%; }
+#main .research-areas a {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto auto;
+  align-items: center;
+  gap: .55em;
+  min-height: 48px;
+  padding: .6em 0;
+  font-size: clamp(15px,2cqw,17px);
+  line-height: 1.35;
+  font-weight: 550;
+  text-decoration: none;
+  border-bottom: 1px solid var(--rule);
+}
+.area-count { color: var(--muted); font-size: 14px; font-weight: 400; font-variant-numeric: tabular-nums; }
+.area-arrow { color: var(--copper); font-weight: 400; font-size: 1.15em; }
+#main .research-areas a:is(:hover, :focus-visible, [aria-current]) { color: var(--copper); border-color: currentColor; }
+#main .area-intro { max-width: 68ch; color: var(--slate); line-height: 1.6; }
+@container (max-width: 680px) {
+  .research-areas > div { grid-template-columns: 1fr; }
+}

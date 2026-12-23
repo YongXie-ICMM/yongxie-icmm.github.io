@@ -1,0 +1,18 @@
+{% comment %}Highwire Press tags apply to one scholarly work per page, never the list.{% endcomment %}
+<meta name="citation_title" content="{{ paper_title | escape_once }}">
+{% for author in paper_authors %}
+<meta name="citation_author" content="{{ author | strip | escape_once }}">
+{% endfor %}
+<meta name="citation_publication_date" content="{{ paper_date | replace: '-', '/' }}">
+{% assign fields = 'journal_title,conference_title,issn,isbn,volume,issue,firstpage,lastpage,article_number,doi,technical_report_institution,technical_report_number' | split: ',' %}
+{% for field in fields %}
+  {% if ref[field] %}<meta name="citation_{{ field }}" content="{{ ref[field] | escape_once }}">{% endif %}
+{% endfor %}
+{% if ref.article_number %}<meta name="citation_firstpage" content="{{ ref.article_number | escape_once }}">{% endif %}
+<meta name="citation_abstract_html_url" content="{{ canonical_url | escape }}">
+{% comment %}Scholar requires the PDF to be in the same directory as the landing page. Other local files remain linked via ScholarlyArticle.encoding.{% endcomment %}
+{% assign pdf_prefix = page.paperurl | slice: 0,13 %}
+{% assign pdf_ext = page.paperurl | slice: -4,4 %}
+{% if pdf_prefix == '/publication/' and pdf_ext == '.pdf' %}
+<meta name="citation_pdf_url" content="{{ page.paperurl | absolute_url | escape }}">
+{% endif %}

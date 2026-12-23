@@ -1,11 +1,15 @@
-{% assign by_year = include.records | sort: 'date' | reverse | group_by_exp: "record", "record.date | date: '%Y'" %}
+{% assign ordered = include.records %}
+{% unless page.url == '/publications/' or page.research_area %}
+  {% assign ordered = include.records | sort: 'date' | reverse %}
+{% endunless %}
+{% assign by_year = ordered | group_by_exp: "record", "record.date | date: '%Y'" %}
 <nav class="section-jumps" aria-label="Browse by year">
   {% for year in by_year %}<a href="#year-{{ year.name }}">{{ year.name }}</a>{% endfor %}
   {% if page.url == '/publications/' and site.author.googlescholar %}
     <a class="outbound" href="{{ site.author.googlescholar }}">Google Scholar <span aria-hidden="true">↗</span></a>
   {% endif %}
 </nav>
-{% if page.url == '/publications/' %}{% include author-key.html %}{% endif %}
+{% if page.url == '/publications/' or page.research_area %}{% include author-key.html %}{% endif %}
 {% for year in by_year %}
   <h2 class="year-heading" id="year-{{ year.name }}">{{ year.name }}</h2>
   <ul class="yx-publications">

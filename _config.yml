@@ -155,6 +155,11 @@ include:
   - _pages
   - files
 exclude:
+  # Keep the AcademicPages demo tools and sample map out of the site.
+  - markdown_generator
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
   - "*.sublime-project"
   - "*.sublime-workspace"
   - .asset-cache

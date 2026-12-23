@@ -7,6 +7,7 @@ author_profile: true
 
 <div id="publication-catalogue">
   {% include publication-atlas.html %}
+  {% include area-links.html %}
   <div id="publication-list" class="publication-filters" hidden>
     <label class="publication-query">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
@@ -20,13 +21,7 @@ author_profile: true
     </div>
     <div class="publication-status" role="status"></div>
   </div>
-  {% comment %}When both versions exist, list the journal article and preserve the preprint URL on its detail page.{% endcomment %}
-  {% assign published_versions = site.publications | map: 'arxiv_url' | compact %}
-  {% assign catalogue = '' | split: ',' %}
-  {% for paper in site.publications %}
-    {% if paper.category == 'preprints' and published_versions contains paper.link %}{% continue %}{% endif %}
-    {% assign catalogue = catalogue | push: paper %}
-  {% endfor %}
+  {% include publication-list-data.html %}
   <div id="publication-results">
     {% include record-index.html records=catalogue %}
   </div>

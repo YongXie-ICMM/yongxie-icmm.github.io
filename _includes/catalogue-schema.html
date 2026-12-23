@@ -1,0 +1,19 @@
+{% include publication-list-data.html %}
+{
+  "@type": "CollectionPage",
+  "@id": {{ canonical_url | append: '#collection' | jsonify }},
+  "url": {{ canonical_url | jsonify }},
+  "name": {{ page.title | jsonify }},
+  "description": {{ page.description | default: section_meta.description | jsonify }},
+  "author": { "@id": {{ person_id | jsonify }} },
+  {% if page.research_area %}"isPartOf": { "@id": {{ '/publications/#collection' | absolute_url | jsonify }} },{% endif %}
+  "mainEntity": {
+    "@type": "ItemList",
+    "numberOfItems": {{ catalogue.size }},
+    "itemListElement": [
+      {% for paper in catalogue %}
+        { "@type": "ListItem", "position": {{ forloop.index }}, "url": {{ paper.url | absolute_url | jsonify }}, "name": {{ paper.title | strip_html | jsonify }} }{% unless forloop.last %},{% endunless %}
+      {% endfor %}
+    ]
+  }
+}
