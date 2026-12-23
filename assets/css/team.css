@@ -12,6 +12,7 @@
 .team-lead { display: grid; grid-template-columns: minmax(0,1fr) 44%; gap: 6%; align-items: start; }
 .team-lead p { margin: 0 0 16px; }
 #main .team-motto { font: 500 18px/1.6 "Songti SC", "Noto Serif CJK SC", serif; letter-spacing: .12em; color: var(--delft); }
+#main .team-motto small { display: inline-block; white-space: nowrap; font-size: 14px; letter-spacing: .04em; font-weight: 400; color: var(--muted); }
 #main .team-join { margin: 0; font-size: 15px; font-weight: 600; }
 .team-join span, .student-link span, .student-note a span { color: var(--copper); }
 .lab-photos { position: relative; margin-top: calc(-1.13 * clamp(2.4rem, 4.6vw, 3.2rem) - 10px); }
