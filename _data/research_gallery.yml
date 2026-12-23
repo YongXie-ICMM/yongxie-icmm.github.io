@@ -15,10 +15,9 @@
 - title: Nail-polish masks for microdevices
   journal: Nanoscale Advances
   year: 2026
-  image: 2026-nanoscale-advances-back-cover.png
-  alt: Nanoscale Advances back cover showing a nail-polish fibre masking the gap between two electrodes.
+  image: 2026-nail-polish-shadow-mask.png
+  alt: A needle draws a fine nail-polish fibre across a flexible device to mask the gap between two electrodes.
   url: /publication/2026-08-24-submicron-microdevice-patterning
-  cover: true
 - title: Tuning 2D resonators with MEMS
   journal: Advanced Materials Technologies
   short_journal: Adv. Mater. Technol.

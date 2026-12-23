@@ -1,0 +1,71 @@
+#main #publication-catalogue [hidden] { display: none !important; }
+#main .publication-query {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0 0 10px;
+  padding: 0 14px;
+  border: 1px solid #c0cfd9;
+  border-radius: 5px;
+  background: #fcfdff;
+  color: var(--delft);
+}
+#main .publication-query:focus-within { outline: 2px solid var(--delft); outline-offset: 1px; }
+.publication-query svg { width: 18px; height: 18px; flex: none; stroke: currentColor; fill: none; stroke-width: 1.8; }
+#main .publication-query input {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  height: 46px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  box-shadow: none;
+  background: transparent;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 400;
+}
+#main .publication-query input::placeholder { color: var(--muted); opacity: 1; }
+.publication-types { display: flex; flex-wrap: wrap; gap: 0 clamp(16px, 3vw, 36px); }
+#main .publication-types button {
+  display: flex;
+  align-items: baseline;
+  gap: .45em;
+  min-height: 44px;
+  margin: 0;
+  padding: 10px 0;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+#main .publication-types button:is(:hover, :focus-visible, [aria-pressed="true"]) {
+  color: var(--delft);
+  border-bottom-color: var(--copper);
+}
+.publication-types span { font-weight: 400; font-size: .9em; font-variant-numeric: tabular-nums; }
+.publication-status { color: var(--slate); font-size: 16px; padding: 1em 0; }
+.publication-status.visually-quiet {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  padding: 0;
+}
+#publication-catalogue .section-jumps { gap: 6px 16px; margin: -1px 0 1em; }
+#main #publication-catalogue .section-jumps a { font-size: 13px; }
+@media (max-width: 540px) {
+  #main .publication-query { gap: 7px; padding-inline: 9px; }
+  #main .publication-query input::placeholder { font-size: 14px; }
+  .publication-types { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #main .publication-types button { justify-content: space-between; font-size: 14px; }
+  #publication-catalogue .section-jumps { gap: 7px 14px; }
+}

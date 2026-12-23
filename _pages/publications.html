@@ -5,4 +5,19 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% include record-index.html records=site.publications %}
+<div id="publication-catalogue">
+  <div class="publication-filters" hidden>
+    <label class="publication-query">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+      <input type="search" aria-label="Search publications" placeholder="Search by author, title, journal or DOI" autocomplete="off">
+    </label>
+    <div class="publication-types" role="group" aria-label="Publication type">
+      <button type="button" data-kind="all" aria-pressed="true">All <span></span></button>
+      <button type="button" data-kind="manuscripts" aria-pressed="false">Journals <span></span></button>
+      <button type="button" data-kind="conferences" aria-pressed="false">Conferences <span></span></button>
+      <button type="button" data-kind="preprints" aria-pressed="false">Preprints <span></span></button>
+    </div>
+    <div class="publication-status" role="status"></div>
+  </div>
+  {% include record-index.html records=site.publications %}
+</div>

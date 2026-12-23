@@ -1,6 +1,6 @@
 {% assign record_year = post.date | date: "%Y" %}
-<li>
-  <time datetime="{{ post.date | date: '%Y-%m' }}">{% if include.month %}{{ post.date | date: "%b" }}{% else %}{{ record_year }}{% endif %}</time>
+<li{% if post.collection == "publications" %} data-kind="{{ post.category | default: 'manuscripts' }}"{% endif %}>
+  <time datetime="{% if post.year_only %}{{ record_year }}{% else %}{{ post.date | date: '%Y-%m' }}{% endif %}">{% if include.month and post.year_only != true %}{{ post.date | date: "%b" }}{% else %}{{ record_year }}{% endif %}</time>
   <div>
     <a class="yx-paper-title" href="{{ post.url }}">{{ post.title }}</a>
     {% if post.collection == "publications" and post.citation %}
@@ -11,10 +11,14 @@
       <span>{{ post.type }} · <em>{{ post.venue }}</em>{% if post.location %} · {{ post.location }}{% endif %}</span>
       {% else %}
       {% assign journal = post.venue | split: ", " | first %}
-      <span><em>{{ journal }}</em>{{ post.venue | remove_first: journal }}{% if post.online_first %} · Online {{ post.date | date: "%-d %b" }}{% endif %}</span>
+      <span>{% if post.category == "conferences" %}Conference paper · {% endif %}<em>{{ journal }}</em>{{ post.venue | remove_first: journal }}{% if post.online_first %} · Online {{ post.date | date: "%-d %b" }}{% endif %}</span>
       {% endif %}
       <span class="yx-paper-links">
-        {% if post.link %}<a href="{{ post.link }}" aria-label="Article for {{ post.title | strip_html | escape }}">Article</a>{% endif %}
+        {% if post.link %}
+          {% assign paper_label = "Article" %}
+          {% if post.category == "preprints" %}{% assign paper_label = "Preprint" %}{% endif %}
+          <a href="{{ post.link }}" aria-label="{{ paper_label }} for {{ post.title | strip_html | escape }}">{{ paper_label }}</a>
+        {% endif %}
         {% if post.paperurl and post.paperurl != post.link %}<a href="{{ post.paperurl }}" aria-label="PDF for {{ post.title | strip_html | escape }}">PDF</a>{% endif %}
         {% if post.slidesurl %}<a href="{{ post.slidesurl }}" aria-label="Slides for {{ post.title | strip_html | escape }}">Slides</a>{% endif %}
       </span>
