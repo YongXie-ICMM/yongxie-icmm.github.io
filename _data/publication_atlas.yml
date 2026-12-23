@@ -1,0 +1,253 @@
+# Published papers only. ISO-3 from author affiliations, once per location per paper.
+# Based on the 78-paper defence dataset plus AFM, two MRS Advances articles,
+# Journal of Semiconductors and Journal of Functional Materials. Topics group
+# titles and available author keywords (WoS DE), including spelling variants.
+/publication/2007-07-01-vertical-bridgman-hgmnte:
+  places: CHN
+  topics: opto growth
+/publication/2008-11-15-gan-zno-nanopillars:
+  places: DEU
+  topics: growth zno cvd gan
+/publication/2009-11-01-coaxial-gainn-gan-nanotubes:
+  places: DEU
+  topics: growth gan epitaxy
+/publication/2011-08-01-aligned-zno-nanorods:
+  places: DEU
+  topics: growth zno nanorods
+/publication/2012-04-30-c-axis-zno-epitaxy:
+  places: CHN DEU
+  topics: growth zno cvd epitaxy
+/publication/2012-07-01-hillock-free-cdznte:
+  places: CHN
+  topics: growth epitaxy
+/publication/2012-07-01-zno-stacking-faults:
+  places: CHN DEU
+  topics: growth zno luminescence nanorods
+/publication/2012-09-15-zno-seed-layers:
+  places: CHN DEU
+  topics: zno cvd gan luminescence
+/publication/2012-11-01-soi-zno-nanowire-photodetector:
+  places: CHN DEU
+  topics: opto photo zno nanowires
+/publication/2012-12-15-zno-silicon-photodetector:
+  places: CHN DEU
+  topics: opto photo zno nanorods
+/publication/2012-thick-cdznte-epitaxy:
+  places: CHN
+  topics: growth epitaxy
+/publication/2013-04-30-zno-nanowire-photoluminescence:
+  places: CHN
+  topics: opto growth zno epitaxy luminescence nanowires
+/publication/2015-02-01-aln-gate-dielectric:
+  places: CHN
+  topics: gan transistors
+/publication/2015-04-01-mems-quality-factor:
+  places: CHN
+  topics: mems resonators
+/publication/2015-08-01-zno-optical-gas-sensing:
+  places: DEU
+  topics: opto zno luminescence nanowires
+/publication/2015-10-19-gan-threshold-voltage:
+  places: CHN
+  topics: gan transistors
+/publication/2016-01-29-nonpolar-gan-raman-mapping:
+  places: CHN
+  topics: growth gan spectra epitaxy raman
+/publication/2016-04-01-zno-oxygen-vacancies:
+  places: CHN DEU
+  topics: opto photo zno nanorods
+/publication/2016-05-01-algan-gan-dielectric-charges:
+  places: CHN
+  topics: gan hetero
+/publication/2016-05-31-graphene-quantum-dots:
+  places: CHN
+  topics: 2d graphene
+/publication/2016-07-01-strontium-titanate-resistive-switching:
+  places: CHN
+  topics: memory
+/publication/2016-07-28-gate-thickness-phase-transition:
+  places: CHN
+  topics: 2d
+/publication/2016-08-01-biodegradable-mgo-memory:
+  places: CHN GBR
+  topics: memory
+/publication/2016-12-01-tio2-nanotube-photoanodes:
+  places: CHN
+  topics: opto
+/publication/2017-02-24-monolayer-mos2-close-precursor:
+  places: CHN
+  topics: 2d opto growth tmds photo cvd mos2 monolayers transistors luminescence
+/publication/2017-03-01-hbn-synthesis-review:
+  places: CHN
+  topics: 2d hbn
+/publication/2017-03-28-zno-photoconductivity-ambient:
+  places: CHN DEU
+  topics: opto zno nanowires
+/publication/2017-08-11-nacl-mos2-ws2-heterostructures:
+  places: CHN
+  topics: 2d growth tmds mos2 ws2 hetero
+/publication/2017-11-01-evaporation-moo2-microflakes:
+  places: CHN
+  topics: cvd
+/publication/2018-02-01-annealing-tio2-nanorods:
+  places: CHN
+  topics: opto nanorods
+/publication/2018-02-01-bridgman-gase-crystals:
+  places: CHN
+  topics: 2d opto growth photo
+/publication/2018-02-01-gate-lattice-vibrations:
+  places: CHN
+  topics: 2d
+/publication/2018-02-01-oxygen-doping-ws2:
+  places: CHN USA
+  topics: 2d tmds ws2 monolayers
+/publication/2018-02-05-nacl-assisted-cvd-photoconductivity:
+  places: CHN DEU USA
+  topics: 2d opto tmds cvd
+/publication/2018-11-01-temperature-compensated-mems-oscillator:
+  places: USA
+  topics: mems resonators
+/publication/2019-01-27-frequency-comb-oscillator:
+  places: USA
+  topics: resonators
+/publication/2019-01-27-high-frequency-hbn-waveguides:
+  places: CHN USA
+  topics: 2d hbn
+/publication/2019-02-01-gallium-oxide-ultraviolet-transducer:
+  places: CHN USA
+  topics: opto photo mems
+/publication/2019-02-19-temperature-monolayer-ws2:
+  places: CHN DEU USA
+  topics: 2d growth tmds cvd ws2 monolayers
+/publication/2019-03-01-hbn-optical-contrast:
+  places: CHN USA
+  topics: 2d opto hbn
+/publication/2019-04-01-programmable-mems-amplifier:
+  places: CHN USA
+  topics: mems resonators
+/publication/2019-06-23-comb-drive-resonator-tuning:
+  places: CHN USA
+  topics: 2d strain mems resonators graphene
+/publication/2019-11-05-graphene-gate-encapsulation:
+  places: CHN GBR USA
+  topics: 2d graphene
+/publication/2019-12-01-hbn-phononic-waveguides:
+  places: CHN USA
+  topics: 2d mems hbn
+/publication/2020-02-28-tungsten-sulfide-telluride-alloys:
+  places: CHN
+  topics: 2d tmds cvd ws2
+/publication/2020-11-01-res2-nanoflowers-carbon-cloth:
+  places: CHN
+  topics: 2d growth tmds cvd
+/publication/2021-02-straining-tuning-nems-comb-drive:
+  places: CHN USA
+  topics: 2d strain mems resonators
+/publication/2022-02-07-anisotropic-strain-res2:
+  places: CHN ESP ITA SAU TWN
+  topics: 2d opto tmds strain
+/publication/2022-03-01-nanoindentation-cu-ta:
+  places: CHN USA
+  topics: mechanics
+/publication/2022-05-05-deformation-fracture-gallium-telluride:
+  places: CHN GBR USA
+  topics: mechanics
+/publication/2022-08-01-magnetic-mnse-photodetection:
+  places: CHN SGP
+  topics: 2d opto photo
+/publication/2022-08-28-straining-wse2-thermal-annealing:
+  places: CHN DEU
+  topics: 2d tmds strain monolayers
+/publication/2022-09-28-freestanding-ferroelectric-transistors:
+  places: CHN ESP USA
+  topics: 2d tmds mos2 transistors ferro
+/publication/2022-12-09-ws2-photodetectors-on-paper:
+  places: CHN ESP SAU
+  topics: 2d opto tmds photo ws2 fabrication vdw
+/publication/2023-01-01-automated-strain-engineering:
+  places: CHN ESP ITA USA
+  topics: 2d opto photo strain automation
+/publication/2023-01-15-bone-conduction-pickup:
+  places: CHN
+  topics: mems
+/publication/2023-04-laser-trimming-mos2:
+  places: CHN ESP
+  topics: 2d tmds mos2 litho fabrication
+/publication/2023-06-05-afm-ironing-moire-structures:
+  places: ESP FRA JPN POL
+  topics: 2d opto tmds luminescence hetero excitons
+/publication/2023-08-21-graphene-sapphire-mos2-photodetectors:
+  places: ESP
+  topics: 2d opto growth tmds photo mos2 hetero graphene
+/publication/2023-09-01-exciton-physics-teaching-lab:
+  places: CHN DEU ESP SAU USA
+  topics: 2d opto tmds spectra excitons vdw
+/publication/2023-09-10-vertical-mos2-carbon-cloth:
+  places: CHN
+  topics: 2d growth tmds cvd mos2
+/publication/2023-10-01-roll-to-roll-exfoliation:
+  places: CHN ESP
+  topics: 2d vdw layers
+/publication/2023-11-03-albumen-mos2-phototransistors:
+  places: CHN ESP ITA
+  topics: 2d opto tmds photo mos2 transistors
+/publication/2023-11-17-van-der-waals-paper-electronics:
+  places: CHN ESP
+  topics: 2d vdw
+/publication/2023-12-09-optoelectronic-neuron-compression:
+  places: CHN
+  topics: opto photo ai transistors
+/publication/2024-02-26-identification-twisted-bilayer:
+  places: CHN ESP USA
+  topics: 2d tmds ai monolayers spectra raman
+/publication/2024-08-01-intrinsic-vacancy-semiconductor:
+  places: CHN
+  topics: 2d opto photo cvd
+/publication/2024-10-01-low-symmetry-2d-t-inte:
+  places: CHN
+  topics: 2d opto photo
+/publication/2025-01-01-polarized-raman-black-phosphorus:
+  places: CHN
+  topics: 2d spectra raman
+/publication/2025-05-05-short-wave-infrared-photocurrent:
+  places: CHN ESP
+  topics: 2d opto spectra
+/publication/2025-07-03-autonomous-lab:
+  places: CHN ESP
+  topics: opto ai automation
+/publication/2025-09-01-micro-vacuum-ultraviolet-source:
+  places: CHN
+  topics: opto
+/publication/2025-10-10-low-cost-maskless-photolithography-for-van-der-waals-materials-and-devices:
+  places: CHN ESP
+  topics: 2d litho fabrication
+? /publication/2025-10-29-building-an-affordable-self-driving-lab-for-autonomous-sample-recognition-and-instrumentation-control
+: places: CHN ESP USA
+  topics: ai automation
+/publication/2026-02-05-strain-control-ws2-homobilayers:
+  places: CHN CZE ESP HRV ITA
+  topics: 2d tmds strain ws2
+/publication/2026-03-01-automated-atomic-site-identification:
+  places: CHN ESP
+  topics: ai
+/publication/2026-06-18-reusable-electrodes-2d-devices:
+  places: CHN CZE ESP
+  topics: 2d fabrication
+/publication/2026-08-19-temperature-configurable-led-spectrometer:
+  places: BRA CHN ESP
+  topics: opto spectra
+/publication/2026-08-24-submicron-microdevice-patterning:
+  places: CHN ESP
+  topics: litho fabrication
+/publication/2026-10-14-sliding-ferroelectricity-scales-up:
+  places: CHN ESP
+  topics: ferro
+/publication/2026-11-19-strain-control-exciton-dynamics-ws2-monolayers:
+  places: CHN CZE ESP HRV ITA
+  topics: 2d opto tmds strain ws2 monolayers excitons
+/publication/2026-12-10-autonomous-development-of-2d-devices:
+  places: DEU ESP USA
+  topics: 2d ai automation
+/publication/2026-12-22-self-powered-optoelectronic-memories:
+  places: ESP ITA
+  topics: 2d opto tmds mos2 memory layers

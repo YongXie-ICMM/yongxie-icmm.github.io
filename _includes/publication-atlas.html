@@ -1,0 +1,72 @@
+<section class="atlas" hidden aria-label="Explore publications">
+  <a class="atlas-jump" href="#publication-list">Browse papers <span aria-hidden="true">↓</span></a>
+  <div class="atlas-heading">
+    <h2>International collaboration</h2>
+    <div class="atlas-metric"><b data-total></b> cross-border papers <i>·</i> <b data-regions></b> countries &amp; regions</div>
+  </div>
+  <div class="atlas-map">
+    {% include atlas-world.svg %}
+    <div class="atlas-readout" hidden></div>
+  </div>
+  <div class="atlas-tools">
+    <div class="atlas-legend" aria-label="Cross-border papers per location">
+      <span>Papers</span><span>0</span><span>1–2</span><span>3–9</span><span>10–24</span><span>25+</span>
+    </div>
+    <label class="atlas-choose">
+      <select aria-label="Filter papers by affiliation location">
+        <option value="">All locations</option>
+        <option value="world">All cross-border papers</option>
+        <option value="europe">Europe</option>
+      </select>
+    </label>
+  </div>
+  <div class="atlas-heading atlas-subheading">
+    <h2>Research keywords</h2>
+    <span class="atlas-hint">Select a place or keyword to filter papers</span>
+  </div>
+  <div class="atlas-cloud" role="group" aria-label="Filter papers by research keyword">
+    <button type="button" class="tone-ink" data-topic="2d" aria-pressed="false">2D materials</button>
+    <button type="button" class="tone-blue" data-topic="opto" aria-pressed="false">Optoelectronics</button>
+    <button type="button" class="tone-sienna" data-topic="growth" aria-pressed="false">Crystal growth</button>
+    <button type="button" class="tone-delft" data-topic="tmds" aria-pressed="false">TMDs</button>
+    <button type="button" class="tone-azure" data-topic="photo" aria-pressed="false">Photodetectors</button>
+    <button type="button" class="tone-ink" data-topic="zno" aria-pressed="false">ZnO</button>
+    <button type="button" class="tone-blue" data-topic="cvd" aria-pressed="false">CVD</button>
+    <button type="button" class="tone-sienna" data-topic="strain" aria-pressed="false">Strain engineering</button>
+    <button type="button" class="tone-blue" data-topic="mems" aria-pressed="false">MEMS / NEMS</button>
+    <button type="button" class="tone-delft" data-topic="mos2" aria-pressed="false">MoS₂</button>
+    <button type="button" class="tone-azure" data-topic="ws2" aria-pressed="false">WS₂</button>
+    <button type="button" class="tone-ink" data-topic="gan" aria-pressed="false">GaN</button>
+    <button type="button" class="tone-sienna" data-topic="ai" aria-pressed="false">AI</button>
+    <button type="button" class="tone-delft" data-topic="resonators" aria-pressed="false">Resonators</button>
+    <button type="button" class="tone-blue" data-topic="monolayers" aria-pressed="false">Monolayers</button>
+    <button type="button" class="tone-ink" data-topic="transistors" aria-pressed="false">Transistors</button>
+    <button type="button" class="tone-azure" data-topic="spectra" aria-pressed="false">Spectroscopy</button>
+    <button type="button" class="tone-azure" data-topic="epitaxy" aria-pressed="false">Epitaxy</button>
+    <button type="button" class="tone-blue" data-topic="luminescence" aria-pressed="false">Luminescence</button>
+    <button type="button" class="tone-delft" data-topic="nanorods" aria-pressed="false">Nanorods</button>
+    <button type="button" class="tone-sienna" data-topic="hbn" aria-pressed="false">h-BN</button>
+    <button type="button" class="tone-ink" data-topic="hetero" aria-pressed="false">Heterostructures</button>
+    <button type="button" class="tone-blue" data-topic="nanowires" aria-pressed="false">Nanowires</button>
+    <button type="button" class="tone-sienna" data-topic="graphene" aria-pressed="false">Graphene</button>
+    <button type="button" class="tone-ink" data-topic="raman" aria-pressed="false">Raman</button>
+    <button type="button" class="tone-azure" data-topic="excitons" aria-pressed="false">Excitons</button>
+    <button type="button" class="tone-blue" data-topic="ferro" aria-pressed="false">Ferroelectricity</button>
+    <button type="button" class="tone-azure" data-topic="litho" aria-pressed="false">Lithography</button>
+    <button type="button" class="tone-ink" data-topic="automation" aria-pressed="false">Lab automation</button>
+    <button type="button" class="tone-blue" data-topic="fabrication" aria-pressed="false">Fabrication</button>
+    <button type="button" class="tone-delft" data-topic="vdw" aria-pressed="false">van der Waals</button>
+    <button type="button" class="tone-azure" data-topic="memory" aria-pressed="false">Memory</button>
+    <button type="button" class="tone-sienna" data-topic="mechanics" aria-pressed="false">Deformation</button>
+    <button type="button" class="tone-blue" data-topic="layers" aria-pressed="false">Exfoliation</button>
+  </div>
+  <details class="atlas-note">
+    <summary>About the data</summary>
+    <p>The map counts journal and conference papers with author affiliations in at least two countries or regions. Each location counts once per paper. Lines show selected links between locations on the same paper. Select a location to see its connections.</p>
+    <p>Keyword size reflects the number of published papers whose titles or author keywords match each topic. Related terms and spelling variants are grouped. Both views exclude preprints. Map outlines from <a href="https://www.naturalearthdata.com/">Natural Earth</a>.</p>
+  </details>
+  <div class="atlas-active" hidden>
+    <a href="#publication-results" data-show></a>
+    <button type="button" data-clear>Clear filters <span aria-hidden="true">×</span></button>
+  </div>
+</section>

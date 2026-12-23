@@ -116,13 +116,14 @@
 #main .news-copy > :last-child { margin-bottom: 0; }
 #main .news-copy p { margin: 0 0 .85em; text-wrap: pretty; }
 #main .news-copy [id], #main .year-heading span[id] { scroll-margin-top: 7rem; }
-#main .news-copy .text-center { font-size: 14px; line-height: 1.5; color: var(--muted); text-align: left; }
+#main .news-copy .text-center { font-size: 14px; line-height: 1.5; color: var(--muted); text-align: center; }
 #main .news-copy p:has(.group-news-image) {
   display: flex;
-  align-items: flex-start;
+  align-items: center;
+  justify-content: center;
   gap: .75em;
 }
-#main .news-copy p:has(img) > a { min-width: 0; }
+#main .news-copy p:has(img) > a { min-width: 0; max-width: 100%; }
 #main .news-copy img.group-news-image {
   display: block;
   width: auto;
@@ -131,9 +132,19 @@
   max-height: 340px;
   min-width: 0;
   object-fit: contain;
-  object-position: top left;
+  object-position: center;
   border-radius: 2px;
   margin: 0;
+}
+
+/* Show the instrument artwork below the journal masthead. */
+#main .news-copy img.news-lab-art {
+  width: min(100%, 440px);
+  height: auto;
+  max-height: none;
+  aspect-ratio: 907 / 684;
+  object-fit: cover;
+  object-position: center 87%;
 }
 
 /* Reading pages */

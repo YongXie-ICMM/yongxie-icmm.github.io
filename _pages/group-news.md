@@ -29,7 +29,7 @@ author_profile: true
 
 - [2026.10] Our paper, [Submicron microdevice patterning with plasma-thinned nail-polish microfiber shadow masks](https://doi.org/10.1039/D6NA00537C), was featured on the **back cover** of *Nanoscale Advances*, Volume 8, Issue 21 (27 October 2026). The cover illustrates our low-cost approach to patterning submicron microdevices with nail-polish microfiber shadow masks. [View the back cover](https://pubs.rsc.org/na/article/8/21/6455/1374613/Back-cover).
 
-![Nanoscale Advances back cover featuring our nail-polish microfiber shadow mask research](/images/2026-nanoscale-advances-back-cover.png){: .align-center .group-news-image }
+![A nail-polish fibre masks the gap between electrodes on a flexible device](/images/2026-nail-polish-shadow-mask.png){: .align-center .group-news-image }
 
 *Cover image © 2026 The Author(s), published by the Royal Society of Chemistry under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).*
 {: .text-center }
@@ -86,7 +86,7 @@ Congratulations to **Qianqian Wu** (visiting PhD student from Jiangnan Universit
 
 [Article](https://doi.org/10.1002/sstr.202500173) · [Back cover](https://onlinelibrary.wiley.com/doi/abs/10.1002/sstr.70047) · [Nanowerk coverage](https://www.nanowerk.com/spotlight/spotid=67169.php)
 
-![Small Structures back cover](/images/2025-small-structures-back-cover.png){: .group-news-image }
+![A robotic arm handles a test tube beside a laptop and laboratory instruments](/images/2025-small-structures-back-cover.webp){: .group-news-image .news-lab-art }
 
 - [2025.07] At the quantum meeting organized by **Prof. Xi Chen (ICMM-CSIC)**, **Prof. Yu Shi (Fudan University)** highly commended our work. Many thanks to Prof. Chen for organizing a top-tier meeting!
 
