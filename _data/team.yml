@@ -28,7 +28,7 @@ alumni:
         year: 2026
         affiliation: Xidian University
         research: Applied AI to the growth and strain engineering of twisted bilayer MoS₂. He also helped build a <a href="https://doi.org/10.1063/5.0283529">self-driving lab</a> and studied how strain affects WS₂ bilayers.
-        destination: CreMemory Technology (北京青耘科技) · Beijing
+        destination: CreMemory Technology (北京青耘科技) · Xi’an
         url: /publication/2026-02-05-strain-control-ws2-homobilayers
         link: Nanoscale
       - name: Xiaolong He
@@ -51,6 +51,7 @@ alumni:
         year: Jun 2025
         affiliation: Xidian University
         research: Controlled the growth of twisted MoS₂ bilayers and studied how their stacking affects their optical and electrical response.
+        destination: Innoscience (英诺赛科)
         url: /publication/2024-02-26-identification-twisted-bilayer
         link: Nano Letters
       - name: Ziwei Dang
@@ -58,6 +59,7 @@ alumni:
         year: May 2024
         affiliation: Xidian University
         research: Made atomically thin indium telluride photodetectors that distinguish light polarisation from the ultraviolet to the near infrared.
+        destination: Xinye Times Technology (陕西电子芯业时代科技有限公司)
         note: Graduate Innovation Fund · 2022
         url: https://doi.org/10.1002/smll.202400311
         link: Small
