@@ -94,19 +94,22 @@ layout: default
         {% endif %}
       </section>
 
-      {% if page.collection == 'publications' and ref.areas %}
-        <nav class="section-jumps" aria-label="Related research areas">
-          {% for area in ref.areas %}
-            {% assign field = site.pages | where: "research_area", area | first %}
-            <a href="{{ field.url | relative_url }}">{{ field.title | escape_once }} <span aria-hidden="true">→</span></a>
-          {% endfor %}
-        </nav>
-      {% endif %}
       <footer class="page__meta">
-        {% if site.data.ui-text[site.locale].meta_label %}
-          <h4 class="page__meta-title">{{ site.data.ui-text[site.locale].meta_label }}</h4>
+        {% if page.collection == 'publications' %}
+          {% if ref.areas %}
+            <nav class="section-jumps" aria-label="Related research areas">
+              {% for area in ref.areas %}
+                {% assign field = site.pages | where: "research_area", area | first %}
+                <a href="{{ field.url | relative_url }}">{{ field.title | escape_once }} <span aria-hidden="true">→</span></a>
+              {% endfor %}
+            </nav>
+          {% endif %}
+        {% else %}
+          {% if site.data.ui-text[site.locale].meta_label %}
+            <h4 class="page__meta-title">{{ site.data.ui-text[site.locale].meta_label }}</h4>
+          {% endif %}
+          {% include page__taxonomy.html %}
         {% endif %}
-        {% include page__taxonomy.html %}
       </footer>
 
       {% if page.share %}{% include social-share.html %}{% endif %}
