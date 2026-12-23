@@ -68,14 +68,6 @@ alumni:
         research: Trained deep learning models to determine layer number and twist angle from microscope images of MoS₂.
         url: /publication/2024-02-26-identification-twisted-bilayer
         link: Nano Letters
-      - name: Haoran Li
-        zh: 李浩然
-        year: May 2024
-        affiliation: Xidian University
-        research: Investigated photodetection in 2D MnS and the growth of α-Ga₂Se₃ for broadband detectors spanning ultraviolet to near-infrared wavelengths.
-        note: Graduate Innovation Fund · 2022
-        url: https://doi.org/10.1002/sstr.202400062
-        link: Small Structures
       - name: Wenshuai Hu
         zh: 胡文帅
         year: 2023
