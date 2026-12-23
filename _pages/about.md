@@ -8,12 +8,13 @@ redirect_from:
   - /about.html
 ---
 
-<div class="yx-intro" markdown="1">
-
-I use **AI** to guide the synthesis of **2D materials**, explore their device applications and automate experiments. I study how strain changes the optical and electronic properties of 2D semiconductors and develop **optoelectronic devices and sensors**.
-
-With 20+ years of research and engineering experience across academia and industry, I work at the intersection of **materials science**, **device engineering**, and **AI for Science**.
-
+<div class="yx-overview">
+  <div class="yx-intro">
+    <p>I use <strong>AI</strong> to guide the synthesis of <strong>2D materials</strong>, explore their device applications and automate experiments. I study how strain changes the optical and electronic properties of 2D semiconductors and develop <strong>optoelectronic devices and sensors</strong>.</p>
+    <p>With 20+ years of research and engineering experience across academia and industry, I work at the intersection of <strong>materials science</strong>, <strong>device engineering</strong>, and <strong>AI for Science</strong>.</p>
+    <a class="foundry-link" href="https://sites.google.com/view/2dfoundry"><img src="/images/2d-foundry.png" width="3842" height="1485" alt="2D Foundry at ICMM-CSIC"></a>
+  </div>
+  {% include research-gallery.html %}
 </div>
 
 ## Research Interests

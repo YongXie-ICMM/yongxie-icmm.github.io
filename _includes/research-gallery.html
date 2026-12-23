@@ -1,0 +1,27 @@
+<div class="research-gallery" role="region" aria-roledescription="carousel" aria-label="Research in pictures">
+  <div class="research-slides" aria-live="off">
+    {% for paper in site.data.research_gallery %}
+    <a class="research-slide" href="{{ paper.url }}"{% unless forloop.first %} aria-hidden="true" tabindex="-1"{% endunless %}>
+      <img src="/images/{{ paper.image }}" alt="{{ paper.alt | escape }}" decoding="async"{% unless forloop.first %} loading="lazy" fetchpriority="low"{% endunless %}{% if paper.position %} style="object-position: {{ paper.position }}"{% endif %}{% if paper.fit %} class="fit-{{ paper.fit }}"{% endif %}>
+      <span class="research-title">{{ paper.title | escape }} <span aria-hidden="true">↗</span></span>
+      <span class="research-credit"><em>{{ paper.journal | escape }}</em> · {{ paper.year }}</span>
+    </a>
+    {% endfor %}
+  </div>
+  <div class="research-controls" hidden>
+    <button type="button" aria-label="Previous paper" data-step="-1">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M17 10H3m6-6-6 6 6 6"/></svg>
+    </button>
+    <span class="research-count" aria-hidden="true"></span>
+    <button type="button" aria-label="Next paper" data-step="1">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14m-6-6 6 6-6 6"/></svg>
+    </button>
+    <button type="button" aria-label="Pause slideshow" class="research-toggle">
+      <svg viewBox="0 0 20 20" aria-hidden="true">
+        <path class="pause-icon" d="M7 4v12M13 4v12"/>
+        <path class="play-icon" d="M6 4l10 6-10 6z"/>
+      </svg>
+    </button>
+  </div>
+</div>
+<script defer src="/assets/js/research-gallery.js"></script>

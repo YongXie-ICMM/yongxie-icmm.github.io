@@ -1,0 +1,26 @@
+- title: Photolithography with a €200 printer
+  journal: Small Methods
+  year: 2025
+  image: 2025-small-methods-figure1.webp
+  alt: A gloved hand holds a patterned wafer beside an LCD 3D printer.
+  url: /publication/2025-10-10-low-cost-maskless-photolithography-for-van-der-waals-materials-and-devices
+- title: Automating 2D device development
+  journal: Nano Letters
+  year: 2026
+  image: 2026-nano-letters-supplementary-cover.webp
+  alt: A feedback loop connects material selection, device design, fabrication and testing.
+  url: /publication/2026-12-10-autonomous-development-of-2d-devices
+- title: AI control of laboratory instruments
+  journal: Small Structures
+  year: 2025
+  image: 2025-small-structures-back-cover.webp
+  alt: A robotic arm holds a test tube beside a laptop and a laboratory instrument.
+  url: /publication/2025-07-03-autonomous-lab
+  position: 50% 79%
+- title: A self-driving lab for the classroom
+  journal: APL Machine Learning
+  year: 2025
+  image: 2025-aplml-acceptance-figure2.webp
+  alt: A microcontroller and a computer adjust light sources to reproduce a target spectrum.
+  url: /publication/2025-10-29-building-an-affordable-self-driving-lab-for-autonomous-sample-recognition-and-instrumentation-control
+  fit: contain
