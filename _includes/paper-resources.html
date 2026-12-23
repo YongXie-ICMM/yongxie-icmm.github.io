@@ -1,0 +1,8 @@
+{% assign resource_key = include.paper.url %}
+{% for resource in site.data.paper_resources[resource_key] %}
+  {% if include.compact %}
+    <a href="{{ resource.url | escape }}" aria-label="{{ resource.description | escape }} for {{ include.paper.title | strip_html | escape_once }}">{{ resource.label | escape }}</a>
+  {% else %}
+    <a href="{{ resource.url | escape }}">{{ resource.description | escape }} <span aria-hidden="true">{% if resource.url contains '://' %}↗{% else %}↓{% endif %}</span></a>
+  {% endif %}
+{% endfor %}

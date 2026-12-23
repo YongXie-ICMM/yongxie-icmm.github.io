@@ -1,0 +1,27 @@
+# Public resources for the paper at each canonical URL.
+/publication/2024-02-26-identification-twisted-bilayer:
+  - label: Code
+    description: Twist2DNet code
+    url: https://github.com/YongXie-ICMM/Twist2DNet
+  - label: Slides
+    description: Talk slides
+    url: /files/2024-twisted-bilayer-materials.pdf
+  - label: Supplement
+    description: Supporting information
+    url: https://doi.org/10.1021/acs.nanolett.3c04815.s001
+/publication/2025-10-29-building-an-affordable-self-driving-lab-for-autonomous-sample-recognition-and-instrumentation-control:
+  - label: Code & data
+    description: Code, models and data
+    url: https://github.com/YongXie-ICMM/APL_Machine_Learning_2025
+/publication/2025-10-10-low-cost-maskless-photolithography-for-van-der-waals-materials-and-devices:
+  - label: Related data
+    description: Related experimental data
+    url: https://zenodo.org/records/15847873
+/publication/2026-08-24-submicron-microdevice-patterning:
+  - label: Data & video
+    description: Data and fabrication video
+    url: https://doi.org/10.5281/zenodo.16354773
+/publication/2026-08-19-temperature-configurable-led-spectrometer:
+  - label: Supplement
+    description: Supporting information
+    url: https://doi.org/10.60893/figshare.apl.33153884.v1

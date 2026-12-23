@@ -1,4 +1,17 @@
 {% include publication-list-data.html %}
-<p class="area-intro">{{ page.description | escape_once }}</p>
+{% assign feature = catalogue | where: "url", page.featured_paper | first %}
+{% if feature and page.answer %}
+  {% assign ref = site.data.publication_citations[feature.url] %}
+  <section class="area-feature" aria-labelledby="featured-question">
+    <h2 id="featured-question"><a href="{{ feature.url | relative_url }}">{{ page.description | split: "?" | first | escape_once }}?</a></h2>
+    <p class="area-intro">{{ page.answer | escape_once }}</p>
+    <div class="area-source">
+      <a href="{{ feature.url | relative_url }}" aria-label="Read the study on {{ feature.title | strip_html | escape_once }}">Read the study <span aria-hidden="true">→</span></a>
+      <span><em>{{ ref.journal_title | escape_once }}</em> · {{ ref.published | slice: 0, 4 }}</span>
+    </div>
+  </section>
+{% else %}
+  <p class="area-intro">{{ page.description | escape_once }}</p>
+{% endif %}
 {% include record-index.html records=catalogue %}
 {% include area-links.html %}

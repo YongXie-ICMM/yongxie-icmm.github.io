@@ -139,7 +139,7 @@ body { color: var(--slate); }
   margin-top:5px;
   font-size:15px;
 }
-#main .yx-paper-links { display: inline-flex; gap: 16px; }
+#main .yx-paper-links { display: inline-flex; flex-wrap: wrap; gap: 5px 16px; }
 #main .yx-paper-links:not(:has(a)) { display: none; }
 @media (max-width:660px) {
   #main .yx-publications li { grid-template-columns:minmax(0,1fr); gap:4px; padding:.9em 0; }

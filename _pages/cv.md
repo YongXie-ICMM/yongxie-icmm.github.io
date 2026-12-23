@@ -13,11 +13,11 @@ redirect_from:
   <a href="#education">Education</a>
   <a href="#work-experience">Experience</a>
   <a href="#skills">Skills</a>
-  <a href="#publications">Publications</a>
+  <a href="#publications">Selected publications</a>
   <a href="#talks">Talks</a>
   <a href="#teaching">Teaching</a>
   <a href="#honors">Honors</a>
-  <a class="outbound" href="/files/CV_XieYong202602.pdf">Full CV (PDF) ↓</a>
+  <a class="outbound" href="/files/CV_XieYong202602.pdf">Two-page CV (PDF) ↓</a>
 </nav>
 
 **Incoming Tenured Scientist at ICMM-CSIC**
@@ -66,8 +66,10 @@ Skills
   * Python
   * MATLAB
 
-Publications
-------
+<h2 id="publications">Selected publications</h2>
+
+[Browse all publications by research area and year →](/publications/)
+
 {% include author-key.html %}
 
 <ul class="yx-publications">

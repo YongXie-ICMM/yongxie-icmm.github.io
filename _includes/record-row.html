@@ -21,6 +21,7 @@
           <a href="{{ post.link }}" aria-label="{{ paper_label }} for {{ post.title | strip_html | escape }}">{{ paper_label }}</a>
         {% endif %}
         {% if post.paperurl and post.paperurl != post.link %}<a href="{{ post.paperurl }}" aria-label="PDF for {{ post.title | strip_html | escape }}">PDF</a>{% endif %}
+        {% if post.collection == "publications" %}{% include paper-resources.html paper=post compact=true %}{% endif %}
         {% if post.slidesurl %}<a href="{{ post.slidesurl }}" aria-label="Slides for {{ post.title | strip_html | escape }}">Slides</a>{% endif %}
       </span>
     </div>

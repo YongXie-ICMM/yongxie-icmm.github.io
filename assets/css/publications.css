@@ -298,3 +298,24 @@
 @container (max-width: 680px) {
   .research-areas > div { grid-template-columns: 1fr; }
 }
+
+/* Connect the question to one study while keeping the complete chronology. */
+#main .area-feature {
+  margin: 1.3em 0 1.6em;
+  padding: 1px 0 2px clamp(15px, 2vw, 24px);
+  border-left: 2px solid var(--copper);
+}
+#main .area-feature h2 {
+  margin: 0;
+  padding: 0;
+  font: normal clamp(21px, 2.2vw, 27px)/1.24 var(--book);
+  letter-spacing: -.02em;
+  text-wrap: balance;
+  border: none;
+}
+#main .area-feature a { text-decoration: none; }
+#main .area-feature a:is(:hover, :focus-visible) { text-decoration: underline; }
+#main .area-feature .area-intro { margin: .55em 0; font-size: clamp(16px, 1.45vw, 18px); }
+#main .area-source { display: flex; flex-wrap: wrap; align-items: baseline; gap: .3em 1.2em; font-size: 15px; color: var(--muted); }
+#main .area-source a { font-weight: 600; }
+#main .area-source a span, #main .area-source em { color: var(--copper); }

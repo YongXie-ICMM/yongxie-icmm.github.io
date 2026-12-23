@@ -82,6 +82,7 @@ layout: default
           {% if page.link %}<a href="{{ page.link }}">{% if page.category == 'preprints' %}Read preprint{% elsif page.collection == 'publications' %}Read article{% else %}More information{% endif %} <span aria-hidden="true">↗</span></a>{% endif %}
           {% if page.arxiv_url %}<a href="{{ page.arxiv_url }}">arXiv version <span aria-hidden="true">↗</span></a>{% endif %}
           {% if page.paperurl and page.paperurl != page.link %}<a href="{{ page.paperurl }}">Download paper <span aria-hidden="true">↓</span></a>{% endif %}
+          {% if page.collection == "publications" %}{% include paper-resources.html paper=page %}{% endif %}
           {% if page.slidesurl %}<a href="{{ page.slidesurl }}">Download slides <span aria-hidden="true">↓</span></a>{% endif %}
         </div>
         {% endif %}
