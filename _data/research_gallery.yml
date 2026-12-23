@@ -5,6 +5,20 @@
   image: 2026-nature-nanotechnology-sliding-ferroelectricity.webp
   alt: Growth of a four-inch rhombohedral boron nitride wafer and the two polarisation states of a sliding-ferroelectric memory transistor.
   url: /publication/2026-10-14-sliding-ferroelectricity-scales-up
+- title: Automating 2D device research
+  journal: Nano Letters
+  year: 2026
+  image: 2026-nano-letters-supplementary-cover.webp
+  alt: A feedback loop connects material selection, device design, fabrication and testing.
+  url: /publication/2026-12-10-autonomous-development-of-2d-devices
+  cover: true
+- title: AI control of laboratory instruments
+  journal: Small Structures
+  year: 2025
+  image: 2025-small-structures-back-cover.webp
+  alt: Small Structures back cover showing a robotic arm holding a test tube beside a laptop and a laboratory instrument.
+  url: /publication/2025-07-03-autonomous-lab
+  cover: true
 - title: AI measures the twist in bilayer MoS₂
   journal: Nano Letters
   year: 2024
@@ -39,20 +53,6 @@
   image: 2025-small-methods-figure1.webp
   alt: A gloved hand holds a patterned wafer beside an LCD 3D printer.
   url: /publication/2025-10-10-low-cost-maskless-photolithography-for-van-der-waals-materials-and-devices
-- title: Automating 2D device research
-  journal: Nano Letters
-  year: 2026
-  image: 2026-nano-letters-supplementary-cover.webp
-  alt: A feedback loop connects material selection, device design, fabrication and testing.
-  url: /publication/2026-12-10-autonomous-development-of-2d-devices
-  cover: true
-- title: AI control of laboratory instruments
-  journal: Small Structures
-  year: 2025
-  image: 2025-small-structures-back-cover.webp
-  alt: Small Structures back cover showing a robotic arm holding a test tube beside a laptop and a laboratory instrument.
-  url: /publication/2025-07-03-autonomous-lab
-  cover: true
 - title: A self-driving lab for the classroom
   journal: APL Machine Learning
   short_journal: APL Mach. Learn.
