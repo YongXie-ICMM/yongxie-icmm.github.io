@@ -2,9 +2,11 @@
   <div class="research-slides" aria-live="off">
     {% for paper in site.data.research_gallery %}
     <a class="research-slide" href="{{ paper.url }}"{% unless forloop.first %} aria-hidden="true" tabindex="-1"{% endunless %}>
-      <img src="/images/{{ paper.image }}" alt="{{ paper.alt | escape }}" decoding="async"{% unless forloop.first %} loading="lazy" fetchpriority="low"{% endunless %}{% if paper.position %} style="object-position: {{ paper.position }}"{% endif %}{% if paper.fit %} class="fit-{{ paper.fit }}"{% endif %}>
+      <span class="research-art{% if paper.cover %} journal-cover{% endif %}">
+        <img src="/images/{{ paper.image }}" alt="{{ paper.alt | escape }}" decoding="async"{% unless forloop.first %} loading="lazy" fetchpriority="low"{% endunless %}>
+      </span>
       <span class="research-title">{{ paper.title | escape }} <span aria-hidden="true">↗</span></span>
-      <span class="research-credit"><em>{{ paper.journal | escape }}</em> · {{ paper.year }}</span>
+      <span class="research-credit">{% if paper.short_journal %}<em class="journal-full{% if paper.long_journal %} journal-long{% endif %}">{{ paper.journal | escape }}</em><em class="journal-short" title="{{ paper.journal | escape }}">{{ paper.short_journal | escape }}</em>{% else %}<em>{{ paper.journal | escape }}</em>{% endif %} · {{ paper.year }}</span>
     </a>
     {% endfor %}
   </div>
@@ -22,6 +24,13 @@
         <path class="play-icon" d="M6 4l10 6-10 6z"/>
       </svg>
     </button>
+    <button type="button" class="research-zoom" aria-label="Enlarge figure" title="Enlarge figure" aria-haspopup="dialog" hidden>
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 8V3h5m4 0h5v5m0 4v5h-5m-4 0H3v-5"/></svg>
+    </button>
   </div>
+  <dialog class="research-viewer" aria-label="Enlarged research figure">
+    <button type="button" aria-label="Close figure" autofocus>×</button>
+    <div class="viewer-art"></div>
+  </dialog>
 </div>
-<script defer src="/assets/js/research-gallery.js"></script>
+<script defer src="/assets/js/research-gallery.js?v=2"></script>

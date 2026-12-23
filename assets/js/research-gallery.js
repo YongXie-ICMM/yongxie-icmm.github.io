@@ -7,6 +7,8 @@
   const controls = gallery.querySelector('.research-controls');
   const toggle = controls.querySelector('.research-toggle');
   const count = controls.querySelector('.research-count');
+  const zoom = controls.querySelector('.research-zoom');
+  const viewer = gallery.querySelector('.research-viewer');
   const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
   let index = 0;
   let playing = !motion.matches;
@@ -19,7 +21,7 @@
     toggle.classList.toggle('is-paused', !playing);
     toggle.setAttribute('aria-label', playing ? 'Pause slideshow' : 'Play slideshow');
     track.setAttribute('aria-live', playing ? 'off' : 'polite');
-    if (playing && visible && !hovering && !document.hidden) {
+    if (playing && !viewer.open && visible && !hovering && !document.hidden) {
       timer = setTimeout(() => show(1), 6500);
     }
   }
@@ -35,8 +37,26 @@
       slide.tabIndex = slide === next ? 0 : -1;
     });
     count.textContent = (index + 1) + ' / ' + slides.length;
+    if (viewer.open) showFigure();
     if (moveFocus) next.focus({preventScroll: true});
     schedule();
+  }
+
+  function showFigure() {
+    const figure = slides[index].querySelector('img').cloneNode();
+    figure.loading = 'eager';
+    viewer.querySelector('.viewer-art').replaceChildren(figure);
+  }
+
+  if (typeof viewer.showModal === 'function') {
+    zoom.hidden = false;
+    zoom.addEventListener('click', () => {
+      showFigure();
+      viewer.showModal();
+      schedule();
+    });
+    viewer.addEventListener('click', () => viewer.close());
+    viewer.addEventListener('close', schedule);
   }
 
   controls.querySelectorAll('[data-step]').forEach(button => {

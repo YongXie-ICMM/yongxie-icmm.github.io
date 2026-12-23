@@ -6,7 +6,13 @@
       <nav id="site-nav" class="greedy-nav">
         <button type="button" aria-label="More navigation links"><div class="navicon"></div></button>
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ base_path }}/">{{ site.title }}</a></li>
+          <li class="masthead__menu-item masthead__menu-item--lg">
+            {% if page.lattice %}
+              <a class="foundry-link" href="https://sites.google.com/view/2dfoundry"><img src="{{ base_path }}/images/2d-foundry.png" width="3842" height="1485" alt="2D Foundry at ICMM-CSIC"></a>
+            {% else %}
+              <a href="{{ base_path }}/">{{ site.title }}</a>
+            {% endif %}
+          </li>
           {% for link in site.data.navigation.main %}
             {% if link.url contains 'http' %}
               {% assign domain = '' %}

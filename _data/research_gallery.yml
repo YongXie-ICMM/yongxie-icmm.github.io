@@ -1,26 +1,57 @@
-- title: Photolithography with a €200 printer
+- title: Sliding ferroelectricity scales up
+  journal: Nature Nanotechnology
+  short_journal: Nat. Nanotechnol.
+  year: 2026
+  image: 2026-nature-nanotechnology-sliding-ferroelectricity.webp
+  alt: Growth of a four-inch rhombohedral boron nitride wafer and the two polarisation states of a sliding-ferroelectric memory transistor.
+  url: /publication/2026-10-14-sliding-ferroelectricity-scales-up
+- title: A tunable LED spectrometer
+  journal: Applied Physics Letters
+  short_journal: Appl. Phys. Lett.
+  year: 2026
+  image: 2026-apl-led-spectrometer.webp
+  alt: A neural network reconstructs a light spectrum from signals measured by an array of LEDs.
+  url: /publication/2026-08-19-temperature-configurable-led-spectrometer
+- title: Nail-polish masks for microdevices
+  journal: Nanoscale Advances
+  year: 2026
+  image: 2026-nanoscale-advances-back-cover.png
+  alt: Nanoscale Advances back cover showing a nail-polish fibre masking the gap between two electrodes.
+  url: /publication/2026-08-24-submicron-microdevice-patterning
+  cover: true
+- title: Tuning 2D resonators with MEMS
+  journal: Advanced Materials Technologies
+  short_journal: Adv. Mater. Technol.
+  long_journal: true
+  year: 2021
+  image: 2021-amt-mems-inside-front-cover.webp
+  alt: Inside front cover showing a laser focused on an atomically thin resonator stretched by a comb-drive MEMS actuator.
+  url: /publication/2021-02-straining-tuning-nems-comb-drive
+  cover: true
+- title: A €200 printer for photolithography
   journal: Small Methods
   year: 2025
   image: 2025-small-methods-figure1.webp
   alt: A gloved hand holds a patterned wafer beside an LCD 3D printer.
   url: /publication/2025-10-10-low-cost-maskless-photolithography-for-van-der-waals-materials-and-devices
-- title: Automating 2D device development
+- title: Automating 2D device research
   journal: Nano Letters
   year: 2026
   image: 2026-nano-letters-supplementary-cover.webp
   alt: A feedback loop connects material selection, device design, fabrication and testing.
   url: /publication/2026-12-10-autonomous-development-of-2d-devices
+  cover: true
 - title: AI control of laboratory instruments
   journal: Small Structures
   year: 2025
   image: 2025-small-structures-back-cover.webp
-  alt: A robotic arm holds a test tube beside a laptop and a laboratory instrument.
+  alt: Small Structures back cover showing a robotic arm holding a test tube beside a laptop and a laboratory instrument.
   url: /publication/2025-07-03-autonomous-lab
-  position: 50% 79%
+  cover: true
 - title: A self-driving lab for the classroom
   journal: APL Machine Learning
+  short_journal: APL Mach. Learn.
   year: 2025
   image: 2025-aplml-acceptance-figure2.webp
   alt: A microcontroller and a computer adjust light sources to reproduce a target spectrum.
   url: /publication/2025-10-29-building-an-affordable-self-driving-lab-for-autonomous-sample-recognition-and-instrumentation-control
-  fit: contain
