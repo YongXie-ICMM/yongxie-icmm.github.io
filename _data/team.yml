@@ -114,6 +114,12 @@ alumni:
         link: WSe₂ strain experiments
       - name: Chenyang Liu
         zh: 刘晨阳
+        portrait:
+          src: /images/photos/group-year-end-dinner-2020.jpg
+          width: 1600
+          height: 1200
+          zoom: 4.1
+          origin: "65.2% 75.9%"
         year: 2022
         affiliation: Xidian University
         research: Studied how strain changes MoS₂ devices and why some 2D semiconductors stay conductive after the light is switched off.
@@ -128,6 +134,12 @@ alumni:
         destination: Inspur (浪潮) · Xi’an
       - name: Guanfei Wang
         zh: 王冠飞
+        portrait:
+          src: /images/photos/group-year-end-dinner-2020.jpg
+          width: 1600
+          height: 1200
+          zoom: 3.8
+          origin: "99% 49.2%"
         year: 2021
         affiliation: Xidian University
         research: Investigated enhancement-mode and depletion-mode transistors made from ultra-wide-bandgap β-Ga₂O₃.

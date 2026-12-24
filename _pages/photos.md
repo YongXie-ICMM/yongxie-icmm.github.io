@@ -144,12 +144,12 @@ author_profile: true
   </figure>
   <div class="yx-gallery-pair">
     <figure>
-      <a href="/images/photos/group-year-end-dinner-2020.jpg" title="Group Year-End Dinner 2020">
-        <img src="/images/photos/group-year-end-dinner-2020.jpg" width="1600" height="1200" alt="Group Year-End Dinner 2020" loading="lazy" decoding="async">
+      <a href="/images/photos/group-year-end-dinner-2020.jpg" title="2020 year-end dinner with Guanfei Wang (far right) and Chenyang Liu (second from right)">
+        <img src="/images/photos/group-year-end-dinner-2020.jpg" width="1600" height="1200" alt="Guanfei Wang stands on the far right and Chenyang Liu sits second from the right at the group’s 2020 year-end dinner" loading="lazy" decoding="async">
       </a>
       <figcaption>
         <span class="photo-title">Year-end dinner, 2020</span>
-        <span lang="zh-CN">2020 年课题组年终聚餐</span>
+        <span lang="zh-CN">2020 年课题组年终聚餐，王冠飞（右一）、刘晨阳（右二）</span>
       </figcaption>
     </figure>
     <figure>
