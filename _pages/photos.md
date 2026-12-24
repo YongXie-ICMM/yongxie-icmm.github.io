@@ -153,12 +153,12 @@ author_profile: true
       </figcaption>
     </figure>
     <figure id="farewell-germany" style="scroll-margin-top: 6rem">
-      <a href="/images/photos/farewell-party-germany.jpg" title="Yong Xie’s farewell in Germany. From left to right, the back row shows Uwe, Ingo, Bejemin and Manfred Madel. The front row shows Kim, Yong, Martina and Klaus.">
-        <img src="/images/photos/farewell-party-germany.jpg" width="1600" height="1200" alt="At Yong Xie’s farewell in Germany, Uwe, Ingo, Bejemin and Manfred Madel stand in the back row, left to right. In front, from left to right, are Kim, Yong, Martina and Klaus." loading="lazy" decoding="async">
+      <a href="/images/photos/farewell-party-germany.jpg" title="Yong Xie’s farewell in Germany. From left to right, the back row shows Uwe, Ingo, Benjamin and Manfred Madel. The front row shows Kim, Yong, Martina and Klaus.">
+        <img src="/images/photos/farewell-party-germany.jpg" width="1600" height="1200" alt="At Yong Xie’s farewell in Germany, Uwe, Ingo, Benjamin and Manfred Madel stand in the back row, left to right. In front, from left to right, are Kim, Yong, Martina and Klaus." loading="lazy" decoding="async">
       </a>
       <figcaption>
         <span class="photo-title">A farewell in Germany</span>
-        <span lang="zh-CN">谢涌老师在德国的欢送会（从左至右）<br>后排　Uwe, Ingo, Bejemin, Manfred<br>前排　Kim, Yong, Martina, Klaus</span>
+        <span lang="zh-CN">谢涌老师在德国的欢送会（从左至右）<br>后排　Uwe, Ingo, Benjamin, Manfred<br>前排　Kim, Yong, Martina, Klaus</span>
       </figcaption>
     </figure>
   </div>
