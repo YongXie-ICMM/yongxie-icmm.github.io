@@ -5,6 +5,73 @@ permalink: /photos/
 author_profile: true
 ---
 
+## Students and alumni
+
+<div class="yx-gallery">
+  <div class="yx-gallery-pair" style="--columns: 1.499531fr 1.333333fr">
+    <figure>
+      <a href="/images/2022-wenliang-phd-defense.jpg" title="Wenliang Zhang with his supervisors after his PhD defense in Madrid in September 2022">
+        <img src="/images/2022-wenliang-phd-defense.jpg" width="1600" height="1067" alt="Wenliang Zhang with his supervisors after his PhD defense in Madrid in September 2022" decoding="async">
+      </a>
+      <figcaption>
+        <span class="photo-title">Wenliang Zhang’s PhD defense, 2022</span>
+        <span lang="zh-CN">2022 年 9 月，张文亮在马德里完成博士论文答辩</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="/images/photos/students-at-icmm.jpg" title="Students and researchers gathered around the ICMM sign in Madrid">
+        <img src="/images/photos/students-at-icmm.jpg" width="1280" height="960" alt="Students and researchers gathered around the ICMM sign in Madrid" decoding="async">
+      </a>
+      <figcaption>
+        <span class="photo-title">Outside ICMM-CSIC in Madrid</span>
+        <span lang="zh-CN">师生在马德里材料科学研究所门前合影</span>
+      </figcaption>
+    </figure>
+  </div>
+  <div class="yx-gallery-pair" style="--columns: 1.333855fr 1.333594fr">
+    <figure>
+      <a href="/images/photos/xidian-graduation-group.jpg" title="Three graduates in academic gowns with colleagues at Xidian University’s School of Advanced Materials and Nanotechnology">
+        <img src="/images/photos/xidian-graduation-group.jpg" width="1706" height="1279" alt="Three graduates in academic gowns with colleagues at Xidian University’s School of Advanced Materials and Nanotechnology" loading="lazy" decoding="async">
+      </a>
+      <figcaption>
+        <span class="photo-title">Graduation day at Xidian</span>
+        <span lang="zh-CN">西安电子科技大学先进材料与纳米科技学院毕业留影</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="/images/photos/xidian-graduation-mentoring.jpg" title="Two graduates in academic gowns with their supervisor at Xidian University">
+        <img src="/images/photos/xidian-graduation-mentoring.jpg" width="1707" height="1280" alt="Two graduates in academic gowns with their supervisor at Xidian University" loading="lazy" decoding="async">
+      </a>
+      <figcaption>
+        <span class="photo-title">With two of our graduates</span>
+        <span lang="zh-CN">两位毕业生与导师在学院合影</span>
+      </figcaption>
+    </figure>
+  </div>
+  <div class="yx-gallery-pair" style="--columns: 1.333333fr 1.333594fr">
+    <figure>
+      <a href="/images/2025-small-methods-figure2.jpg" title="The team behind the Small Methods study on photolithography using a 3D printer">
+        <img src="/images/2025-small-methods-figure2.jpg" width="1440" height="1080" alt="The team behind the Small Methods study on photolithography using a 3D printer" loading="lazy" decoding="async">
+      </a>
+      <figcaption>
+        <span class="photo-title">3D printer lithography team</span>
+        <span lang="zh-CN">用 3D 打印机做光刻的师生团队</span>
+      </figcaption>
+    </figure>
+    <figure>
+      <a href="/images/photos/student-group-dinner.jpg" title="Students and mentors posing for a group photograph at dinner">
+        <img src="/images/photos/student-group-dinner.jpg" width="1707" height="1280" alt="Students and mentors posing for a group photograph at dinner" loading="lazy" decoding="async">
+      </a>
+      <figcaption>
+        <span class="photo-title">Dinner with the group</span>
+        <span lang="zh-CN">课题组师生聚餐</span>
+      </figcaption>
+    </figure>
+  </div>
+</div>
+
+## Group life and events
+
 <div class="yx-gallery">
   <div class="yx-gallery-pair">
     <figure>

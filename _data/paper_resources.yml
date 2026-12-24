@@ -1,4 +1,8 @@
 # Public resources for the paper at each canonical URL.
+/publication/2026-12-10-autonomous-development-of-2d-devices:
+  - label: Supplementary cover
+    description: Full-size supplementary cover
+    url: /images/2026-nano-letters-26-50-supplementary-cover.webp
 /publication/2024-02-26-identification-twisted-bilayer:
   - label: Code
     description: Twist2DNet code

@@ -8,6 +8,14 @@ author_profile: true
 {% capture news %}
 ## 2026
 
+- [2026.12.23] Our mini-review [Integration toward End-to-End Autonomous Development of 2D Devices](/publication/2026-12-10-autonomous-development-of-2d-devices) is featured on a **supplementary cover** of [*Nano Letters* **26** (50), 17362–17378](https://doi.org/10.1021/acs.nanolett.6c03964). The artwork shows an AI agent using measurements from one device to guide the design and fabrication of the next.
+{: #nano-letters-cover }
+
+[![An AI agent coordinates the design, assembly and testing of 2D devices](/images/2026-nano-letters-supplementary-cover.webp){: .align-center .group-news-image }](/images/2026-nano-letters-26-50-supplementary-cover.webp "Nano Letters · Supplementary cover · 23 December 2026"){: .image-popup }
+
+[View the full cover](/images/2026-nano-letters-26-50-supplementary-cover.webp) · [*Nano Letters*, 23 December 2026](https://pubs.acs.org/nalefd/issue/26/50)
+{: .text-center }
+
 - [2026.12.22] Our paper [Self-Powered Optoelectronic Memories Based on Large Area Exfoliated MoS₂ Flakes on ITO](https://doi.org/10.1002/adfm.80379) is now online in *Advanced Functional Materials*. Congratulations to **Nuria Jimenez-Arevalo** and the team! We showed that light can read a stored bit without an external voltage. The two memory states produce photocurrents in opposite directions.
 {: #afm-mos2-memory }
 
@@ -19,11 +27,6 @@ author_profile: true
 - [2026.12.10] Our mini-review, [Integration toward End-to-End Autonomous Development of 2D Devices](https://doi.org/10.1021/acs.nanolett.6c03964), was published online in *Nano Letters*. We examine how automated material identification, device design, fabrication, and characterization can be connected in closed-loop workflows for 2D devices.
 
 - [2026.11.23] Our review, **Integration toward End-to-End Autonomous Development of 2D Devices**, has been accepted by *Nano Letters*. Its artwork was also selected as a **Supplementary Cover**. Congratulations to all co-authors!
-
-![Artwork selected for the Nano Letters supplementary cover of our review on autonomous 2D-device development](/images/2026-nano-letters-supplementary-cover.webp){: .align-center .group-news-image }
-
-*Supplementary cover artwork for our Nano Letters review.*
-{: .text-center }
 
 - [2026.11] Our collaborative paper, [Strain Control of the Exciton Dynamics in WS₂ Monolayers](https://doi.org/10.1021/acs.jpclett.6c02377), was published in *The Journal of Physical Chemistry Letters*, **17(46), 13276–13283**. Together with our collaborators, we show that tensile strain can accelerate ultrafast exciton recombination in monolayer WS₂.
 
