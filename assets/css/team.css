@@ -30,33 +30,51 @@
 #main .team-nav a:last-child { margin-left: auto; font-weight: 400; }
 #main .team-nav a:hover { text-decoration: underline; }
 .student-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 24px 6%; }
-.student-grid article:last-child:nth-child(odd) { grid-column: 1 / -1; }
-@media (min-width: 1150px) {
-  .student-grid { grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: 3.5%; }
-  .student-grid article:last-child:nth-child(odd) { grid-column: auto; }
-  .student-grid .student-place { min-height: 2.9em; text-wrap: balance; }
-}
+.student-grid .student-wide { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 6%; }
 .student-grid article { border-top: 2px solid var(--delft); padding: 16px 0 6px; }
 .student-grid p { margin: 0 0 12px; }
-#main .student-portrait {
-  float: right;
-  width: min(27%, 74px);
-  height: auto;
-  aspect-ratio: 1;
-  object-fit: cover;
-  object-position: 50% 24%;
-  border-radius: 50%;
-  margin: 1px 0 0 10px;
+.student-identity, .incoming {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
 }
-.student-grid .student-place + p { clear: both; }
+.student-identity { margin-bottom: 16px; }
+.student-identity .student-place { text-wrap: balance; }
+@media (min-width: 761px) {
+  .student-grid article:not(.student-wide) { display: flex; flex-direction: column; }
+  .student-grid .student-note { margin-top: auto; }
+  .student-grid .student-link { align-self: flex-start; }
+}
+.student-portrait {
+  display: block;
+  width: clamp(76px, 7vw, 88px);
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 50%;
+  background: white;
+  box-shadow: 0 0 0 1px var(--rule);
+}
+#main .student-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  border-radius: 0;
+  margin: 0;
+}
+#main .student-portrait img[src$="/ying-zhang.jpg"] { transform: scale(1.31); transform-origin: 53% 0; }
+#main .student-portrait img[src$="/chen-gao.jpg"] { object-position: center 92%; }
+#main .incoming .student-portrait img { transform: scale(1.5); transform-origin: 47% 9%; }
 #main .student-role { font: 600 11px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: .095em; text-transform: uppercase; color: var(--copper); margin-bottom: 8px; }
 #main .student-grid h3 { font: normal 28px/1.18 var(--book); letter-spacing: -.035em; margin: 0 0 5px; }
 #main .student-place, #main .student-note, #main .person-name p { font-size: 14px; line-height: 1.45; color: var(--muted); }
-#main .student-place { margin-bottom: 16px; }
+#main .student-place, .student-wide > p { margin: 0; }
 #main .student-link { font-size: 14px; font-weight: 500; }
 .student-grid h3 span, .person-name h4 span { font: 400 15px/1.4 -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: .035em; color: var(--muted); margin-left: 5px; white-space: nowrap; }
-.incoming { display: grid; grid-template-columns: 20% minmax(0,1fr); gap: 3%; padding: 20px 24px; margin: 24px 0 0; background: #f2f5fa; border-left: 3px solid #b66130; }
-#main .incoming h3 { margin: 0; font: normal 24px/1.2 var(--book); color: var(--delft); }
+.incoming { padding: 20px 24px; margin: 24px 0 0; background: #f2f5fa; border-left: 3px solid #b66130; }
+#main .incoming h3 { margin: 0 0 5px; font: normal 24px/1.2 var(--book); color: var(--delft); }
 .incoming p { margin: 0; }
 .alumni-top { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 #main .alumni-top h2 { margin: 0; font-size: clamp(2rem,4vw,2.55rem); }
@@ -81,13 +99,13 @@
 #main #projects h3 { margin-top: 1.2em; }
 @media (max-width: 760px) {
   #main .page__title { font-size: 2.35rem; margin-bottom: 14px; }
-  .team-lead, .student-grid, .incoming, #main .person { display: block; }
+  .team-lead, .student-grid, .student-grid .student-wide, #main .person { display: block; }
   .lab-photos { margin: 24px 0 0; }
   .team-nav { margin: 18px 0 12px; gap: 9px 18px; }
   #main .team-nav a:last-child { margin-left: 0; }
   .student-grid article + article { margin-top: 22px; }
-  .incoming { padding: 17px 19px; }
-  #main .incoming h3 { margin-bottom: 8px; }
+  #main .student-wide .student-place { margin-bottom: 16px; }
+  .incoming { padding: 17px 19px; align-items: start; gap: 13px; }
   #main .team-page > section:not(#current) { margin-top: 24px; }
   .person-name { margin-bottom: 10px; }
   .alumni-search { width: 100%; }
@@ -95,6 +113,11 @@
   .alumni-filter button { font-size: 14px; }
   #main .team-page h2 { margin-bottom: 18px; }
   #main .alumni-top h2 { margin: 0; }
+}
+@media (max-width: 500px) {
+  .incoming { display: flow-root; }
+  .incoming .student-portrait { float: right; width: 66px; margin: 0 0 8px 12px; }
+  .student-identity { gap: 12px; }
 }
 @media print {
   .lab-controls, .team-nav, .alumni-filter, .alumni-search, .search-status { display: none; }
