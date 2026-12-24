@@ -107,7 +107,7 @@ Congratulations to **Qianqian Wu** (visiting PhD student from Jiangnan Universit
 
 - [2024.02] Our [*Nano Letters* paper](https://pubs.acs.org/doi/10.1021/acs.nanolett.3c04815) was accepted. Congratulations to **Haitao Yang**, **Ruiqi Hu**, **Heng Wu**, **Xiaolong He**, **Yizhe Xue**, **Kexin He**, **Wenshuai Hu**, and all collaborators. Equal first authors: **Haitao Yang**, **Ruiqi Hu**, **Heng Wu**, **Xiaolong He**; Corresponding authors: **Yong Xie**, **Ping-Heng Tan**, **Eduardo R. Hernández**, **Yan Zhou**.
 
-![Nano Letters team photo](/images/2024-nano-letters-team.jpg){: .group-news-image }
+![Haitao Yang at Xidian University](/images/2024-nano-letters-team.jpg){: .group-news-image }
 
 ## 2023
 
@@ -155,7 +155,7 @@ Congratulations to **Qianqian Wu** (visiting PhD student from Jiangnan Universit
 
 - [2022.08] Our paper (first author: **Wenshuai Hu**; co-authors: **Kexin He**, **Xiaolong He**, **Yan Bai**, **Chenyang Liu**, etc.; corresponding author: **Yong Xie**) was accepted by [**Journal of Applied Physics**](https://aip.scitation.org/doi/full/10.1063/5.0096190). Congratulations!
 
-![Journal of Applied Physics related figure](/images/2022-jap-paper-figure.jpg){: .group-news-image }
+![Wenshuai Hu standing in front of a sculpture](/images/2022-jap-paper-figure.jpg){: .group-news-image }
 
 - [2022.04] Graduate students **Ziwei Dang** and **Haoran Li** received the 2022 Graduate Innovation Fund.
 

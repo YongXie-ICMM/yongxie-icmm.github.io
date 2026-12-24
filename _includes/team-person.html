@@ -1,6 +1,10 @@
 <li class="person">
-  <div class="person-name{% if person.graduation_position %} student-identity{% endif %}">
-    {% if person.graduation_position %}
+  <div class="person-name{% if person.portrait or person.graduation_position %} student-identity{% endif %}">
+    {% if person.portrait %}
+      <span class="student-portrait alumni-portrait" style="--portrait-zoom: {{ person.portrait.zoom }}; --portrait-origin: {{ person.portrait.origin }}">
+        <img src="{{ person.portrait.src | escape }}" width="{{ person.portrait.width }}" height="{{ person.portrait.height }}" alt="{{ person.name | escape }}" loading="lazy" decoding="async">
+      </span>
+    {% elsif person.graduation_position %}
       {% include xidian-portrait.html name=person.name photo=person.graduation_photo position=person.graduation_position %}
     {% endif %}
     <div>

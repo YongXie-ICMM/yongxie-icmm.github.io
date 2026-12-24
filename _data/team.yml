@@ -6,6 +6,12 @@ alumni:
     people:
       - name: Wenliang Zhang
         zh: 张文亮
+        portrait:
+          src: /images/2022-wenliang-phd-defense.jpg
+          width: 1600
+          height: 1067
+          zoom: 3.75
+          origin: "31.7% 39.4%"
         year: Sep 2022
         affiliation: Universidad Autónoma de Madrid
         research: Made electronic devices and light detectors on paper using van der Waals materials. His PhD, co-supervised by Andres Castellanos-Gomez and Yong Xie, earned cum laude.
@@ -64,6 +70,12 @@ alumni:
         link: Nano Letters
       - name: Ziwei Dang
         zh: 党紫薇
+        portrait:
+          src: /images/photos/student-group-dinner.jpg
+          width: 1707
+          height: 1280
+          zoom: 9
+          origin: "38.1% 63.5%"
         year: May 2024
         affiliation: Xidian University
         research: Made atomically thin indium telluride photodetectors that distinguish light polarisation from the ultraviolet to the near infrared.
@@ -73,6 +85,12 @@ alumni:
         link: Small
       - name: Haitao Yang
         zh: 杨海涛
+        portrait:
+          src: /images/2024-nano-letters-team.jpg
+          width: 1600
+          height: 1200
+          zoom: 6.5
+          origin: "50.4% 73.3%"
         year: May 2024
         affiliation: Xidian University
         research: Trained deep learning models to determine layer number and twist angle from microscope images of MoS₂.
@@ -81,6 +99,12 @@ alumni:
         link: Nano Letters
       - name: Wenshuai Hu
         zh: 胡文帅
+        portrait:
+          src: /images/2022-jap-paper-figure.jpg
+          width: 500
+          height: 667
+          zoom: 8.5
+          origin: "44.2% 84.9%"
         year: 2023
         affiliation: Xidian University
         research: Used MEMS thermal actuators to stretch 2D semiconductors and tune the response of photodetectors.

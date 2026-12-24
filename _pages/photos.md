@@ -59,12 +59,12 @@ author_profile: true
       </figcaption>
     </figure>
     <figure>
-      <a href="/images/photos/student-group-dinner.jpg" title="Students and mentors posing for a group photograph at dinner">
-        <img src="/images/photos/student-group-dinner.jpg" width="1707" height="1280" alt="Students and mentors posing for a group photograph at dinner" loading="lazy" decoding="async">
+      <a href="/images/photos/student-group-dinner.jpg" title="Group dinner with Ziwei Dang fourth from the left">
+        <img src="/images/photos/student-group-dinner.jpg" width="1707" height="1280" alt="Ziwei Dang stands fourth from the left in a group of nine at dinner" loading="lazy" decoding="async">
       </a>
       <figcaption>
-        <span class="photo-title">Dinner with the group</span>
-        <span lang="zh-CN">课题组师生聚餐</span>
+        <span class="photo-title">Group dinner with Ziwei Dang</span>
+        <span lang="zh-CN">课题组师生聚餐，左起第四位是党紫薇</span>
       </figcaption>
     </figure>
   </div>
