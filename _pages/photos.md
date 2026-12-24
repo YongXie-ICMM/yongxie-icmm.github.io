@@ -30,12 +30,12 @@ author_profile: true
   </div>
   <div class="yx-gallery-pair" style="--columns: 1.333855fr 1.333594fr">
     <figure>
-      <a href="/images/photos/xidian-graduation-group.jpg" title="Three graduates in academic gowns with colleagues at Xidian University’s School of Advanced Materials and Nanotechnology">
-        <img src="/images/photos/xidian-graduation-group.jpg" width="1706" height="1279" alt="Three graduates in academic gowns with colleagues at Xidian University’s School of Advanced Materials and Nanotechnology" loading="lazy" decoding="async">
+      <a href="/images/photos/xidian-graduation-group.jpg" title="Xidian University graduation. The three graduates in gowns, from left to right, are Kexin He, Xiaolong He and Yizhe Xue.">
+        <img src="/images/photos/xidian-graduation-group.jpg" width="1706" height="1279" alt="At Xidian University, the three graduates in the center are Kexin He, Xiaolong He and Yizhe Xue, from left to right." loading="lazy" decoding="async">
       </a>
       <figcaption>
-        <span class="photo-title">Graduation day at Xidian</span>
-        <span lang="zh-CN">西安电子科技大学先进材料与纳米科技学院毕业留影</span>
+        <span class="photo-title">Kexin He, Xiaolong He and Yizhe Xue</span>
+        <span lang="zh-CN">中间三位穿学位服的同学，左起为贺可昕、何小龙、薛一哲</span>
       </figcaption>
     </figure>
     <figure>

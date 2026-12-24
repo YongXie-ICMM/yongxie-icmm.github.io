@@ -66,11 +66,14 @@
 }
 #main .student-portrait img[src$="/ying-zhang.jpg"] { transform: scale(1.31); transform-origin: 53% 0; }
 #main .student-portrait img[src$="/chen-gao.jpg"] { object-position: center 92%; }
-/* Show a 160px square of the same 1707 × 1280 photo used on the Photos page. */
+/* Frame each portrait within its original Xidian graduation photo. */
 #main .xidian-portrait img { transform: scale(8); transition: none; }
-#main .xidian-portrait[data-position="left"] img { transform-origin: 31.8% 50.6%; }
-#main .xidian-portrait[data-position="center"] img { transform-origin: 48.3% 47.2%; }
-#main .xidian-portrait[data-position="right"] img { transform-origin: 63.3% 50.5%; }
+#main .xidian-portrait[data-photo="mentoring"][data-position="left"] img { transform-origin: 31.8% 50.6%; }
+#main .xidian-portrait[data-photo="mentoring"][data-position="center"] img { transform-origin: 48.3% 47.2%; }
+#main .xidian-portrait[data-photo="mentoring"][data-position="right"] img { transform-origin: 63.3% 50.5%; }
+#main .xidian-portrait[data-photo="group"][data-position="left"] img { transform-origin: 37.6% 56.3%; }
+#main .xidian-portrait[data-photo="group"][data-position="center"] img { transform-origin: 59.1% 53.8%; }
+#main .xidian-portrait[data-photo="group"][data-position="right"] img { transform-origin: 79.5% 51.7%; }
 #main .incoming .student-portrait img { transform: scale(1.5); transform-origin: 47% 9%; }
 #main .student-role { font: 600 11px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: .095em; text-transform: uppercase; color: var(--copper); margin-bottom: 8px; }
 #main .student-grid h3 { font: normal 28px/1.18 var(--book); letter-spacing: -.035em; margin: 0 0 5px; }

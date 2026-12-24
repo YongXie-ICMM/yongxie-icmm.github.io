@@ -1,7 +1,7 @@
 <li class="person">
   <div class="person-name{% if person.graduation_position %} student-identity{% endif %}">
     {% if person.graduation_position %}
-      {% include xidian-portrait.html name=person.name position=person.graduation_position %}
+      {% include xidian-portrait.html name=person.name photo=person.graduation_photo position=person.graduation_position %}
     {% endif %}
     <div>
       <h4>{{ person.name }}{% if person.zh %} <span lang="zh-CN">{{ person.zh }}</span>{% endif %}</h4>

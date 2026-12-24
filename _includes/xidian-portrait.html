@@ -1,3 +1,7 @@
-<span class="student-portrait xidian-portrait" data-position="{{ include.position }}">
+<span class="student-portrait xidian-portrait" data-photo="{{ include.photo | default: 'mentoring' }}" data-position="{{ include.position }}">
+  {% if include.photo == "group" %}
+  <img src="/images/photos/xidian-graduation-group.jpg" width="1706" height="1279" alt="{{ include.name | escape }}" loading="lazy" decoding="async">
+  {% else %}
   <img src="/images/photos/xidian-graduation-mentoring.jpg" width="1707" height="1280" alt="{{ include.name | escape }}" loading="lazy" decoding="async">
+  {% endif %}
 </span>

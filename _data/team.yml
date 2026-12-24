@@ -35,6 +35,8 @@ alumni:
         link: Nanoscale
       - name: Xiaolong He
         zh: 何小龙
+        graduation_photo: group
+        graduation_position: center
         year: Jun 2025
         affiliation: Xidian University
         research: Used a microcontroller to measure the electrical properties of MoS₂ and identify its layer count. Trained at ICMM-CSIC in Madrid in 2023.
@@ -43,6 +45,8 @@ alumni:
         link: Madrid visit
       - name: Kexin He
         zh: 贺可昕
+        graduation_photo: group
+        graduation_position: left
         year: Jun 2025
         affiliation: Xidian University
         research: Used dry abrasive deposition to prepare thin films of van der Waals materials for reconfigurable spectrometers.
@@ -50,6 +54,8 @@ alumni:
         link: Trends in Chemistry
       - name: Yizhe Xue
         zh: 薛一哲
+        graduation_photo: group
+        graduation_position: right
         year: Jun 2025
         affiliation: Xidian University
         research: Controlled the growth of twisted MoS₂ bilayers and studied how their stacking affects their optical and electrical response.
