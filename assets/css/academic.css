@@ -210,22 +210,68 @@ body[data-section="cv"] #main li > ul li { margin-bottom: .2em; }
   grid-template-columns: minmax(0, 1fr);
   gap: 2rem;
 }
-.yx-gallery-pair { display: flex; align-items: flex-start; gap: clamp(18px, 2.4vw, 32px); }
-/* For mixed pairs, divide the row in proportion to each photo’s width / height. */
-.yx-gallery-pair figure { flex: var(--photo-ratio, 1) 1 0; }
+/* Use each photo’s width / height as its column weight in a mixed pair. */
+.yx-gallery-pair {
+  display: grid;
+  grid-template-columns: var(--columns, 1fr 1fr);
+  column-gap: clamp(18px, 2.4vw, 32px);
+  align-items: start;
+}
 .yx-gallery figure { display: block; float: none; margin: 0; min-width: 0; break-inside: avoid; }
 .yx-gallery figure > a { display: block; position: relative; overflow: hidden; cursor: zoom-in; border-radius: 2px; }
 .yx-gallery figure > a:focus-visible { outline: 2px solid var(--delft); outline-offset: 4px; }
 .yx-gallery figure img { display: block; width: 100%; height: auto; margin: 0; border-radius: 0; }
-.yx-gallery figcaption { margin: .75em 0 0; font: 500 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; color: var(--ink); }
-.yx-gallery figcaption span { display: block; margin-top: .25em; font-size: 14px; line-height: 1.65; font-weight: 400; color: var(--muted); }
+.yx-gallery figcaption {
+  margin: 0;
+  padding: 13px 0 0 15px;
+  position: relative;
+  color: var(--delft);
+}
+.yx-gallery figcaption::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 17px;
+  width: 2px;
+  height: 16px;
+  background: var(--copper);
+}
+.yx-gallery .photo-title {
+  display: block;
+  font: normal clamp(18px, 1.6vw, 21px)/1.24 var(--book);
+  letter-spacing: -.015em;
+  text-wrap: balance;
+  overflow-wrap: normal;
+}
+.yx-gallery figcaption [lang="zh-CN"] {
+  display: block;
+  margin-top: 5px;
+  font: 400 14px/1.65 "PingFang SC", "Microsoft YaHei", sans-serif;
+  letter-spacing: .025em;
+  text-wrap: pretty;
+  color: var(--muted);
+}
+/* Share the photo, title and translation tracks even if a title wraps. */
+@supports (grid-template-rows: subgrid) {
+  @media (min-width: 661px) {
+    .yx-gallery-pair { grid-template-rows: auto auto auto; align-items: stretch; }
+    .yx-gallery-pair figure {
+      display: grid;
+      grid-row: span 3;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: subgrid;
+      align-items: start;
+    }
+    .yx-gallery-pair figcaption { display: grid; grid-row: span 2; grid-template-rows: subgrid; }
+  }
+}
 @media (max-width: 660px) {
   .yx-gallery { gap: 1.6rem; }
   .yx-gallery-pair { display: contents; }
 }
 
 /* The original Madrid photo is stored sideways. Reserve the rotated footprint. */
-.yx-gallery .yx-gallery-turn { aspect-ratio: 3 / 4; }
+.yx-gallery .yx-gallery-turn { width: 100%; aspect-ratio: 3 / 4; }
 body[data-section="photos"] .mfp-content figure:has(> img[src$="2023-xiaolong-he-icmm-csic.jpg"]) {
   position: relative;
   box-sizing: content-box;
