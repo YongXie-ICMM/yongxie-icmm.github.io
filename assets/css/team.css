@@ -107,8 +107,13 @@
 }
 /* Keep the rightmost student in frame before zooming into the dinner photo. */
 #main .alumni-portrait img[src$="/group-year-end-dinner-2020.jpg"] { object-position: right top; }
+/* The two portraits are on opposite sides of the collage. Align before zooming. */
+#main .alumni-portrait img[src$="/selected-group-activities-2.png"] {
+  object-position: var(--portrait-origin);
+}
 /* Apply light sharpening at the final avatar size, keeping the source photo intact. */
-#main .alumni-portrait:has(> img[src$="/2022-jap-paper-figure.jpg"]) {
+#main .alumni-portrait:has(> img[src$="/2022-jap-paper-figure.jpg"]),
+#main .alumni-portrait:has(> img[src$="/selected-group-activities-2.png"]) {
   filter: url(#portrait-clarity) contrast(1.12) brightness(1.04);
 }
 #main .person-name h4 { font-size: 17px; font-weight: 600; text-transform: none; letter-spacing: -.015em; line-height: 1.4; color: var(--ink); margin: 0; }

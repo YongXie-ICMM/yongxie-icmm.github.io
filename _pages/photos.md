@@ -172,13 +172,13 @@ author_profile: true
         <span lang="zh-CN">课题组登山合影</span>
       </figcaption>
     </figure>
-    <figure>
-      <a href="/images/photos/selected-group-activities-2.png" title="A collage of research group activities">
-        <img src="/images/photos/selected-group-activities-2.png" width="554" height="412" alt="A collage of research group activities" loading="lazy" decoding="async">
+    <figure id="life-beyond-the-lab" style="scroll-margin-top: 6rem">
+      <a href="/images/photos/selected-group-activities-2.png" title="Weifan Zhou is on the left in the graduation photo (bottom left). Yan Bai is on the far right at dinner (bottom right).">
+        <img src="/images/photos/selected-group-activities-2.png" width="554" height="412" alt="Four group photos. Weifan Zhou stands on the left in the lower-left graduation photo. Yan Bai sits at the far right in the lower-right dinner photo." loading="lazy" decoding="async">
       </a>
       <figcaption>
         <span class="photo-title">Life beyond the lab</span>
-        <span lang="zh-CN">课题组活动剪影</span>
+        <span lang="zh-CN">课题组活动剪影<br>毕业照（左下）　周伟凡在左侧<br>聚餐照（右下）　白艳在最右侧</span>
       </figcaption>
     </figure>
   </div>
