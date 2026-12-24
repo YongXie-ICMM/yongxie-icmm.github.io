@@ -17,6 +17,7 @@ alumni:
     people:
       - name: Yang Liu
         zh: 刘洋
+        graduation_position: left
         year: 2026
         affiliation: Xidian University
         research: Grew InMnTe crystals and studied their ferromagnetic properties. He also helped build a low-cost self-driving lab for physics education.
@@ -25,6 +26,7 @@ alumni:
         link: APL Machine Learning
       - name: Qianjie Lei
         zh: 雷乾杰
+        graduation_position: right
         year: 2026
         affiliation: Xidian University
         research: Applied AI to the growth and strain engineering of twisted bilayer MoS₂. He also helped build a <a href="https://doi.org/10.1063/5.0283529">self-driving lab</a> and studied how strain affects WS₂ bilayers.

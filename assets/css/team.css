@@ -66,6 +66,11 @@
 }
 #main .student-portrait img[src$="/ying-zhang.jpg"] { transform: scale(1.31); transform-origin: 53% 0; }
 #main .student-portrait img[src$="/chen-gao.jpg"] { object-position: center 92%; }
+/* Show a 160px square of the same 1707 × 1280 photo used on the Photos page. */
+#main .xidian-portrait img { transform: scale(8); transition: none; }
+#main .xidian-portrait[data-position="left"] img { transform-origin: 31.8% 50.6%; }
+#main .xidian-portrait[data-position="center"] img { transform-origin: 48.3% 47.2%; }
+#main .xidian-portrait[data-position="right"] img { transform-origin: 63.3% 50.5%; }
 #main .incoming .student-portrait img { transform: scale(1.5); transform-origin: 47% 9%; }
 #main .student-role { font: 600 11px/1.5 -apple-system, BlinkMacSystemFont, sans-serif; letter-spacing: .095em; text-transform: uppercase; color: var(--copper); margin-bottom: 8px; }
 #main .student-grid h3 { font: normal 28px/1.18 var(--book); letter-spacing: -.035em; margin: 0 0 5px; }
@@ -90,6 +95,8 @@
 #main .alumni-group h3, #main #projects h3 { font: 500 25px/1.25 var(--book); letter-spacing: -.02em; }
 #main .people-list { list-style: none; margin: 0; padding: 0; }
 #main .person { display: grid; grid-template-columns: 32% minmax(0,1fr); gap: 4%; margin: 0; padding: 18px 0; border-top: 1px solid var(--rule); }
+.person-name.student-identity { align-self: start; gap: 12px; margin-bottom: 0; }
+.person-name .student-portrait { width: clamp(54px, 4.5vw, 64px); }
 #main .person-name h4 { font-size: 17px; font-weight: 600; text-transform: none; letter-spacing: -.015em; line-height: 1.4; color: var(--ink); margin: 0; }
 #main .person-name p { margin: 5px 0 0; }
 #main .person-work p { margin: 0; }
@@ -104,10 +111,9 @@
   .team-nav { margin: 18px 0 12px; gap: 9px 18px; }
   #main .team-nav a:last-child { margin-left: 0; }
   .student-grid article + article { margin-top: 22px; }
-  #main .student-wide .student-place { margin-bottom: 16px; }
   .incoming { padding: 17px 19px; align-items: start; gap: 13px; }
   #main .team-page > section:not(#current) { margin-top: 24px; }
-  .person-name { margin-bottom: 10px; }
+  #main .person-name { margin-bottom: 10px; }
   .alumni-search { width: 100%; }
   .alumni-filter { gap: 0; justify-content: space-between; flex-wrap: wrap; }
   .alumni-filter button { font-size: 14px; }

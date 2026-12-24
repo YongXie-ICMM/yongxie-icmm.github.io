@@ -39,12 +39,12 @@ author_profile: true
       </figcaption>
     </figure>
     <figure>
-      <a href="/images/photos/xidian-graduation-mentoring.jpg" title="Two graduates in academic gowns with their supervisor at Xidian University">
-        <img src="/images/photos/xidian-graduation-mentoring.jpg" width="1707" height="1280" alt="Two graduates in academic gowns with their supervisor at Xidian University" loading="lazy" decoding="async">
+      <a href="/images/photos/xidian-graduation-mentoring.jpg" title="From left to right at Xidian University: Yang Liu, Jiahao Kang and Qianjie Lei">
+        <img src="/images/photos/xidian-graduation-mentoring.jpg" width="1707" height="1280" alt="Yang Liu (left) and Qianjie Lei (right) in graduation gowns with Jiahao Kang (center) at Xidian University" loading="lazy" decoding="async">
       </a>
       <figcaption>
-        <span class="photo-title">With two of our graduates</span>
-        <span lang="zh-CN">两位毕业生与导师在学院合影</span>
+        <span class="photo-title">Yang Liu, Jiahao Kang and Qianjie Lei</span>
+        <span lang="zh-CN">西电毕业合影，左起为刘洋、康佳豪、雷乾杰</span>
       </figcaption>
     </figure>
   </div>

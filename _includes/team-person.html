@@ -1,7 +1,12 @@
 <li class="person">
-  <div class="person-name">
-    <h4>{{ person.name }}{% if person.zh %} <span lang="zh-CN">{{ person.zh }}</span>{% endif %}</h4>
-    <p>{% if person.year %}{{ person.year }}{% endif %}{% if person.year and person.affiliation %} · {% endif %}{{ person.affiliation }}</p>
+  <div class="person-name{% if person.graduation_position %} student-identity{% endif %}">
+    {% if person.graduation_position %}
+      {% include xidian-portrait.html name=person.name position=person.graduation_position %}
+    {% endif %}
+    <div>
+      <h4>{{ person.name }}{% if person.zh %} <span lang="zh-CN">{{ person.zh }}</span>{% endif %}</h4>
+      <p>{% if person.year %}{{ person.year }}{% endif %}{% if person.year and person.affiliation %} · {% endif %}{{ person.affiliation }}</p>
+    </div>
   </div>
   <div class="person-work">
     <p>{{ person.research }}</p>
