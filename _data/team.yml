@@ -1,4 +1,5 @@
-# The year for a degree is the thesis or defence year. A training period is shown as a range.
+# A single year marks a thesis or defence. Ranges show study or training periods.
+# For Xidian master's alumni, the entry year is three years before graduation.
 # Use "destination" only for a documented next step, never for a home or host institution.
 alumni:
   - id: doctoral
@@ -24,7 +25,7 @@ alumni:
       - name: Yang Liu
         zh: 刘洋
         graduation_position: left
-        year: 2026
+        year: 2023–2026
         affiliation: Xidian University
         research: Grew InMnTe crystals and studied their ferromagnetic properties. He also helped build a low-cost self-driving lab for physics education.
         destination: SiEn (芯恩) · Qingdao
@@ -33,7 +34,7 @@ alumni:
       - name: Qianjie Lei
         zh: 雷乾杰
         graduation_position: right
-        year: 2026
+        year: 2023–2026
         affiliation: Xidian University
         research: Applied AI to the growth and strain engineering of twisted bilayer MoS₂. He also helped build a <a href="https://doi.org/10.1063/5.0283529">self-driving lab</a> and studied how strain affects WS₂ bilayers.
         destination: CreMemory Technology (北京青耘科技) · Xi’an
@@ -43,7 +44,7 @@ alumni:
         zh: 何小龙
         graduation_photo: group
         graduation_position: center
-        year: Jun 2025
+        year: 2022–2025  # Jun 2025
         affiliation: Xidian University
         research: Used a microcontroller to measure the electrical properties of MoS₂ and identify its layer count. Trained at ICMM-CSIC in Madrid in 2023.
         destination: BYD (比亚迪)
@@ -53,7 +54,7 @@ alumni:
         zh: 贺可昕
         graduation_photo: group
         graduation_position: left
-        year: Jun 2025
+        year: 2022–2025  # Jun 2025
         affiliation: Xidian University
         research: Used dry abrasive deposition to prepare thin films of van der Waals materials for reconfigurable spectrometers.
         url: /publication/2023-11-17-van-der-waals-paper-electronics
@@ -62,7 +63,7 @@ alumni:
         zh: 薛一哲
         graduation_photo: group
         graduation_position: right
-        year: Jun 2025
+        year: 2022–2025  # Jun 2025
         affiliation: Xidian University
         research: Controlled the growth of twisted MoS₂ bilayers and studied how their stacking affects their optical and electrical response.
         destination: Innoscience (英诺赛科)
@@ -76,7 +77,7 @@ alumni:
           height: 1280
           zoom: 9
           origin: "38.1% 63.5%"
-        year: May 2024
+        year: 2021–2024  # May 2024
         affiliation: Xidian University
         research: Made atomically thin indium telluride photodetectors that distinguish light polarisation from the ultraviolet to the near infrared.
         destination: Xinye Times Technology (陕西电子芯业时代科技有限公司)
@@ -91,7 +92,7 @@ alumni:
           height: 1200
           zoom: 6.5
           origin: "50.4% 73.3%"
-        year: May 2024
+        year: 2021–2024  # May 2024
         affiliation: Xidian University
         research: Trained deep learning models to determine layer number and twist angle from microscope images of MoS₂.
         destination: North Electro-Optics Group (北方光电集团)
@@ -105,7 +106,7 @@ alumni:
           height: 667
           zoom: 6.9
           origin: "44.1% 87.4%"
-        year: 2023
+        year: 2020–2023
         affiliation: Xidian University
         research: Used MEMS thermal actuators to stretch 2D semiconductors and tune the response of photodetectors.
         note: Graduate Innovation Fund
@@ -120,14 +121,14 @@ alumni:
           height: 1200
           zoom: 4.1
           origin: "65.2% 75.9%"
-        year: 2022
+        year: 2019–2022
         affiliation: Xidian University
         research: Studied how strain changes MoS₂ devices and why some 2D semiconductors stay conductive after the light is switched off.
         note: Graduate Innovation Fund
         destination: ZTE (中兴通讯)
       - name: Yan Bai
         zh: 白艳
-        year: 2022
+        year: 2019–2022
         affiliation: Xidian University
         research: Studied how strain changes the optical properties of atomically thin WSe₂. Co-supervised with Peixian Li.
         note: Graduate Innovation Fund
@@ -140,24 +141,30 @@ alumni:
           height: 1200
           zoom: 3.8
           origin: "99% 49.2%"
-        year: 2021
+        year: 2018–2021
         affiliation: Xidian University
         research: Investigated enhancement-mode and depletion-mode transistors made from ultra-wide-bandgap β-Ga₂O₃.
         note: Outstanding Graduate Student
         destination: Xi’an UniIC Semiconductors (西安紫光国芯)
       - name: Tang Nan
         zh: 南瑭
-        year: 2018
+        year: 2015–2018
         affiliation: Xidian University
         research: Grew large-area WS₂ films and built heterojunction devices. Co-supervised with Xiaohua Ma.
         destination: ZTE (中兴通讯)
       - name: Ruixue Wu
         zh: 吴瑞雪
-        year: 2018
+        year: 2015–2018
         affiliation: Xidian University
         research: Grew monolayer MoS₂ and integrated it into semiconductor heterojunctions. Co-supervised with Xiaohua Ma.
         destination: GalaxyCore (格科微电子)
       - name: Manfred Madel
+        portrait:
+          src: /images/photos/farewell-party-germany.jpg
+          width: 1600
+          height: 1200
+          zoom: 5.45
+          origin: "85.3% 12.35%"
         year: 2009–10
         affiliation: Ulm University
         research: Grew and characterised arrays of patterned ZnO nanopillars with Klaus Thonke and Yong Xie.
