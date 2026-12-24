@@ -103,8 +103,8 @@ alumni:
           src: /images/2022-jap-paper-figure.jpg
           width: 500
           height: 667
-          zoom: 8.5
-          origin: "44.2% 84.9%"
+          zoom: 6.9
+          origin: "44.1% 87.4%"
         year: 2023
         affiliation: Xidian University
         research: Used MEMS thermal actuators to stretch 2D semiconductors and tune the response of photodetectors.

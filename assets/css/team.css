@@ -105,6 +105,10 @@
   transform-origin: var(--portrait-origin, center);
   transition: none;
 }
+/* Apply light sharpening at the final avatar size, keeping the source photo intact. */
+#main .alumni-portrait:has(> img[src$="/2022-jap-paper-figure.jpg"]) {
+  filter: url(#portrait-clarity) contrast(1.12) brightness(1.04);
+}
 #main .person-name h4 { font-size: 17px; font-weight: 600; text-transform: none; letter-spacing: -.015em; line-height: 1.4; color: var(--ink); margin: 0; }
 #main .person-name p { margin: 5px 0 0; }
 #main .person-work p { margin: 0; }
