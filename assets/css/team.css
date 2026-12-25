@@ -100,6 +100,7 @@
 #main .person { display: grid; grid-template-columns: 32% minmax(0,1fr); gap: 4%; margin: 0; padding: 18px 0; border-top: 1px solid var(--rule); }
 .person-name.student-identity { align-self: start; gap: 12px; margin-bottom: 0; }
 .person-name .student-portrait { width: clamp(54px, 4.5vw, 64px); }
+#visitors .student-identity :is(h4, p) { text-wrap: balance; }
 #main .alumni-portrait img {
   transform: scale(var(--portrait-zoom, 1));
   transform-origin: var(--portrait-origin, center);

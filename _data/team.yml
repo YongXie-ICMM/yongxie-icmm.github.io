@@ -302,6 +302,12 @@ alumni:
         destination: KTC
 visitors:
   - name: Katarzyna Hołodnik-Małecka
+    portrait:
+      src: /images/team/katarzyna-holodnik-malecka.png
+      width: 256
+      height: 256
+      zoom: 1
+      origin: "50% 50%"
     year: 2026
     affiliation: Wrocław University of Science and Technology, Poland
     research: During a five-month visit to ICMM-CSIC, Katarzyna used a smartphone-connected thermal camera to map local heating in graphite devices with lock-in thermography.
